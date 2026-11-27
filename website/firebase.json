@@ -1,0 +1,44 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json",
+    "location": "asia-northeast3"
+  },
+  "hosting": {
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": false,
+    "rewrites": [
+      {
+        "source": "/app",
+        "destination": "/app/index.html"
+      },
+      {
+        "source": "/app/**",
+        "destination": "/app/index.html"
+      },
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "auth": {
+    "providers": {
+      "anonymous": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "AntigravitySoft",
+        "supportEmail": "bti0497@gmail.com",
+        "authorizedRedirectUris": [
+          "https://antigravity-soft-web.firebaseapp.com/__/auth/handler",
+          "https://antigravity-soft-web.web.app/__/auth/handler",
+          "http://localhost:5173"
+        ]
+      }
+    }
+  }
+}

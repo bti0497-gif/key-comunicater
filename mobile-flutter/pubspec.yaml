@@ -1,0 +1,25 @@
+name: key_comunicater_mobile
+description: "Key Comunicater — Multilingual Cheonjiin (JA/ZH/MN/KO) Mobile Lab & Android System Keyboard IME"
+publish_to: 'none'
+version: 0.1.3+4
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/ja-dict.json
+    - assets/data/zh-dict.json
+    - assets/data/zh-pinyin.json
+    - assets/data/mn-map.json

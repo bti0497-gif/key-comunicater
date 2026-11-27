@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+<Product Id="*" Name="한글 2벌식 다국어 IME (일·중·몽)" Language="1042" Codepage="949" Version="0.1.1" Manufacturer="Key Comunicater" UpgradeCode="5dc733f2-70b5-52b0-a74d-98e198cd3712">
+<Package InstallerVersion="500" SummaryCodepage="949" Compressed="yes" InstallScope="perUser" InstallPrivileges="limited" Platform="x64" Description="한글 2벌식 기반 일본어·중국어·몽골어 입력기 시험판"/>
+<MajorUpgrade DowngradeErrorMessage="같거나 더 높은 버전이 설치돼 있습니다."/>
+<MediaTemplate EmbedCab="yes" CompressionLevel="high"/>
+<Condition Message="64비트 Windows가 필요합니다.">Installed OR VersionNT64</Condition>
+<Directory Id="TARGETDIR" Name="SourceDir">
+  <Directory Id="LocalAppDataFolder">
+    <Directory Id="LocalProgramsFolder" Name="Programs">
+      <Directory Id="INSTALLFOLDER" Name="Hangeul2SetIME"/>
+    </Directory>
+  </Directory>
+  <Directory Id="DesktopFolder"/>
+  <Directory Id="ProgramMenuFolder"><Directory Id="AppMenuFolder" Name="Hangeul 2-Set IME"/></Directory>
+</Directory>
+<DirectoryRef Id="INSTALLFOLDER">
+  <Component Id="MainFiles" Guid="37d74775-2f36-56a0-a246-d121dc498748" Win64="yes">
+    <RegistryValue Root="HKCU" Key="Software\KeyComunicater\Hangeul2SetIME" Name="Version" Type="string" Value="0.1.1" KeyPath="yes"/>
+    <File Id="FILE_b1a888e0d959e0a7406a9609" Name="Hangeul2SetIME.exe" Source="F:\Key Comunicater\ime-win\publish\win-x64\Hangeul2SetIME.exe"/>
+    <RemoveFolder Id="RemoveInstallDir" On="uninstall"/>
+  </Component>
+</DirectoryRef>
+<DirectoryRef Id="AppMenuFolder">
+  <Component Id="Shortcuts" Guid="8f1f5164-ebaf-560c-ac28-549c437571df" Win64="yes">
+    <RegistryValue Root="HKCU" Key="Software\KeyComunicater\Hangeul2SetIME" Name="InstallDir" Value="[INSTALLFOLDER]" Type="string" KeyPath="yes"/>
+    <Shortcut Id="MenuShortcut" Name="한글 2벌식 다국어 IME" Target="[INSTALLFOLDER]Hangeul2SetIME.exe" WorkingDirectory="INSTALLFOLDER"/>
+    <Shortcut Id="DesktopShortcut" Directory="DesktopFolder" Name="한글 2벌식 다국어 IME" Target="[INSTALLFOLDER]Hangeul2SetIME.exe" WorkingDirectory="INSTALLFOLDER"/>
+    <RemoveFolder Id="RemoveMenuFolder" On="uninstall"/>
+    <RemoveFolder Id="RemoveEmptyPrograms" Directory="LocalProgramsFolder" On="uninstall"/>
+  </Component>
+</DirectoryRef>
+<Feature Id="Complete" Title="Hangeul2SetIME" Level="1">
+  <ComponentRef Id="MainFiles"/>
+  <ComponentRef Id="Shortcuts"/>
+</Feature>
+<Property Id="WIXUI_INSTALLDIR" Value="INSTALLFOLDER"/>
+<UIRef Id="WixUI_InstallDir"/>
+<UI>
+  <Publish Dialog="WelcomeDlg" Control="Next" Event="NewDialog" Value="InstallDirDlg" Order="2">NOT Installed</Publish>
+  <Publish Dialog="InstallDirDlg" Control="Back" Event="NewDialog" Value="WelcomeDlg" Order="2">1</Publish>
+</UI>
+</Product>
+</Wix>

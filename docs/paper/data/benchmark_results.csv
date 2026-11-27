@@ -1,0 +1,208 @@
+﻿platform,language,genre,script_id,condition,keyboard,chars,actions,kspc,distance_mm,fitts_ms,cpm,candidates,candidate_overhead_pct,exact_match
+mobile,japanese,daily,ja-chat-1,B0 기본,천지인 12키,19,84,4.4211,2021.2,20071,56.8,2,2.38,true
+mobile,japanese,daily,ja-chat-1,B1 단어추천,천지인 12키,19,58,3.0526,1494.99,15526,73.43,4,6.9,true
+mobile,japanese,daily,ja-chat-1,B2 초성축약,천지인 12키,19,49,2.5789,1205.48,12835,88.82,5,10.2,true
+mobile,japanese,daily,ja-chat-1,B0 기본,일본어 12키 플릭,19,33,1.7368,985.9,10763,105.92,2,6.06,true
+mobile,japanese,daily,ja-chat-1,B1 단어추천,일본어 12키 플릭,19,26,1.3684,887.96,10017,113.81,4,15.38,true
+pc,japanese,daily,ja-chat-1,PC 표준(B0),한글 2벌식 PC IME,19,43,2.2632,3426.75,16630,68.55,2,4.65,true
+pc,japanese,daily,ja-chat-1,PC 표준(B0),일본어 로마자 QWERTY,19,43,2.2632,2357.76,12769,89.28,2,4.65,true
+mobile,japanese,daily,ja-chat-2,B0 기본,천지인 12키,20,112,5.6,2779.76,27984,42.88,4,3.57,true
+mobile,japanese,daily,ja-chat-2,B1 단어추천,천지인 12키,20,61,3.05,1737.26,17050,70.38,4,6.56,true
+mobile,japanese,daily,ja-chat-2,B2 초성축약,천지인 12키,20,50,2.5,1247.55,12943,92.71,4,8,true
+mobile,japanese,daily,ja-chat-2,B0 기본,일본어 12키 플릭,20,43,2.15,1368.76,14488,82.83,4,9.3,true
+mobile,japanese,daily,ja-chat-2,B1 단어추천,일본어 12키 플릭,20,27,1.35,893.24,9684,123.92,4,14.81,true
+pc,japanese,daily,ja-chat-2,PC 표준(B0),한글 2벌식 PC IME,20,57,2.85,5343.38,25016,47.97,4,7.02,true
+pc,japanese,daily,ja-chat-2,PC 표준(B0),일본어 로마자 QWERTY,20,53,2.65,3618.25,18384,65.27,4,7.55,true
+mobile,japanese,daily,ja-chat-3,B0 기본,천지인 12키,24,111,4.625,2774.32,27720,51.95,3,2.7,true
+mobile,japanese,daily,ja-chat-3,B1 단어추천,천지인 12키,24,57,2.375,1581.26,16584,86.83,5,8.77,true
+mobile,japanese,daily,ja-chat-3,B2 초성축약,천지인 12키,24,48,2,1193.92,12739,113.04,5,10.42,true
+mobile,japanese,daily,ja-chat-3,B0 기본,일본어 12키 플릭,24,39,1.625,1196.22,12909,111.55,3,7.69,true
+mobile,japanese,daily,ja-chat-3,B1 단어추천,일본어 12키 플릭,24,22,0.9167,782.57,9013,159.77,5,22.73,true
+pc,japanese,daily,ja-chat-3,PC 표준(B0),한글 2벌식 PC IME,24,56,2.3333,5166.24,24262,59.35,3,5.36,true
+pc,japanese,daily,ja-chat-3,PC 표준(B0),일본어 로마자 QWERTY,24,53,2.2083,3734.8,19093,75.42,3,5.66,true
+mobile,japanese,prose,ja-prose-1,B0 기본,천지인 12키,33,187,5.6667,4611.17,45636,43.39,6,3.21,true
+mobile,japanese,prose,ja-prose-1,B1 단어추천,천지인 12키,33,140,4.2424,3745.17,37257,53.14,9,6.43,true
+mobile,japanese,prose,ja-prose-1,B2 초성축약,천지인 12키,33,106,3.2121,2665.9,27659,71.59,11,10.38,true
+mobile,japanese,prose,ja-prose-1,B0 기본,일본어 12키 플릭,33,65,1.9697,2015.96,20783,95.27,6,9.23,true
+mobile,japanese,prose,ja-prose-1,B1 단어추천,일본어 12키 플릭,33,55,1.6667,1941.62,19839,99.8,9,16.36,true
+pc,japanese,prose,ja-prose-1,PC 표준(B0),한글 2벌식 PC IME,33,90,2.7273,8139.28,37920,52.22,6,6.67,true
+pc,japanese,prose,ja-prose-1,PC 표준(B0),일본어 로마자 QWERTY,33,85,2.5758,5752.37,28853,68.62,6,7.06,true
+mobile,japanese,prose,ja-prose-2,B0 기본,천지인 12키,27,159,5.8889,4147.04,40598,39.9,8,5.03,true
+mobile,japanese,prose,ja-prose-2,B1 단어추천,천지인 12키,27,115,4.2593,3202.67,31801,50.94,9,7.83,true
+mobile,japanese,prose,ja-prose-2,B2 초성축약,천지인 12키,27,88,3.2593,2402.79,24486,66.16,9,10.23,true
+mobile,japanese,prose,ja-prose-2,B0 기본,일본어 12키 플릭,27,57,2.1111,1805.85,20124,80.5,8,14.04,true
+mobile,japanese,prose,ja-prose-2,B1 단어추천,일본어 12키 플릭,27,47,1.7407,1709.16,18732,86.48,9,19.15,true
+pc,japanese,prose,ja-prose-2,PC 표준(B0),한글 2벌식 PC IME,27,83,3.0741,8215.31,37097,43.67,8,9.64,true
+pc,japanese,prose,ja-prose-2,PC 표준(B0),일본어 로마자 QWERTY,27,78,2.8889,5086.17,25875,62.61,8,10.26,true
+mobile,japanese,prose,ja-prose-3,B0 기본,천지인 12키,31,191,6.1613,4810.84,47683,39.01,8,4.19,true
+mobile,japanese,prose,ja-prose-3,B1 단어추천,천지인 12키,31,121,3.9032,3316.59,33495,55.53,10,8.26,true
+mobile,japanese,prose,ja-prose-3,B2 초성축약,천지인 12키,31,98,3.1613,2528.81,26370,70.53,10,10.2,true
+mobile,japanese,prose,ja-prose-3,B0 기본,일본어 12키 플릭,31,71,2.2903,2338.92,24855,74.83,8,11.27,true
+mobile,japanese,prose,ja-prose-3,B1 단어추천,일본어 12키 플릭,31,52,1.6774,2016.22,20935,88.85,10,19.23,true
+pc,japanese,prose,ja-prose-3,PC 표준(B0),한글 2벌식 PC IME,31,97,3.129,8520.42,41151,45.2,8,8.25,true
+pc,japanese,prose,ja-prose-3,PC 표준(B0),일본어 로마자 QWERTY,31,91,2.9355,5700.09,30033,61.93,8,8.79,true
+mobile,japanese,academic,ja-acad-1,B0 기본,천지인 12키,38,230,6.0526,5606.37,56243,40.54,8,3.48,true
+mobile,japanese,academic,ja-acad-1,B1 단어추천,천지인 12키,38,121,3.1842,3408.07,33162,68.75,8,6.61,true
+mobile,japanese,academic,ja-acad-1,B2 초성축약,천지인 12키,38,105,2.7632,2770.39,27802,82.01,9,8.57,true
+mobile,japanese,academic,ja-acad-1,B0 기본,일본어 12키 플릭,38,92,2.4211,3150.67,33767,67.52,8,8.7,true
+mobile,japanese,academic,ja-acad-1,B1 단어추천,일본어 12키 플릭,38,54,1.4211,1962.01,20659,110.36,8,14.81,true
+pc,japanese,academic,ja-acad-1,PC 표준(B0),한글 2벌식 PC IME,38,116,3.0526,9613.61,47632,47.87,8,6.9,true
+pc,japanese,academic,ja-acad-1,PC 표준(B0),일본어 로마자 QWERTY,38,118,3.1053,6827.36,38159,59.75,8,6.78,true
+mobile,japanese,academic,ja-acad-2,B0 기본,천지인 12키,35,215,6.1429,5089.3,51974,40.4,7,3.26,true
+mobile,japanese,academic,ja-acad-2,B1 단어추천,천지인 12키,35,109,3.1143,2781.21,28949,72.54,8,7.34,true
+mobile,japanese,academic,ja-acad-2,B2 초성축약,천지인 12키,35,97,2.7714,2389.69,25043,83.86,9,9.28,true
+mobile,japanese,academic,ja-acad-2,B0 기본,일본어 12키 플릭,35,80,2.2857,2853.84,30422,69.03,7,8.75,true
+mobile,japanese,academic,ja-acad-2,B1 단어추천,일본어 12키 플릭,35,44,1.2571,1699.34,18354,114.42,8,18.18,true
+pc,japanese,academic,ja-acad-2,PC 표준(B0),한글 2벌식 PC IME,35,106,3.0286,8752.96,43387,48.4,7,6.6,true
+pc,japanese,academic,ja-acad-2,PC 표준(B0),일본어 로마자 QWERTY,35,105,3,5289.9,31020,67.7,7,6.67,true
+mobile,japanese,academic,ja-acad-3,B0 기본,천지인 12키,37,230,6.2162,5852.65,58058,38.24,10,4.35,true
+mobile,japanese,academic,ja-acad-3,B1 단어추천,천지인 12키,37,148,4,4152.38,40763,54.46,10,6.76,true
+mobile,japanese,academic,ja-acad-3,B2 초성축약,천지인 12키,37,116,3.1351,3019.91,30738,72.22,11,9.48,true
+mobile,japanese,academic,ja-acad-3,B0 기본,일본어 12키 플릭,37,80,2.1622,2619.56,29191,76.05,10,12.5,true
+mobile,japanese,academic,ja-acad-3,B1 단어추천,일본어 12키 플릭,37,55,1.4865,1950.77,21456,103.47,10,18.18,true
+pc,japanese,academic,ja-acad-3,PC 표준(B0),한글 2벌식 PC IME,37,116,3.1351,9787.32,48835,45.46,10,8.62,true
+pc,japanese,academic,ja-acad-3,PC 표준(B0),일본어 로마자 QWERTY,37,111,3,7093,37243,59.61,10,9.01,true
+mobile,chinese,daily,zh-chat-1,성조생략(B0),천지인 12키,20,95,4.75,1964.88,22911,52.38,9,9.47,true
+mobile,chinese,daily,zh-chat-1,T1성조순환(B0),천지인 12키,20,134,6.7,2689.65,30158,39.79,9,6.72,true
+mobile,chinese,daily,zh-chat-1,T1성조+추천(B1),천지인 12키,20,89,4.45,1957.77,21861,54.89,9,10.11,true
+mobile,chinese,daily,zh-chat-1,성조생략(B0),중국 표준 9키(T9),20,60,3,1367.02,15784,76.03,9,15,true
+mobile,chinese,daily,zh-chat-1,T1성조지정(B0),중국 표준 9키(T9),20,106,5.3,2438.17,25902,46.33,9,8.49,true
+mobile,chinese,daily,zh-chat-1,T1성조+추천(B1),중국 표준 9키(T9),20,73,3.65,1789.81,19419,61.8,9,12.33,true
+pc,chinese,daily,zh-chat-1,PC 성조생략,한글 2벌식 PC IME,20,58,2.9,4979.5,23784,50.45,9,15.52,true
+pc,chinese,daily,zh-chat-1,PC 성조생략,중국어 QWERTY 병음,20,58,2.9,4399.56,21989,54.57,9,15.52,true
+pc,chinese,daily,zh-chat-1,PC 성조지정,한글 2벌식 PC IME,20,75,3.75,8133.23,38135,31.47,9,12,true
+pc,chinese,daily,zh-chat-1,PC 성조지정,중국어 QWERTY 병음,20,75,3.75,7958.75,37325,32.15,9,12,true
+mobile,chinese,daily,zh-chat-2,성조생략(B0),천지인 12키,21,107,5.0952,2307.69,26526,47.5,11,10.28,true
+mobile,chinese,daily,zh-chat-2,T1성조순환(B0),천지인 12키,21,156,7.4286,3244.62,35534,35.46,11,7.05,true
+mobile,chinese,daily,zh-chat-2,T1성조+추천(B1),천지인 12키,21,105,5,2441.96,26983,46.7,11,10.48,true
+mobile,chinese,daily,zh-chat-2,성조생략(B0),중국 표준 9키(T9),21,71,3.381,1788.63,19922,63.25,11,15.49,true
+mobile,chinese,daily,zh-chat-2,T1성조지정(B0),중국 표준 9키(T9),21,126,6,2893.55,30731,41,11,8.73,true
+mobile,chinese,daily,zh-chat-2,T1성조+추천(B1),중국 표준 9키(T9),21,83,3.9524,2135.54,23059,54.64,11,13.25,true
+pc,chinese,daily,zh-chat-2,PC 성조생략,한글 2벌식 PC IME,21,65,3.0952,5144.21,25404,49.6,11,16.92,true
+pc,chinese,daily,zh-chat-2,PC 성조생략,중국어 QWERTY 병음,21,69,3.2857,4610.98,24733,50.94,11,15.94,true
+pc,chinese,daily,zh-chat-2,PC 성조지정,한글 2벌식 PC IME,21,83,3.9524,8169.04,40018,31.49,11,13.25,true
+pc,chinese,daily,zh-chat-2,PC 성조지정,중국어 QWERTY 병음,21,87,4.1429,8132.33,40311,31.26,11,12.64,true
+mobile,chinese,daily,zh-chat-3,성조생략(B0),천지인 12키,19,90,4.7368,1899.24,21813,52.26,9,10,true
+mobile,chinese,daily,zh-chat-3,T1성조순환(B0),천지인 12키,19,130,6.8421,2780.21,29577,38.54,9,6.92,true
+mobile,chinese,daily,zh-chat-3,T1성조+추천(B1),천지인 12키,19,91,4.7895,2081.99,22369,50.96,9,9.89,true
+mobile,chinese,daily,zh-chat-3,성조생략(B0),중국 표준 9키(T9),19,59,3.1053,1472.2,16860,67.62,9,15.25,true
+mobile,chinese,daily,zh-chat-3,T1성조지정(B0),중국 표준 9키(T9),19,105,5.5263,2641.83,27119,42.04,9,8.57,true
+mobile,chinese,daily,zh-chat-3,T1성조+추천(B1),중국 표준 9키(T9),19,77,4.0526,1978.18,21039,54.19,9,11.69,true
+pc,chinese,daily,zh-chat-3,PC 성조생략,한글 2벌식 PC IME,19,52,2.7368,4611.06,21447,53.15,9,17.31,true
+pc,chinese,daily,zh-chat-3,PC 성조생략,중국어 QWERTY 병음,19,56,2.9474,3764.73,20349,56.02,9,16.07,true
+pc,chinese,daily,zh-chat-3,PC 성조지정,한글 2벌식 PC IME,19,69,3.6316,7937.34,35778,31.86,9,13.04,true
+pc,chinese,daily,zh-chat-3,PC 성조지정,중국어 QWERTY 병음,19,73,3.8421,6652.9,33552,33.98,9,12.33,true
+mobile,chinese,prose,zh-prose-1,성조생략(B0),천지인 12키,27,130,4.8148,2951.73,33118,48.92,14,10.77,true
+mobile,chinese,prose,zh-prose-1,T1성조순환(B0),천지인 12키,27,190,7.037,4164.42,44578,36.34,14,7.37,true
+mobile,chinese,prose,zh-prose-1,T1성조+추천(B1),천지인 12키,27,131,4.8519,3038.68,33491,48.37,14,10.69,true
+mobile,chinese,prose,zh-prose-1,성조생략(B0),중국 표준 9키(T9),27,94,3.4815,2217.72,25223,64.23,14,14.89,true
+mobile,chinese,prose,zh-prose-1,T1성조지정(B0),중국 표준 9키(T9),27,162,6,3756.59,39729,40.78,14,8.64,true
+mobile,chinese,prose,zh-prose-1,T1성조+추천(B1),중국 표준 9키(T9),27,114,4.2222,2720.45,30103,53.82,14,12.28,true
+pc,chinese,prose,zh-prose-1,PC 성조생략,한글 2벌식 PC IME,27,79,2.9259,6157.74,30579,52.98,14,17.72,true
+pc,chinese,prose,zh-prose-1,PC 성조생략,중국어 QWERTY 병음,27,90,3.3333,5903.39,31806,50.93,14,15.56,true
+pc,chinese,prose,zh-prose-1,PC 성조지정,한글 2벌식 PC IME,27,104,3.8519,10743.96,51336,31.56,14,13.46,true
+pc,chinese,prose,zh-prose-1,PC 성조지정,중국어 QWERTY 병음,27,115,4.2593,11380.09,54958,29.48,14,12.17,true
+mobile,chinese,prose,zh-prose-2,성조생략(B0),천지인 12키,21,110,5.2381,2579.37,28880,43.63,13,11.82,true
+mobile,chinese,prose,zh-prose-2,T1성조순환(B0),천지인 12키,21,159,7.5714,3543.55,38096,33.07,13,8.18,true
+mobile,chinese,prose,zh-prose-2,T1성조+추천(B1),천지인 12키,21,130,6.1905,3068.16,33212,37.94,13,10,true
+mobile,chinese,prose,zh-prose-2,성조생략(B0),중국 표준 9키(T9),21,81,3.8571,2171.99,23979,52.55,13,16.05,true
+mobile,chinese,prose,zh-prose-2,T1성조지정(B0),중국 표준 9키(T9),21,133,6.3333,3210.67,34081,36.97,13,9.77,true
+mobile,chinese,prose,zh-prose-2,T1성조+추천(B1),중국 표준 9키(T9),21,107,5.0952,2626.81,28860,43.66,13,12.15,true
+pc,chinese,prose,zh-prose-2,PC 성조생략,한글 2벌식 PC IME,21,69,3.2857,4897.01,26284,47.94,13,18.84,true
+pc,chinese,prose,zh-prose-2,PC 성조생략,중국어 QWERTY 병음,21,77,3.6667,4368.55,25743,48.95,13,16.88,true
+pc,chinese,prose,zh-prose-2,PC 성조지정,한글 2벌식 PC IME,21,88,4.1905,8252.82,41702,30.21,13,14.77,true
+pc,chinese,prose,zh-prose-2,PC 성조지정,중국어 QWERTY 병음,21,96,4.5714,8295.68,42733,29.49,13,13.54,true
+mobile,chinese,prose,zh-prose-3,성조생략(B0),천지인 12키,28,140,5,3333.65,36558,45.95,15,10.71,true
+mobile,chinese,prose,zh-prose-3,T1성조순환(B0),천지인 12키,28,211,7.5357,4444.7,48362,34.74,15,7.11,true
+mobile,chinese,prose,zh-prose-3,T1성조+추천(B1),천지인 12키,28,170,6.0714,3710.41,40898,41.08,15,8.82,true
+mobile,chinese,prose,zh-prose-3,성조생략(B0),중국 표준 9키(T9),28,104,3.7143,2691.14,29966,56.06,15,14.42,true
+mobile,chinese,prose,zh-prose-3,T1성조지정(B0),중국 표준 9키(T9),28,182,6.5,4224.52,44940,37.38,15,8.24,true
+mobile,chinese,prose,zh-prose-3,T1성조+추천(B1),중국 표준 9키(T9),28,141,5.0357,3327.04,36771,45.69,15,10.64,true
+pc,chinese,prose,zh-prose-3,PC 성조생략,한글 2벌식 PC IME,28,86,3.0714,6651.75,33891,49.57,15,17.44,true
+pc,chinese,prose,zh-prose-3,PC 성조생략,중국어 QWERTY 병음,28,99,3.5357,6370.05,35559,47.25,15,15.15,true
+pc,chinese,prose,zh-prose-3,PC 성조지정,한글 2벌식 PC IME,28,112,4,11146.8,54746,30.69,15,13.39,true
+pc,chinese,prose,zh-prose-3,PC 성조지정,중국어 QWERTY 병음,28,125,4.4643,11864.7,58761,28.59,15,12,true
+mobile,chinese,academic,zh-acad-1,성조생략(B0),천지인 12키,34,175,5.1471,3822.25,43325,47.09,16,9.14,true
+mobile,chinese,academic,zh-acad-1,T1성조순환(B0),천지인 12키,34,255,7.5,5368.33,58272,35.01,16,6.27,true
+mobile,chinese,academic,zh-acad-1,T1성조+추천(B1),천지인 12키,34,166,4.8824,3802.99,41495,49.16,16,9.64,true
+mobile,chinese,academic,zh-acad-1,성조생략(B0),중국 표준 9키(T9),34,121,3.5588,2921.96,32695,62.39,16,13.22,true
+mobile,chinese,academic,zh-acad-1,T1성조지정(B0),중국 표준 9키(T9),34,214,6.2941,4990.68,52340,38.98,16,7.48,true
+mobile,chinese,academic,zh-acad-1,T1성조+추천(B1),중국 표준 9키(T9),34,145,4.2647,3503.06,37907,53.82,16,11.03,true
+pc,chinese,academic,zh-acad-1,PC 성조생략,한글 2벌식 PC IME,34,105,3.0882,8181.05,41168,49.55,16,15.24,true
+pc,chinese,academic,zh-acad-1,PC 성조생략,중국어 QWERTY 병음,34,116,3.4118,7296.63,40584,50.27,16,13.79,true
+pc,chinese,academic,zh-acad-1,PC 성조지정,한글 2벌식 PC IME,34,138,4.0588,13986.4,68262,29.88,16,11.59,true
+pc,chinese,academic,zh-acad-1,PC 성조지정,중국어 QWERTY 병음,34,149,4.3824,13955.36,70021,29.13,16,10.74,true
+mobile,chinese,academic,zh-acad-2,성조생략(B0),천지인 12키,28,136,4.8571,2992.32,33784,49.73,13,9.56,true
+mobile,chinese,academic,zh-acad-2,T1성조순환(B0),천지인 12키,28,211,7.5357,4164.07,46222,36.35,13,6.16,true
+mobile,chinese,academic,zh-acad-2,T1성조+추천(B1),천지인 12키,28,151,5.3929,3065.48,35021,47.97,13,8.61,true
+mobile,chinese,academic,zh-acad-2,성조생략(B0),중국 표준 9키(T9),28,99,3.5357,2451.33,27789,60.46,13,13.13,true
+mobile,chinese,academic,zh-acad-2,T1성조지정(B0),중국 표준 9키(T9),28,182,6.5,4087.65,43952,38.22,13,7.14,true
+mobile,chinese,academic,zh-acad-2,T1성조+추천(B1),중국 표준 9키(T9),28,123,4.3929,2823.4,32030,52.45,13,10.57,true
+pc,chinese,academic,zh-acad-2,PC 성조생략,한글 2벌식 PC IME,28,84,3,6438.19,32942,51,13,15.48,true
+pc,chinese,academic,zh-acad-2,PC 성조생략,중국어 QWERTY 병음,28,92,3.2857,5960.36,33074,50.8,13,14.13,true
+pc,chinese,academic,zh-acad-2,PC 성조지정,한글 2벌식 PC IME,28,111,3.9643,11143.92,54721,30.7,13,11.71,true
+pc,chinese,academic,zh-acad-2,PC 성조지정,중국어 QWERTY 병음,28,119,4.25,11485.7,56969,29.49,13,10.92,true
+mobile,chinese,academic,zh-acad-3,성조생략(B0),천지인 12키,28,144,5.1429,2987.82,34828,48.24,14,9.72,true
+mobile,chinese,academic,zh-acad-3,T1성조순환(B0),천지인 12키,28,211,7.5357,4266.66,47261,35.55,14,6.64,true
+mobile,chinese,academic,zh-acad-3,T1성조+추천(B1),천지인 12키,28,169,6.0357,3449.48,39276,42.77,14,8.28,true
+mobile,chinese,academic,zh-acad-3,성조생략(B0),중국 표준 9키(T9),28,100,3.5714,2474.11,27787,60.46,14,14,true
+mobile,chinese,academic,zh-acad-3,T1성조지정(B0),중국 표준 9키(T9),28,176,6.2857,4046.05,43070,39.01,14,7.95,true
+mobile,chinese,academic,zh-acad-3,T1성조+추천(B1),중국 표준 9키(T9),28,139,4.9643,3114.54,35275,47.63,14,10.07,true
+pc,chinese,academic,zh-acad-3,PC 성조생략,한글 2벌식 PC IME,28,85,3.0357,6209.17,32229,52.13,14,16.47,true
+pc,chinese,academic,zh-acad-3,PC 성조생략,중국어 QWERTY 병음,28,96,3.4286,6712.99,35182,47.75,14,14.58,true
+pc,chinese,academic,zh-acad-3,PC 성조지정,한글 2벌식 PC IME,28,111,3.9643,11091.85,54342,30.92,14,12.61,true
+pc,chinese,academic,zh-acad-3,PC 성조지정,중국어 QWERTY 병음,28,122,4.3571,11890.89,58172,28.88,14,11.48,true
+mobile,mongolian,daily,mn-chat-1,B0 기본(모음조화),천지인 12키(모음조화),47,91,1.9362,2068.63,21810,129.3,0,0,true
+mobile,mongolian,daily,mn-chat-1,B1 단어추천,천지인 12키(모음조화),47,45,0.9574,1241.98,12940,217.93,6,13.33,true
+mobile,mongolian,daily,mn-chat-1,B0 기본,몽골 표준 35키 키릴,47,50,1.0638,1089.56,17441,161.69,0,0,true
+mobile,mongolian,daily,mn-chat-1,B1 단어추천,몽골 표준 35키 키릴,47,32,0.6809,976.27,11988,235.24,6,18.75,true
+pc,mongolian,daily,mn-chat-1,PC 표준(B0),한글 2벌식 PC IME,47,53,1.1277,4642.79,20850,135.25,0,0,true
+pc,mongolian,daily,mn-chat-1,PC 표준(B0),몽골어 PC 키릴(MNS),47,47,1,2722.9,14529,194.09,0,0,true
+mobile,mongolian,daily,mn-chat-2,B0 기본(모음조화),천지인 12키(모음조화),40,73,1.825,1794.47,18323,130.98,0,0,true
+mobile,mongolian,daily,mn-chat-2,B1 단어추천,천지인 12키(모음조화),40,40,1,1125.53,11733,204.55,5,12.5,true
+mobile,mongolian,daily,mn-chat-2,B0 기본,몽골 표준 35키 키릴,40,43,1.075,983.07,15268,157.19,0,0,true
+mobile,mongolian,daily,mn-chat-2,B1 단어추천,몽골 표준 35키 키릴,40,28,0.7,870.15,10866,220.87,5,17.86,true
+pc,mongolian,daily,mn-chat-2,PC 표준(B0),한글 2벌식 PC IME,40,45,1.125,3181.65,15032,159.66,0,0,true
+pc,mongolian,daily,mn-chat-2,PC 표준(B0),몽골어 PC 키릴(MNS),40,40,1,2464.38,12551,191.22,0,0,true
+mobile,mongolian,daily,mn-chat-3,B0 기본(모음조화),천지인 12키(모음조화),36,74,2.0556,1406.51,15910,135.76,0,0,true
+mobile,mongolian,daily,mn-chat-3,B1 단어추천,천지인 12키(모음조화),36,23,0.6389,748.8,8351,258.65,5,21.74,true
+mobile,mongolian,daily,mn-chat-3,B0 기본,몽골 표준 35키 키릴,36,38,1.0556,758.02,12682,170.32,0,0,true
+mobile,mongolian,daily,mn-chat-3,B1 단어추천,몽골 표준 35키 키릴,36,19,0.5278,663.9,8062,267.92,5,26.32,true
+pc,mongolian,daily,mn-chat-3,PC 표준(B0),한글 2벌식 PC IME,36,37,1.0278,2952.76,14306,150.99,0,0,true
+pc,mongolian,daily,mn-chat-3,PC 표준(B0),몽골어 PC 키릴(MNS),36,36,1,2051.29,10749,200.95,0,0,true
+mobile,mongolian,prose,mn-prose-1,B0 기본(모음조화),천지인 12키(모음조화),69,126,1.8261,2591.15,28322,146.18,0,0,true
+mobile,mongolian,prose,mn-prose-1,B1 단어추천,천지인 12키(모음조화),69,53,0.7681,1426.86,15447,268.01,8,15.09,true
+mobile,mongolian,prose,mn-prose-1,B0 기본,몽골 표준 35키 키릴,69,71,1.029,1503.16,24748,167.29,0,0,true
+mobile,mongolian,prose,mn-prose-1,B1 단어추천,몽골 표준 35키 키릴,69,38,0.5507,1148.78,14431,286.88,8,21.05,true
+pc,mongolian,prose,mn-prose-1,PC 표준(B0),한글 2벌식 PC IME,69,77,1.1159,5757.81,28169,146.97,0,0,true
+pc,mongolian,prose,mn-prose-1,PC 표준(B0),몽골어 PC 키릴(MNS),69,69,1,3962.9,20627,200.71,0,0,true
+mobile,mongolian,prose,mn-prose-2,B0 기본(모음조화),천지인 12키(모음조화),73,127,1.7397,2519.87,27989,156.49,0,0,true
+mobile,mongolian,prose,mn-prose-2,B1 단어추천,천지인 12키(모음조화),73,49,0.6712,1428.09,16716,262.02,10,20.41,true
+mobile,mongolian,prose,mn-prose-2,B0 기본,몽골 표준 35키 키릴,73,75,1.0274,1678.36,26888,162.9,0,0,true
+mobile,mongolian,prose,mn-prose-2,B1 단어추천,몽골 표준 35키 키릴,73,41,0.5616,1421.26,18063,242.48,10,24.39,true
+pc,mongolian,prose,mn-prose-2,PC 표준(B0),한글 2벌식 PC IME,73,76,1.0411,5323.11,26077,167.96,0,0,true
+pc,mongolian,prose,mn-prose-2,PC 표준(B0),몽골어 PC 키릴(MNS),73,73,1,4400.39,23054,189.99,0,0,true
+mobile,mongolian,prose,mn-prose-3,B0 기본(모음조화),천지인 12키(모음조화),64,110,1.7188,2067.64,23675,162.2,0,0,true
+mobile,mongolian,prose,mn-prose-3,B1 단어추천,천지인 12키(모음조화),64,62,0.9688,1369.81,16505,232.66,6,9.68,true
+mobile,mongolian,prose,mn-prose-3,B0 기본,몽골 표준 35키 키릴,64,66,1.0313,1290.04,22477,170.84,0,0,true
+mobile,mongolian,prose,mn-prose-3,B1 단어추천,몽골 표준 35키 키릴,64,40,0.625,1108.69,15717,244.32,6,15,true
+pc,mongolian,prose,mn-prose-3,PC 표준(B0),한글 2벌식 PC IME,64,66,1.0313,5401.03,25828,148.68,0,0,true
+pc,mongolian,prose,mn-prose-3,PC 표준(B0),몽골어 PC 키릴(MNS),64,64,1,3213,18719,205.14,0,0,true
+mobile,mongolian,academic,mn-acad-1,B0 기본(모음조화),천지인 12키(모음조화),77,152,1.974,2966.7,33306,138.71,0,0,true
+mobile,mongolian,academic,mn-acad-1,B1 단어추천,천지인 12키(모음조화),77,55,0.7143,1514,16405,281.62,8,14.55,true
+mobile,mongolian,academic,mn-acad-1,B0 기본,몽골 표준 35키 키릴,77,81,1.0519,1922.42,30604,150.96,0,0,true
+mobile,mongolian,academic,mn-acad-1,B1 단어추천,몽골 표준 35키 키릴,77,39,0.5065,1261.11,15705,294.17,8,20.51,true
+pc,mongolian,academic,mn-acad-1,PC 표준(B0),한글 2벌식 PC IME,77,87,1.1299,7167.19,33457,138.09,0,0,true
+pc,mongolian,academic,mn-acad-1,PC 표준(B0),몽골어 PC 키릴(MNS),77,77,1,5557.43,27119,170.36,0,0,true
+mobile,mongolian,academic,mn-acad-2,B0 기본(모음조화),천지인 12키(모음조화),86,156,1.814,3201.17,34753,148.48,0,0,true
+mobile,mongolian,academic,mn-acad-2,B1 단어추천,천지인 12키(모음조화),86,53,0.6163,1528.48,17457,295.58,10,18.87,true
+mobile,mongolian,academic,mn-acad-2,B0 기본,몽골 표준 35키 키릴,86,88,1.0233,1992.78,32640,158.09,0,0,true
+mobile,mongolian,academic,mn-acad-2,B1 단어추천,몽골 표준 35키 키릴,86,40,0.4651,1308.51,16945,304.51,10,25,true
+pc,mongolian,academic,mn-acad-2,PC 표준(B0),한글 2벌식 PC IME,86,88,1.0233,6344.88,31082,166.01,0,0,true
+pc,mongolian,academic,mn-acad-2,PC 표준(B0),몽골어 PC 키릴(MNS),86,86,1,5350.83,28334,182.11,0,0,true
+mobile,mongolian,academic,mn-acad-3,B0 기본(모음조화),천지인 12키(모음조화),73,139,1.9041,2486.65,28839,151.88,0,0,true
+mobile,mongolian,academic,mn-acad-3,B1 단어추천,천지인 12키(모음조화),73,48,0.6575,1154.04,14290,306.51,7,14.58,true
+mobile,mongolian,academic,mn-acad-3,B0 기본,몽골 표준 35키 키릴,73,75,1.0274,1702.9,27584,158.79,0,0,true
+mobile,mongolian,academic,mn-acad-3,B1 단어추천,몽골 표준 35키 키릴,73,36,0.4932,1111.21,15160,288.92,7,19.44,true
+pc,mongolian,academic,mn-acad-3,PC 표준(B0),한글 2벌식 PC IME,73,78,1.0685,5807.04,28941,151.34,0,0,true
+pc,mongolian,academic,mn-acad-3,PC 표준(B0),몽골어 PC 키릴(MNS),73,73,1,4646.44,23884,183.39,0,0,true

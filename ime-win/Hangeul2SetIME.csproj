@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RuntimeFrameworkVersion>9.0.22</RuntimeFrameworkVersion>
+    <Version>0.1.1</Version>
+    <Product>한글 2벌식 다국어 IME (일·중·몽)</Product>
+    <AssemblyName>Hangeul2SetIME</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="data\*.json" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>한글 천지인·두벌식 기반 다국어(일본어·중국어·몽골어) 입력 체계 설계 및 정량 비교 연구</title>
+  <style>
+    @page { size: A4; margin: 18mm 18mm 20mm 18mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      color: #0f172a;
+      background: #ffffff;
+      line-height: 1.66;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 24px;
+      font-size: 13.2px;
+    }
+    header.paper-head {
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+    h1 { font-size: 20px; line-height: 1.38; margin: 0 0 10px 0; font-weight: 800; }
+    .meta { font-size: 12px; color: #475569; }
+    .abstract {
+      background: #f8fafc;
+      border-left: 4px solid #0f766e;
+      padding: 14px 18px;
+      margin: 18px 0 24px 0;
+      border-radius: 4px;
+    }
+    .abstract h2 { margin-top: 0; font-size: 14px; color: #0f766e; border: none; padding: 0; }
+    h2 {
+      font-size: 15.5px;
+      margin: 24px 0 10px 0;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #cbd5e1;
+      color: #0f172a;
+    }
+    h3 { font-size: 13.8px; margin: 15px 0 6px 0; color: #1e293b; }
+    p { margin: 8px 0; text-align: justify; }
+    ul, ol { margin: 8px 0; padding-left: 22px; }
+    li { margin-bottom: 5px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px 0;
+      font-size: 11.8px;
+    }
+    th, td {
+      border-bottom: 1px solid #e2e8f0;
+      padding: 6px 8px;
+      text-align: left;
+    }
+    th {
+      background: #f1f5f9;
+      border-top: 2px solid #334155;
+      border-bottom: 1.5px solid #334155;
+      font-weight: 700;
+    }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    tr.highlight { background: #fefce8; font-weight: 700; }
+    figure {
+      margin: 18px 0;
+      padding: 12px;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      background: #ffffff;
+      page-break-inside: avoid;
+      text-align: center;
+    }
+    figure svg { max-width: 100%; height: auto; }
+    figcaption { font-size: 11.5px; color: #475569; margin-top: 6px; }
+    code {
+      background: #f1f5f9;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-family: Consolas, monospace;
+      font-size: 11.8px;
+    }
+    .note {
+      font-size: 11.5px;
+      color: #475569;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      padding: 10px 14px;
+      border-radius: 6px;
+      margin: 12px 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="paper-head">
+    <h1>한글 천지인·두벌식 기반 다국어(일본어·중국어·몽골어) 입력 체계 설계 및<br/>채팅·문서작성 환경에서의 정량적 효율성 비교 연구</h1>
+    <div class="meta">
+      <strong>Key Comunicater 연구팀 (AntigravitySoft)</strong> · 2026년 11월 20일<br/>
+      결정론적 시뮬레이션 기준: <code>2026-11-21T00:59:17Z</code> · 27종 대본 / 207회 실행 / 207/207 원문 일치 · 일본어 모바일 45행은 목표 대본으로 물리 입력을 계획한 뒤, 목표를 받지 않는 실행기에서 키·방향·후보 순번을 재생했다. 일치율과 이동거리는 이 개발 사전·대본에서 얻은 모델 결과다. 사람의 입력 정확도나 실측 이동거리는 측정하지 않았다.
+    </div>
+  </header>
+
+  <section class="abstract">
+    <h2>초록 (Abstract)</h2>
+    <p>
+      본 연구는 훈민정음의 천(ㆍ)·지(ㅡ)·인(ㅣ) 원리에 기반한 모바일 <strong>천지인(12키)</strong>과 데스크톱 <strong>한글 2벌식</strong> 배열을 단일 음운 조합 인터페이스로 통합하여, 사용자가 외국어 자판을 새로 학습하지 않고도 <strong>일본어(가나·한자), 중국어(병음·성조·한자), 몽골어(키릴 35자)</strong>를 채팅 및 문서 작성 환경에서 입력할 수 있는 소프트웨어(웹 시뮬레이터, Windows 데스크톱 앱, 시스템 전역 2벌식 IME)를 구현하고 효율성을 정량 분석하였다.
+    </p>
+    <p>
+      3개 언어 × 3개 장르(일상 채팅, 문학 산문, 학술 논문) 총 27종 대본(207회 자동 실행)을 Fitts의 법칙·KLM 물리 좌표 모델로 검증한 결과:
+      (1) 모바일 일본어에서 천지인은 실제 초성 색인 경쟁 기반 초성 축약(<code>B2</code>) 적용 시 <strong>2.82 KSPC(-50.0%), 2,158.3 mm(-48.5%), 22.29초</strong>로 단축되어 일본어 플릭 기본(2,037.3 mm, 21.92초)과의 차이를 0.37초(일상 채팅 12.84초 vs 12.72초)까지 좁혔으며,
+      (2) 모바일 중국어 T1 성조+추천(<code>B1</code>)은 <strong>5.30 KSPC(32.73초)</strong>로 T1 기본(7.30 KSPC, 42.01초) 대비 타수를 27.4% 절감하였고, 데스크톱 PC 중국어에서는 한글 2벌식 IME가 성조 생략(<strong>3.02 vs 3.31 KSPC</strong>)과 <code>Shift+1~5</code> 성조 지정(<strong>3.93 vs 4.22 KSPC</strong>, 48.78초 vs 50.31초) 모두에서 현지 QWERTY 병음을 앞섰으며,
+      (3) 모바일 몽골어 12키 모음조화 매핑은 35자 전수 무손실 입력과 함께 35키 밀집 자판(문자 키 폭 5.0 mm) 대비 <strong>3배 넓은 15.0 mm 타겟 폭</strong>을 확보하면서도 <code>B1</code> 예측 조건에서 대등한 완주 시간(<strong>14.43초 vs 14.10초</strong>)을 달성하였다.
+    </p>
+    <p><strong>핵심어:</strong> 천지인 자판, 한글 2벌식, 다국어 IME, KSPC, Fitts의 법칙, 모음조화, 중국어 성조 순환, 일본어 받침 표기</p>
+  </section>
+
+  <h2>1. 서론 및 연구 질문</h2>
+  <p>
+    다국어 사용자는 일본어 12키 플릭, 중국어 9키 T9 병음, 몽골어 35키 키릴 배열처럼 언어마다 상이한 자판 구조를 매번 새로 습득해야 한다. 특히 몽골어 35자는 폭 64 mm 스마트폰 화면의 가로 12열에 배치되면서 문자 키 폭이 약 5.0 mm로 축소되어 오타 위험과 엄지 피로를 유발한다. 본 연구는 한글의 자모 분해·조합 체계를 공통 음운 엔진으로 삼아 다음 질문에 정량적으로 답한다: (1) 동일 원문 100% 생성 시 어느 언어·장르·기능 단계(<code>B0</code>/<code>B1</code>/<code>B2</code>)에서 이점과 한계가 발생하는가, (2) 중국어 T1 성조 순환키와 <code>B1</code> 접두 예측 결합 시 비용-이득 균형점은 어디인가, (3) PC 2벌식 기반 다국어 IME가 현지 QWERTY 입력기 대비 어떤 성능을 보이는가.
+  </p>
+
+  <h2>2. 언어별 음운 매핑 및 오토마타 설계</h2>
+  <ul>
+    <li><strong>일본어 (<code>pilot-3</code> 받침 + <code>pilot-4</code> 발음/표기 분리 + <code>B2</code> 초성 색인)</strong>: 청·탁음 분리(<code>ㄱ</code>→<code>が</code>행, <code>ㅋ</code>→<code>か</code>행 등), <code>ㅡ</code>·<code>ㅓ</code> 조기 매핑, 발음 <code>ん</code>=받침 <code>ㅇ</code>, 촉음 <code>っ</code>=받침 <code>ㅅ</code> 규약, 주제 조사 <code>/wa/→は</code> 분리 처리 및 확장 사전 471항목 기반 모라 초성열 경쟁 색인을 적용하였다.</li>
+    <li><strong>중국어 (<code>zh-cheonjiin-t1-v1</code> 및 무성조 음절 격리)</strong>: 구현 사전 377개 한글 음절 매핑과 성조 태그 842개 엔트리를 연결하였으며, 우하단 <code>성조</code> 키(1→2→3→4→1, 경성 5·미지정 0 분리) 적용 시 무성조로 자동 확정된 앞 음절을 즉시 잠금 청크(<code>lockedSegments</code>)로 격리해 성조 소급 오염을 원천 차단하였다.</li>
+    <li><strong>몽골어 (<code>mn-cheonjiin-vh-v1</code> 35자 전단사 + 무지연 방출)</strong>: 양성·음성·중성 13개 모음을 천지인 <code>ㆍ/ㅡ/ㅣ</code> 3키에 모음조화 원리대로 매핑하고 22개 자음·부호를 7자음군에 배치하여 35자 전수 무손실 입력을 구현하였다. PC 2벌식과 Windows IME는 결합 가능성이 있는 <code>ㅗ/ㅜ</code> 2모음만 1타 대기하고 나머지 33자는 키다운 즉시 방출한다.</li>
+  </ul>
+
+  <h2>3. 실험 방법, 물리 모델 및 가정</h2>
+  <p>
+    일상 채팅(<code>daily</code> 9종), 문학 산문(<code>prose</code> 9종), 학술 논문(<code>academic</code> 9종) 등 총 27개 대본을 구축하고, 6.1인치 스마트폰(64×44 mm) 및 19.05 mm 피치 PC QWERTY 물리 좌표로 유클리드 이동거리(D<sub>i</sub>)와 Fitts 이동시간(MT<sub>i</sub> = 50 + 150 log<sub>2</sub>(D<sub>i</sub>/W<sub>i</sub> + 1) ms, 동일 키 연타 75 ms, 플릭 드래그 10 mm, 후보 탐색 160 + 60×rank ms)을 산출하였다. PC 후보 선택은 1순위 <code>Space</code>(110 mm), <code>2~9</code>순위 숫자키(18 mm) 좌표를 사용하며 PC 중국어 성조 지정에는 양측 모두 <code>Shift+1~5</code> 비용을 대칭 부과하였다.
+  </p>
+  <div class="note">
+    <strong>방법론적 구분 및 가정:</strong> (1) 본 수치는 결정론적 시뮬레이션 결과이며 실제 인간 참가자 실험(M7)과는 분리된다. (2) 일본어 플릭에는 키 도달 + 10 mm 드래그의 보수적 2단계 모형을 적용하였으므로 숙련자의 탄도형 플릭은 모델보다 빠를 수 있다. (3) 대본은 내장 사전 기반의 <strong>사전 내 어휘 상한(In-Vocabulary Ceiling)</strong> 평가이며, 미등록 신조어·고유명사 자유 작문 오차는 별도 후속 과제이다.
+  </div>
+
+  <h2>4. 실험 결과 및 분석</h2>
+
+  <h3>4.1 모바일(스마트폰) 다국어 비교 (27종 대본 평균)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>언어</th><th>조건</th><th>자판</th><th class="num">KSPC</th><th class="num">이동거리(mm)</th><th class="num">Fitts 시간(s)</th><th class="num">모델 CPM</th><th class="num">후보비율</th><th class="num">일치</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>일본어</td><td>B0 기본</td><td>천지인 12키</td><td class="num">5.64</td><td class="num">4,188.1</td><td class="num">41.77</td><td class="num">43.7</td><td class="num">3.6%</td><td class="num">100%</td></tr>
+      <tr><td>일본어</td><td>B1 단어추천</td><td>천지인 12키</td><td class="num">3.47</td><td class="num">2,824.4</td><td class="num">28.29</td><td class="num">65.1</td><td class="num">7.3%</td><td class="num">100%</td></tr>
+      <tr class="highlight"><td>일본어</td><td>B2 초성축약</td><td>천지인 12키</td><td class="num">2.82</td><td class="num">2,158.3</td><td class="num">22.29</td><td class="num">82.3</td><td class="num">9.6%</td><td class="num">100%</td></tr>
+      <tr><td>일본어</td><td>B0 기본</td><td>일본어 12키 플릭</td><td class="num">2.08</td><td class="num">2,037.3</td><td class="num">21.92</td><td class="num">84.8</td><td class="num">9.7%</td><td class="num">100%</td></tr>
+      <tr><td>일본어</td><td>B1 단어추천</td><td>일본어 12키 플릭</td><td class="num">1.43</td><td class="num">1,538.1</td><td class="num">16.52</td><td class="num">111.2</td><td class="num">17.6%</td><td class="num">100%</td></tr>
+      <tr><td>중국어</td><td>성조생략(B0)</td><td>천지인 12키</td><td class="num">4.98</td><td class="num">2,759.9</td><td class="num">31.31</td><td class="num">48.4</td><td class="num">10.2%</td><td class="num">100%</td></tr>
+      <tr><td>중국어</td><td>T1성조순환(B0)</td><td>천지인 12키</td><td class="num">7.30</td><td class="num">3,851.8</td><td class="num">42.01</td><td class="num">36.1</td><td class="num">6.9%</td><td class="num">100%</td></tr>
+      <tr class="highlight"><td>중국어</td><td>T1성조+추천(B1)</td><td>천지인 12키</td><td class="num">5.30</td><td class="num">2,957.4</td><td class="num">32.73</td><td class="num">46.6</td><td class="num">9.6%</td><td class="num">100%</td></tr>
+      <tr><td>중국어</td><td>성조생략(B0)</td><td>중국 표준 9키(T9)</td><td class="num">3.47</td><td class="num">2,172.9</td><td class="num">24.45</td><td class="num">62.6</td><td class="num">14.6%</td><td class="num">100%</td></tr>
+      <tr><td>중국어</td><td>T1성조지정(B0)</td><td>중국 표준 9키(T9)</td><td class="num">6.08</td><td class="num">3,587.7</td><td class="num">37.99</td><td class="num">40.1</td><td class="num">8.3%</td><td class="num">100%</td></tr>
+      <tr><td>중국어</td><td>T1성조+추천(B1)</td><td>중국 표준 9키(T9)</td><td class="num">4.40</td><td class="num">2,668.8</td><td class="num">29.39</td><td class="num">52.0</td><td class="num">11.6%</td><td class="num">100%</td></tr>
+      <tr><td>몽골어</td><td>B0 기본(모음조화)</td><td>천지인 12키(모음조화)</td><td class="num">1.87</td><td class="num">2,344.8</td><td class="num">25.88</td><td class="num">144.4</td><td class="num">0.0%</td><td class="num">100%</td></tr>
+      <tr class="highlight"><td>몽골어</td><td>B1 단어추천</td><td>천지인 12키(모음조화)</td><td class="num">0.78</td><td class="num">1,282.0</td><td class="num">14.43</td><td class="num">258.6</td><td class="num">15.6%</td><td class="num">100%</td></tr>
+      <tr><td>몽골어</td><td>B0 기본</td><td>몽골 표준 35키 키릴</td><td class="num">1.04</td><td class="num">1,435.6</td><td class="num">23.37</td><td class="num">162.0</td><td class="num">0.0%</td><td class="num">100%</td></tr>
+      <tr><td>몽골어</td><td>B1 단어추천</td><td>몽골 표준 35키 키릴</td><td class="num">0.57</td><td class="num">1,096.7</td><td class="num">14.10</td><td class="num">265.0</td><td class="num">20.9%</td><td class="num">100%</td></tr>
+    </tbody>
+  </table>
+
+  <figure>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+  <rect width="760" height="370" fill="#ffffff" rx="8"/>
+  <text x="380" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">모바일 언어별 글자당 평균 키 조작 횟수 (KSPC)</text>
+  <text x="380" y="47" text-anchor="middle" font-size="11" fill="#64748b">핵심 조건(B0·B1·B2) 기준 27종 대본 시뮬레이션 (단위: KSPC (타/글자))</text>
+  <line x1="70" y1="68" x2="70" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="70" y1="290" x2="730" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="70" y1="290.0" x2="730" y2="290.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="294.0" text-anchor="end" font-size="11" fill="#475569">0.0</text>
+  <line x1="70" y1="234.5" x2="730" y2="234.5" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="238.5" text-anchor="end" font-size="11" fill="#475569">1.6</text>
+  <line x1="70" y1="179.0" x2="730" y2="179.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="183.0" text-anchor="end" font-size="11" fill="#475569">3.2</text>
+  <line x1="70" y1="123.5" x2="730" y2="123.5" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="127.5" text-anchor="end" font-size="11" fill="#475569">4.9</text>
+  <line x1="70" y1="68.0" x2="730" y2="68.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="72.0" text-anchor="end" font-size="11" fill="#475569">6.5</text>
+  <rect x="91.0" y="97.0" width="54.0" height="193.0" rx="4" fill="#f59e0b"/>
+  <text x="118.0" y="92.0" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">5.64</text>
+  <text x="118.0" y="306" text-anchor="middle" font-size="10" fill="#334155">천지인 B0</text>
+  <rect x="153.0" y="193.5" width="54.0" height="96.5" rx="4" fill="#d97706"/>
+  <text x="180.0" y="188.5" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">2.82</text>
+  <text x="180.0" y="306" text-anchor="middle" font-size="10" fill="#334155">천지인 B2</text>
+  <rect x="215.0" y="218.7" width="54.0" height="71.3" rx="4" fill="#10b981"/>
+  <text x="242.0" y="213.7" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">2.08</text>
+  <text x="242.0" y="306" text-anchor="middle" font-size="10" fill="#334155">플릭 B0</text>
+  <text x="180.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🇯🇵 일본어 (9종)</text>
+  <rect x="311.0" y="119.7" width="54.0" height="170.3" rx="4" fill="#f59e0b"/>
+  <text x="338.0" y="114.7" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">4.98</text>
+  <text x="338.0" y="306" text-anchor="middle" font-size="10" fill="#334155">천지인 생략</text>
+  <rect x="373.0" y="108.8" width="54.0" height="181.2" rx="4" fill="#d97706"/>
+  <text x="400.0" y="103.8" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">5.30</text>
+  <text x="400.0" y="306" text-anchor="middle" font-size="10" fill="#334155">천지인 T1+B1</text>
+  <rect x="435.0" y="171.4" width="54.0" height="118.6" rx="4" fill="#10b981"/>
+  <text x="462.0" y="166.4" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">3.47</text>
+  <text x="462.0" y="306" text-anchor="middle" font-size="10" fill="#334155">9키 생략</text>
+  <text x="400.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🇨🇳 중국어 (9종)</text>
+  <rect x="531.0" y="226.2" width="54.0" height="63.8" rx="4" fill="#f59e0b"/>
+  <text x="558.0" y="221.2" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">1.87</text>
+  <text x="558.0" y="306" text-anchor="middle" font-size="10" fill="#334155">천지인 B0</text>
+  <rect x="593.0" y="263.4" width="54.0" height="26.6" rx="4" fill="#d97706"/>
+  <text x="620.0" y="258.4" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">0.78</text>
+  <text x="620.0" y="306" text-anchor="middle" font-size="10" fill="#334155">천지인 B1</text>
+  <rect x="655.0" y="254.3" width="54.0" height="35.7" rx="4" fill="#2563eb"/>
+  <text x="682.0" y="249.3" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">1.04</text>
+  <text x="682.0" y="306" text-anchor="middle" font-size="10" fill="#334155">35키 B0</text>
+  <text x="620.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🇲🇳 몽골어 (9종)</text>
+</svg>
+    <figcaption>그림 1. 모바일 언어별 주요 조건(B0·B1·B2) 평균 KSPC 비교</figcaption>
+  </figure>
+
+  <figure>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+  <rect width="760" height="370" fill="#ffffff" rx="8"/>
+  <text x="380" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">모바일 언어별 대본 완주 평균 엄지 이동 거리 (mm)</text>
+  <text x="380" y="47" text-anchor="middle" font-size="11" fill="#64748b">6.1인치(64×44mm) 자판 물리 좌표 유클리드 합산 + 플릭 드래그 (단위: mm)</text>
+  <line x1="70" y1="68" x2="70" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="70" y1="290" x2="730" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="70" y1="290.0" x2="730" y2="290.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="294.0" text-anchor="end" font-size="11" fill="#475569">0.0</text>
+  <line x1="70" y1="234.5" x2="730" y2="234.5" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="238.5" text-anchor="end" font-size="11" fill="#475569">1204.1</text>
+  <line x1="70" y1="179.0" x2="730" y2="179.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="183.0" text-anchor="end" font-size="11" fill="#475569">2408.1</text>
+  <line x1="70" y1="123.5" x2="730" y2="123.5" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="127.5" text-anchor="end" font-size="11" fill="#475569">3612.2</text>
+  <line x1="70" y1="68.0" x2="730" y2="68.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="72.0" text-anchor="end" font-size="11" fill="#475569">4816.3</text>
+  <rect x="122.0" y="97.0" width="54.0" height="193.0" rx="4" fill="#f59e0b"/>
+  <text x="149.0" y="92.0" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">4188.1</text>
+  <text x="149.0" y="306" text-anchor="middle" font-size="10" fill="#334155">천지인</text>
+  <rect x="184.0" y="196.1" width="54.0" height="93.9" rx="4" fill="#10b981"/>
+  <text x="211.0" y="191.1" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">2037.3</text>
+  <text x="211.0" y="306" text-anchor="middle" font-size="10" fill="#334155">12키 플릭</text>
+  <text x="180.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🇯🇵 일본어 (B0)</text>
+  <rect x="342.0" y="162.8" width="54.0" height="127.2" rx="4" fill="#f59e0b"/>
+  <text x="369.0" y="157.8" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">2759.9</text>
+  <text x="369.0" y="306" text-anchor="middle" font-size="10" fill="#334155">천지인</text>
+  <rect x="404.0" y="189.8" width="54.0" height="100.2" rx="4" fill="#10b981"/>
+  <text x="431.0" y="184.8" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">2172.9</text>
+  <text x="431.0" y="306" text-anchor="middle" font-size="10" fill="#334155">9키 T9</text>
+  <text x="400.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🇨🇳 중국어 (생략)</text>
+  <rect x="562.0" y="181.9" width="54.0" height="108.1" rx="4" fill="#f59e0b"/>
+  <text x="589.0" y="176.9" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">2344.8</text>
+  <text x="589.0" y="306" text-anchor="middle" font-size="10" fill="#334155">천지인 12키</text>
+  <rect x="624.0" y="223.8" width="54.0" height="66.2" rx="4" fill="#2563eb"/>
+  <text x="651.0" y="218.8" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">1435.6</text>
+  <text x="651.0" y="306" text-anchor="middle" font-size="10" fill="#334155">표준 35키</text>
+  <text x="620.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🇲🇳 몽골어 (B0)</text>
+</svg>
+    <figcaption>그림 2. 모바일 언어별 대본 완주 평균 엄지 이동거리 (mm)</figcaption>
+  </figure>
+
+  <h3>4.2 데스크톱 PC 환경 (한글 2벌식 IME vs 현지 표준 PC 자판)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>언어</th><th>조건</th><th>자판</th><th class="num">KSPC</th><th class="num">이동거리(mm)</th><th class="num">Fitts 시간(s)</th><th class="num">모델 CPM</th><th class="num">일치</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>일본어</td><td>PC 표준(B0)</td><td>한글 2벌식 PC IME</td><td class="num">2.84</td><td class="num">7,440.6</td><td class="num">35.77</td><td class="num">51.0</td><td class="num">100%</td></tr>
+      <tr><td>일본어</td><td>PC 표준(B0)</td><td>일본어 로마자 QWERTY</td><td class="num">2.74</td><td class="num">5,051.1</td><td class="num">26.83</td><td class="num">67.8</td><td class="num">100%</td></tr>
+      <tr class="highlight"><td>중국어</td><td>PC 성조생략</td><td>한글 2벌식 PC IME</td><td class="num">3.02</td><td class="num">5,918.9</td><td class="num">29.75</td><td class="num">50.7</td><td class="num">100%</td></tr>
+      <tr><td>중국어</td><td>PC 성조생략</td><td>중국어 QWERTY 병음</td><td class="num">3.31</td><td class="num">5,487.5</td><td class="num">29.89</td><td class="num">50.8</td><td class="num">100%</td></tr>
+      <tr class="highlight"><td>중국어</td><td>PC 성조지정</td><td>한글 2벌식 PC IME</td><td class="num">3.93</td><td class="num">10,067.3</td><td class="num">48.78</td><td class="num">31.0</td><td class="num">100%</td></tr>
+      <tr><td>중국어</td><td>PC 성조지정</td><td>중국어 QWERTY 병음</td><td class="num">4.22</td><td class="num">10,179.6</td><td class="num">50.31</td><td class="num">30.3</td><td class="num">100%</td></tr>
+      <tr><td>몽골어</td><td>PC 표준(B0)</td><td>한글 2벌식 PC IME</td><td class="num">1.08</td><td class="num">5,175.4</td><td class="num">24.86</td><td class="num">151.7</td><td class="num">100%</td></tr>
+      <tr><td>몽골어</td><td>PC 표준(B0)</td><td>몽골어 PC 키릴(MNS)</td><td class="num">1.00</td><td class="num">3,818.8</td><td class="num">19.95</td><td class="num">190.9</td><td class="num">100%</td></tr>
+    </tbody>
+  </table>
+
+  <figure>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+  <rect width="760" height="370" fill="#ffffff" rx="8"/>
+  <text x="380" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">PC 데스크톱: 한글 2벌식 다국어 IME vs 현지 표준 PC 자판 (KSPC)</text>
+  <text x="380" y="47" text-anchor="middle" font-size="11" fill="#64748b">19.05mm 피치 물리 QWERTY 기준 (27종 대본) (단위: KSPC (타/글자))</text>
+  <line x1="70" y1="68" x2="70" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="70" y1="290" x2="730" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="70" y1="290.0" x2="730" y2="290.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="294.0" text-anchor="end" font-size="11" fill="#475569">0.0</text>
+  <line x1="70" y1="234.5" x2="730" y2="234.5" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="238.5" text-anchor="end" font-size="11" fill="#475569">1.0</text>
+  <line x1="70" y1="179.0" x2="730" y2="179.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="183.0" text-anchor="end" font-size="11" fill="#475569">1.9</text>
+  <line x1="70" y1="123.5" x2="730" y2="123.5" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="127.5" text-anchor="end" font-size="11" fill="#475569">2.9</text>
+  <line x1="70" y1="68.0" x2="730" y2="68.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="72.0" text-anchor="end" font-size="11" fill="#475569">3.8</text>
+  <rect x="122.0" y="124.2" width="54.0" height="165.8" rx="4" fill="#0ea5e9"/>
+  <text x="149.0" y="119.2" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">2.84</text>
+  <text x="149.0" y="306" text-anchor="middle" font-size="10" fill="#334155">2벌식 IME</text>
+  <rect x="184.0" y="130.5" width="54.0" height="159.5" rx="4" fill="#10b981"/>
+  <text x="211.0" y="125.5" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">2.74</text>
+  <text x="211.0" y="306" text-anchor="middle" font-size="10" fill="#334155">로마자 QWERTY</text>
+  <text x="180.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🇯🇵 일본어 PC</text>
+  <rect x="342.0" y="114.2" width="54.0" height="175.8" rx="4" fill="#0ea5e9"/>
+  <text x="369.0" y="109.2" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">3.02</text>
+  <text x="369.0" y="306" text-anchor="middle" font-size="10" fill="#334155">2벌식 IME</text>
+  <rect x="404.0" y="97.0" width="54.0" height="193.0" rx="4" fill="#10b981"/>
+  <text x="431.0" y="92.0" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">3.31</text>
+  <text x="431.0" y="306" text-anchor="middle" font-size="10" fill="#334155">QWERTY 병음</text>
+  <text x="400.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🇨🇳 중국어 PC (성조생략)</text>
+  <rect x="562.0" y="227.2" width="54.0" height="62.8" rx="4" fill="#0ea5e9"/>
+  <text x="589.0" y="222.2" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">1.08</text>
+  <text x="589.0" y="306" text-anchor="middle" font-size="10" fill="#334155">2벌식 IME</text>
+  <rect x="624.0" y="231.7" width="54.0" height="58.3" rx="4" fill="#2563eb"/>
+  <text x="651.0" y="226.7" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">1.00</text>
+  <text x="651.0" y="306" text-anchor="middle" font-size="10" fill="#334155">PC 키릴(MNS)</text>
+  <text x="620.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🇲🇳 몽골어 PC</text>
+</svg>
+    <figcaption>그림 3. 데스크톱 PC 환경 한글 2벌식 다국어 IME vs 현지 표준 자판 KSPC 비교</figcaption>
+  </figure>
+
+  <figure>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+  <rect width="760" height="370" fill="#ffffff" rx="8"/>
+  <text x="380" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">채팅(Daily) vs 문서(Prose/Academic) 천지인 Fitts 예측 완주 시간</text>
+  <text x="380" y="47" text-anchor="middle" font-size="11" fill="#64748b">장르별 3종 대본 평균 완주 시간 비교 (단위: 초 (s))</text>
+  <line x1="70" y1="68" x2="70" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="70" y1="290" x2="730" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="70" y1="290.0" x2="730" y2="290.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="294.0" text-anchor="end" font-size="11" fill="#475569">0.0</text>
+  <line x1="70" y1="234.5" x2="730" y2="234.5" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="238.5" text-anchor="end" font-size="11" fill="#475569">15.9</text>
+  <line x1="70" y1="179.0" x2="730" y2="179.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="183.0" text-anchor="end" font-size="11" fill="#475569">31.9</text>
+  <line x1="70" y1="123.5" x2="730" y2="123.5" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="127.5" text-anchor="end" font-size="11" fill="#475569">47.8</text>
+  <line x1="70" y1="68.0" x2="730" y2="68.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="72.0" text-anchor="end" font-size="11" fill="#475569">63.7</text>
+  <rect x="91.0" y="202.0" width="54.0" height="88.0" rx="4" fill="#10b981"/>
+  <text x="118.0" y="197.0" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">25.26</text>
+  <text x="118.0" y="306" text-anchor="middle" font-size="10" fill="#334155">일본어</text>
+  <rect x="153.0" y="179.4" width="54.0" height="110.6" rx="4" fill="#f59e0b"/>
+  <text x="180.0" y="174.4" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">31.76</text>
+  <text x="180.0" y="306" text-anchor="middle" font-size="10" fill="#334155">중국어(T1)</text>
+  <rect x="215.0" y="224.9" width="54.0" height="65.1" rx="4" fill="#2563eb"/>
+  <text x="242.0" y="219.9" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">18.68</text>
+  <text x="242.0" y="306" text-anchor="middle" font-size="10" fill="#334155">몽골어</text>
+  <text x="180.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">💬 일상 채팅 (Daily)</text>
+  <rect x="311.0" y="134.5" width="54.0" height="155.5" rx="4" fill="#10b981"/>
+  <text x="338.0" y="129.5" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">44.64</text>
+  <text x="338.0" y="306" text-anchor="middle" font-size="10" fill="#334155">일본어</text>
+  <rect x="373.0" y="137.9" width="54.0" height="152.1" rx="4" fill="#f59e0b"/>
+  <text x="400.0" y="132.9" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">43.68</text>
+  <text x="400.0" y="306" text-anchor="middle" font-size="10" fill="#334155">중국어(T1)</text>
+  <rect x="435.0" y="197.1" width="54.0" height="92.9" rx="4" fill="#2563eb"/>
+  <text x="462.0" y="192.1" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">26.66</text>
+  <text x="462.0" y="306" text-anchor="middle" font-size="10" fill="#334155">몽골어</text>
+  <text x="400.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">📝 문학 산문 (Prose)</text>
+  <rect x="531.0" y="97.0" width="54.0" height="193.0" rx="4" fill="#10b981"/>
+  <text x="558.0" y="92.0" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">55.43</text>
+  <text x="558.0" y="306" text-anchor="middle" font-size="10" fill="#334155">일본어</text>
+  <rect x="593.0" y="113.8" width="54.0" height="176.2" rx="4" fill="#f59e0b"/>
+  <text x="620.0" y="108.8" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">50.59</text>
+  <text x="620.0" y="306" text-anchor="middle" font-size="10" fill="#334155">중국어(T1)</text>
+  <rect x="655.0" y="177.5" width="54.0" height="112.5" rx="4" fill="#2563eb"/>
+  <text x="682.0" y="172.5" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">32.30</text>
+  <text x="682.0" y="306" text-anchor="middle" font-size="10" fill="#334155">몽골어</text>
+  <text x="620.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🎓 학술 논문 (Academic)</text>
+</svg>
+    <figcaption>그림 4. 장르별(채팅 Daily vs 산문 Prose vs 학술 Academic) 천지인 Fitts 예측 시간</figcaption>
+  </figure>
+
+  <h2>5. 한계 및 결론</h2>
+  <p>
+    본 연구의 천지인 12키와 한글 2벌식 기반 다국어 입력 체계는 27종 대본·207회 실행 중 207/207회 원문 일치 및 독립 실행형 Windows IME·PWA 배포판 구성을 통해 실용성을 입증하였다. 향후 인간 피험자 대조 실험(M7), 대규모 오픈 코퍼스 사전 확장, 정식 Windows TSF 드라이버 통합을 진행할 계획이다.
+  </p>
+</body>
+</html>

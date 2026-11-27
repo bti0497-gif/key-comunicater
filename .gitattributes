@@ -1,0 +1,15 @@
+# Preserve the bytes used by build identities, replay adapters and evidence hashes.
+/docs/verification/** -text
+/src/** -text
+/server/** -text
+/scripts/** -text
+/package.json -text
+/package-lock.json -text
+/tsconfig.json -text
+/vite.config.ts -text
+/index.html -text
+
+# Release manifests checksum these inputs and hosted paper files byte for byte.
+/public/** -text
+/website/scripts/stage-hosting.mjs -text
+/docs/paper/** -text

@@ -1,0 +1,6 @@
+{
+  "name": "Dual Mobile Keyboard Simulator & Efficiency Benchmark",
+  "description": "Side-by-side smartphone simulator comparing Cheonjiin (Korean) and Japanese 12-key Flick keyboards with real-time speed, accuracy, and typing efficiency analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

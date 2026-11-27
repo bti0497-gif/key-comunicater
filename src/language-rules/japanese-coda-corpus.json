@@ -1,0 +1,85 @@
+{
+  "id": "ja-coda-development-1",
+  "version": "1",
+  "studyPhase": "development",
+  "recordPurpose": "validation",
+  "source": "User coda decision 2026-10-22 examples + project-authored spelling contrasts; no external quotation/native review",
+  "usageRights": "project-authored development/validation; not independent evaluation or participant data",
+  "scripts": [
+    {
+      "id": "coda-basic",
+      "title": "홍·상포·촉음·큰つ 대립",
+      "text": "ほん\nさんぽ\nきて\nきって\nまて\nまって\nつ\nかっ",
+      "reading": "ほん\nさんぽ\nきて\nきって\nまて\nまって\nつ\nかっ",
+      "features": [
+        "nasal",
+        "sokuon",
+        "large-tsu",
+        "contrast"
+      ]
+    },
+    {
+      "id": "coda-boundaries",
+      "title": "모음·자음·요음·어말·공백·빈 줄",
+      "text": "かんあ かんか\nきゃん、きゃっ。\n\nうん",
+      "reading": "かんあ かんか\nきゃん、きゃっ。\n\nうん",
+      "features": [
+        "vowel-boundary",
+        "consonant-boundary",
+        "yoon-coda",
+        "word-final",
+        "space",
+        "LF"
+      ]
+    },
+    {
+      "id": "coda-representative",
+      "title": "시뇨우·쿄우·今日·큰요",
+      "text": "しにょう\nきょう\n今日\nきよ",
+      "reading": "しにょう\nきょう\nきょう\nきよ",
+      "features": [
+        "unchanged-yoon",
+        "declared-reading"
+      ]
+    },
+    {
+      "id": "coda-conversion",
+      "title": "받침 읽기와 기존 한자 후보",
+      "text": "今日、天気。\n転記、今日。",
+      "reading": "きょう、てんき。\nてんき、きょう。",
+      "features": [
+        "reading-versus-conversion",
+        "candidate-rank"
+      ]
+    },
+    {
+      "id": "coda-standalone",
+      "title": "단독·연속 특수음 미지원",
+      "text": "ん\nっ\nかんん\nかっっ",
+      "reading": "ん\nっ\nかんん\nかっっ",
+      "features": [
+        "unsupported-standalone",
+        "consecutive-special"
+      ]
+    },
+    {
+      "id": "coda-unsupported",
+      "title": "미지원 본음·기호 보존",
+      "text": "ゔぁいおりん・🦊",
+      "reading": "ゔぁいおりん・🦊",
+      "features": [
+        "unsupported-base",
+        "symbol"
+      ]
+    },
+    {
+      "id": "coda-legacy-special",
+      "title": "옛 폰 특례의 새 규칙 한계",
+      "text": "ふぉん",
+      "reading": "ふぉん",
+      "features": [
+        "legacy-special-conflict"
+      ]
+    }
+  ]
+}

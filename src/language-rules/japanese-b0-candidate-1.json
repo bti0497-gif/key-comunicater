@@ -1,0 +1,83 @@
+{
+  "sha256": "98e57339d993dcb46c4a9fdc226de949dba2f9672ff56f44c44b287448f3b218",
+  "content": {
+    "schema": 1,
+    "id": "ja-b0-candidate-1",
+    "lifecycle": "pilot",
+    "reviewStatus": "freeze-review-candidate-not-approved",
+    "task": "exact_text",
+    "feature": "B0",
+    "mode": "basic",
+    "language": "japanese",
+    "scope": "app Cheonjiin and internal Japanese 12-key; development/validation only",
+    "rule": {
+      "id": "ja-minimum",
+      "version": "ja-min-pilot-2",
+      "sha256": "3b9ff425b2fbef74d008ced209bb31ff17cfb16f7f5e06e0b99b2c0dbf61db1b"
+    },
+    "dictionary": {
+      "version": "built-in-1",
+      "sha256": "c545803cd8e3c5b3dcd797797156879d80304e15c03e08a6da6ce2cad8554ad3",
+      "policy": "fixed object/array order; candidates = unique reading, katakana, exact dictionary entries; no learning/prefix prediction in B0"
+    },
+    "versions": {
+      "engine": "1.0.3",
+      "mapping": "existing-table-1",
+      "dictionary": "built-in-1",
+      "planner": "verified-heuristic-4"
+    },
+    "adapters": {
+      "japanese": {
+        "id": "japanese-pointer-2",
+        "thresholdCssPx": 18,
+        "cancelDistanceCssPx": 96,
+        "primaryOnly": true,
+        "direction": "release-coordinate",
+        "capture": "originating-button",
+        "outsideKey": "allow within 96 CSS px",
+        "cancel": "pointercancel/lostcapture/blur or travel beyond 96 CSS px; no action"
+      },
+      "japaneseLayoutSha256": "b2bd1c734731f9b7893b13eea5a8b6528e801f9758c9b4e26f910cc680880f03",
+      "modifierSha256": "9425c196f2ebf0190a7ee9c8cb049d73ee7b1090997300a9d7113a3bbd3f7633",
+      "cheonjiin": "existing-table-1; each actual consonant/vowel cycle and next/space counted"
+    },
+    "model": {
+      "version": "assumed-action-1",
+      "tapMs": 160,
+      "flickExtraMs": 80,
+      "candidateSearchMs": 240,
+      "candidateRankMs": 80,
+      "commitMs": 160,
+      "assumption": "프로토타입 가정값. 인간 속도 측정값 아님.",
+      "distancePolicy": "미산출: 물리 좌표계 미보정",
+      "characterPolicy": "Unicode code points; spaces, punctuation and LF included",
+      "seed": null
+    },
+    "normalization": "original retained; CRLF/CR to LF only; no NFC/width/kana/semantic equivalence substitution",
+    "accuracy": "Unicode code points; spaces, punctuation, LF and empty lines included; exact generated === normalized target",
+    "cost": "all accepted physical actions through engine physicalFromAction/actionFromPhysical; candidate search/rank and modifiers/commit/corrections counted; cancelled gesture has no semantic action/cost",
+    "boundaries": {
+      "physicalKeyPolicy": "확정=같은 줄 유지; Enter=LF 줄바꿈; 전송=LF 없는 입력 완료; 공백/다음=현재 조합 상태에 따라 해석",
+      "plannerPolicy": "검증된 휴리스틱: 긴 사전 구간 우선, 같은 구간의 최소 동작 수; 전체 최소 타수/시간 보장 없음",
+      "keyboardReference": "프로젝트 자체 일본어 12키 플릭 배열; 특정 제품/OS/IME 버전 재현 아님",
+      "symbolPolicy": "공통 실험용 직접 기호 팔레트: 1탭, 실제 IME 모드 전환·스크롤 비용 미반영",
+      "dictionaryPolicy": "built-in-1 고정 순서; 접두사 추천, 천지인 초성 접두사; 실측 빈도·문맥 모델 없음",
+      "dictionaryMatches": []
+    },
+    "failurePolicy": "unsupported plan/candidate recorded as failed; retain partial raw logs; manual partial/cancelled session stored interrupted; no automatic success replacement",
+    "exclusionPolicy": "separate annotation with reason; raw retained; no outcome-based deletion",
+    "unsupported": [
+      "ぢゃ/ぢゅ/ぢょ in pilot standard path",
+      "standalone small vowels / ゔ standard path",
+      "・ / emoji / Latin direct input outside palette",
+      "unregistered kanji; unknown reading",
+      "B1/B2/B3, commercial IME, PC and other languages"
+    ],
+    "environmentLimits": [
+      "desktop pointer tested separately by interval; not human timing",
+      "touch emulation separate from physical smartphone",
+      "phonetics/orthography/learnability not native/expert approved"
+    ],
+    "sourceLinkage": "actual build source hashes and browser observations live in run.researchCapture; rule content in studyContext.ruleSet; dictionary content and replay source hashes in message.replay; this content binds their hashes"
+  }
+}

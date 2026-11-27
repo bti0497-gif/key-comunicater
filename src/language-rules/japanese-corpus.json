@@ -1,0 +1,21 @@
+{
+  "id": "m1-ja-development-1",
+  "version": "3",
+  "studyPhase": "development",
+  "recordPurpose": "validation",
+  "source": "開発用に新規作成した短文・対立・入力試験。引用文献の本文ではない。",
+  "usageRights": "project-authored validation strings; no participant data",
+  "scripts": [
+    {"id":"m1-yoon-user","title":"사용자 제안 · 시뇨우·쿄우","genre":"daily","text":"しにょう\nきょう\n今日\nきよ","reading":"しにょう\nきょう\nきょう\nきよ","features":["user-proposed-spelling","yoon-boundary","reading-to-kanji"]},
+    {"id":"m1-vowels","title":"기본음·청탁음","genre":"daily","text":"あいうえお\nかさ がくせい\nはな ばら ぱん","reading":"あいうえお\nかさ がくせい\nはな ばら ぱん","features":["vowels","voicing","semi-voicing"]},
+    {"id":"m1-mora","title":"촉음·장음·비음","genre":"daily","text":"きて きって\nおばさん おばあさん\nしんよう しにょう\nかんい かに","reading":"きて きって\nおばさん おばあさん\nしんよう しにょう\nかんい かに","features":["sokuon","length","nasal-boundary"]},
+    {"id":"m1-spelling","title":"요음·가나 철자 대립","genre":"daily","text":"きゃく きやく\nじ ぢ ず づ\nおう おお おー","reading":"きゃく きやく\nじ ぢ ず づ\nおう おお おー","features":["yoon","spelling","long-vowel-spelling"]},
+    {"id":"m1-conversation","title":"회화","genre":"daily","text":"こんにちは。\nありがとうございます。\nあした、また。","reading":"こんにちは。\nありがとうございます。\nあした、また。","features":["conversation","dictionary-overlap"]},
+    {"id":"m1-chat","title":"반복·채팅","genre":"chat","text":"そうそう！\nああ、いいね。\nうん、うん。","reading":"そうそう！\nああ、いいね。\nうん、うん。","features":["repeat","chat"]},
+    {"id":"m1-boundaries","title":"변환·공백·빈 줄","genre":"chat","text":"あカナい\n\nあ悲しいい\nコーヒー 12!?","reading":"あかない\n\nあかなしいい\nこーひー 12!?","features":["conversion-boundary","LF","empty-line","symbols"]},
+    {"id":"m1-unsupported-kana","title":"미지원 외래음","genre":"daily","text":"ゔぁいおりん","reading":"ゔぁいおりん","features":["unsupported-kana"]},
+    {"id":"m1-unsupported-symbol","title":"미지원 기호","genre":"daily","text":"コーヒー・ミルク","reading":"こーひー・みるく","features":["unsupported-symbol"]},
+    {"id":"m1-unknown-word","title":"사전 밖 고유명사","genre":"daily","text":"髙橋🦊","reading":null,"features":["unknown-reading","unknown-dictionary","emoji"]},
+    {"id":"m1-laughter","title":"웃음 표현 원문 유지","genre":"chat","text":"ㅋㅋㅋ www 笑","reading":null,"features":["deferred-B3","no-semantic-equivalence-assumption"]}
+  ]
+}

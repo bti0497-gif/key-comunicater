@@ -1,0 +1,19 @@
+{
+  "name": "Key Comunicater — 다국어 천지인·2벌식 연구 앱",
+  "short_name": "KeyComunicater",
+  "description": "천지인·한글 2벌식 기반 일본어·중국어·몽골어 입력 연구 및 실험 앱",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020617",
+  "theme_color": "#065f46",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

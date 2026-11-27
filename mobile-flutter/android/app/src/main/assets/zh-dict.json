@@ -1,0 +1,8810 @@
+[
+  {
+    "hanzi": "你好",
+    "syllables": [
+      "ni",
+      "hao"
+    ],
+    "tones": [
+      3,
+      3
+    ],
+    "freq": 990
+  },
+  {
+    "hanzi": "您好",
+    "syllables": [
+      "nin",
+      "hao"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "谢谢",
+    "syllables": [
+      "xie",
+      "xie"
+    ],
+    "tones": [
+      4,
+      5
+    ],
+    "freq": 985
+  },
+  {
+    "hanzi": "不客气",
+    "syllables": [
+      "bu",
+      "ke",
+      "qi"
+    ],
+    "tones": [
+      2,
+      4,
+      5
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "再见",
+    "syllables": [
+      "zai",
+      "jian"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "在建",
+    "syllables": [
+      "zai",
+      "jian"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 320
+  },
+  {
+    "hanzi": "对不起",
+    "syllables": [
+      "dui",
+      "bu",
+      "qi"
+    ],
+    "tones": [
+      4,
+      4,
+      3
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "没关系",
+    "syllables": [
+      "mei",
+      "guan",
+      "xi"
+    ],
+    "tones": [
+      2,
+      1,
+      5
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "今天",
+    "syllables": [
+      "jin",
+      "tian"
+    ],
+    "tones": [
+      1,
+      1
+    ],
+    "freq": 970
+  },
+  {
+    "hanzi": "明天",
+    "syllables": [
+      "ming",
+      "tian"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "昨天",
+    "syllables": [
+      "zuo",
+      "tian"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "天气",
+    "syllables": [
+      "tian",
+      "qi"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "真好",
+    "syllables": [
+      "zhen",
+      "hao"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "我们",
+    "syllables": [
+      "wo",
+      "men"
+    ],
+    "tones": [
+      3,
+      5
+    ],
+    "freq": 980
+  },
+  {
+    "hanzi": "你们",
+    "syllables": [
+      "ni",
+      "men"
+    ],
+    "tones": [
+      3,
+      5
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "他们",
+    "syllables": [
+      "ta",
+      "men"
+    ],
+    "tones": [
+      1,
+      5
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "一起",
+    "syllables": [
+      "yi",
+      "qi"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "吃饭",
+    "syllables": [
+      "chi",
+      "fan"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "吃过饭",
+    "syllables": [
+      "chi",
+      "guo",
+      "fan"
+    ],
+    "tones": [
+      1,
+      4,
+      4
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "早上好",
+    "syllables": [
+      "zao",
+      "shang",
+      "hao"
+    ],
+    "tones": [
+      3,
+      4,
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "晚安",
+    "syllables": [
+      "wan",
+      "an"
+    ],
+    "tones": [
+      3,
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "好的",
+    "syllables": [
+      "hao",
+      "de"
+    ],
+    "tones": [
+      3,
+      5
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "收到",
+    "syllables": [
+      "shou",
+      "dao"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "了解",
+    "syllables": [
+      "liao",
+      "jie"
+    ],
+    "tones": [
+      3,
+      3
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "辛苦了",
+    "syllables": [
+      "xin",
+      "ku",
+      "le"
+    ],
+    "tones": [
+      1,
+      3,
+      5
+    ],
+    "freq": 905
+  },
+  {
+    "hanzi": "没问题",
+    "syllables": [
+      "mei",
+      "wen",
+      "ti"
+    ],
+    "tones": [
+      2,
+      4,
+      2
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "等一下",
+    "syllables": [
+      "deng",
+      "yi",
+      "xia"
+    ],
+    "tones": [
+      3,
+      2,
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "马上",
+    "syllables": [
+      "ma",
+      "shang"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "现在",
+    "syllables": [
+      "xian",
+      "zai"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "怎么",
+    "syllables": [
+      "zen",
+      "me"
+    ],
+    "tones": [
+      3,
+      5
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "什么",
+    "syllables": [
+      "shen",
+      "me"
+    ],
+    "tones": [
+      2,
+      5
+    ],
+    "freq": 970
+  },
+  {
+    "hanzi": "为什么",
+    "syllables": [
+      "wei",
+      "shen",
+      "me"
+    ],
+    "tones": [
+      4,
+      2,
+      5
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "可以",
+    "syllables": [
+      "ke",
+      "yi"
+    ],
+    "tones": [
+      3,
+      3
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "喜欢",
+    "syllables": [
+      "xi",
+      "huan"
+    ],
+    "tones": [
+      3,
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "高兴",
+    "syllables": [
+      "gao",
+      "xing"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "请问",
+    "syllables": [
+      "qing",
+      "wen"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "不好意思",
+    "syllables": [
+      "bu",
+      "hao",
+      "yi",
+      "si"
+    ],
+    "tones": [
+      4,
+      3,
+      4,
+      5
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "周末",
+    "syllables": [
+      "zhou",
+      "mo"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "快乐",
+    "syllables": [
+      "kuai",
+      "le"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "咖啡",
+    "syllables": [
+      "ka",
+      "fei"
+    ],
+    "tones": [
+      1,
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "手机",
+    "syllables": [
+      "shou",
+      "ji"
+    ],
+    "tones": [
+      3,
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "电脑",
+    "syllables": [
+      "dian",
+      "nao"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "朋友",
+    "syllables": [
+      "peng",
+      "you"
+    ],
+    "tones": [
+      2,
+      5
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "家人",
+    "syllables": [
+      "jia",
+      "ren"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "中国",
+    "syllables": [
+      "zhong",
+      "guo"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "韩国",
+    "syllables": [
+      "han",
+      "guo"
+    ],
+    "tones": [
+      2,
+      2
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "日本",
+    "syllables": [
+      "ri",
+      "ben"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "北京",
+    "syllables": [
+      "bei",
+      "jing"
+    ],
+    "tones": [
+      3,
+      1
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "首尔",
+    "syllables": [
+      "shou",
+      "er"
+    ],
+    "tones": [
+      3,
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "工作",
+    "syllables": [
+      "gong",
+      "zuo"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "学习",
+    "syllables": [
+      "xue",
+      "xi"
+    ],
+    "tones": [
+      2,
+      2
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "休息",
+    "syllables": [
+      "xiu",
+      "xi"
+    ],
+    "tones": [
+      1,
+      5
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "知道",
+    "syllables": [
+      "zhi",
+      "dao"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "觉得",
+    "syllables": [
+      "jue",
+      "de"
+    ],
+    "tones": [
+      2,
+      5
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "希望",
+    "syllables": [
+      "xi",
+      "wang"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "加油",
+    "syllables": [
+      "jia",
+      "you"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "哈哈",
+    "syllables": [
+      "ha",
+      "ha"
+    ],
+    "tones": [
+      1,
+      1
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "太棒了",
+    "syllables": [
+      "tai",
+      "bang",
+      "le"
+    ],
+    "tones": [
+      4,
+      4,
+      5
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "天气真好",
+    "syllables": [
+      "tian",
+      "qi",
+      "zhen",
+      "hao"
+    ],
+    "tones": [
+      1,
+      4,
+      1,
+      3
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "晚上",
+    "syllables": [
+      "wan",
+      "shang"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "回家",
+    "syllables": [
+      "hui",
+      "jia"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "出门",
+    "syllables": [
+      "chu",
+      "men"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "准备",
+    "syllables": [
+      "zhun",
+      "bei"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "完成",
+    "syllables": [
+      "wan",
+      "cheng"
+    ],
+    "tones": [
+      2,
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "确认",
+    "syllables": [
+      "que",
+      "ren"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "已经",
+    "syllables": [
+      "yi",
+      "jing"
+    ],
+    "tones": [
+      3,
+      1
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "正在",
+    "syllables": [
+      "zheng",
+      "zai"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "大家",
+    "syllables": [
+      "da",
+      "jia"
+    ],
+    "tones": [
+      4,
+      1
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "这里",
+    "syllables": [
+      "zhe",
+      "li"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "那里",
+    "syllables": [
+      "na",
+      "li"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "时间",
+    "syllables": [
+      "shi",
+      "jian"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "世间",
+    "syllables": [
+      "shi",
+      "jian"
+    ],
+    "tones": [
+      4,
+      1
+    ],
+    "freq": 650
+  },
+  {
+    "hanzi": "一条",
+    "syllables": [
+      "yi",
+      "tiao"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "奔流",
+    "syllables": [
+      "ben",
+      "liu"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "不息",
+    "syllables": [
+      "bu",
+      "xi"
+    ],
+    "tones": [
+      4,
+      1
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "奔流不息",
+    "syllables": [
+      "ben",
+      "liu",
+      "bu",
+      "xi"
+    ],
+    "tones": [
+      1,
+      2,
+      4,
+      1
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "河流",
+    "syllables": [
+      "he",
+      "liu"
+    ],
+    "tones": [
+      2,
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "岁月",
+    "syllables": [
+      "sui",
+      "yue"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "长河",
+    "syllables": [
+      "chang",
+      "he"
+    ],
+    "tones": [
+      2,
+      2
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "漫步",
+    "syllables": [
+      "man",
+      "bu"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "前行",
+    "syllables": [
+      "qian",
+      "xing"
+    ],
+    "tones": [
+      2,
+      2
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "月光",
+    "syllables": [
+      "yue",
+      "guang"
+    ],
+    "tones": [
+      4,
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "寂静",
+    "syllables": [
+      "ji",
+      "jing"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "湖面",
+    "syllables": [
+      "hu",
+      "mian"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "人生",
+    "syllables": [
+      "ren",
+      "sheng"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "如同",
+    "syllables": [
+      "ru",
+      "tong"
+    ],
+    "tones": [
+      2,
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "一场",
+    "syllables": [
+      "yi",
+      "chang"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "漫长",
+    "syllables": [
+      "man",
+      "chang"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "旅行",
+    "syllables": [
+      "lv",
+      "xing"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "生活",
+    "syllables": [
+      "sheng",
+      "huo"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "世界",
+    "syllables": [
+      "shi",
+      "jie"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "历史",
+    "syllables": [
+      "li",
+      "shi"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "文化",
+    "syllables": [
+      "wen",
+      "hua"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "记忆",
+    "syllables": [
+      "ji",
+      "yi"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "故事",
+    "syllables": [
+      "gu",
+      "shi"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "文章",
+    "syllables": [
+      "wen",
+      "zhang"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "思想",
+    "syllables": [
+      "si",
+      "xiang"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "freq": 905
+  },
+  {
+    "hanzi": "感情",
+    "syllables": [
+      "gan",
+      "qing"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "清晨",
+    "syllables": [
+      "qing",
+      "chen"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "风声",
+    "syllables": [
+      "feng",
+      "sheng"
+    ],
+    "tones": [
+      1,
+      1
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "温柔",
+    "syllables": [
+      "wen",
+      "rou"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "安静",
+    "syllables": [
+      "an",
+      "jing"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "永远",
+    "syllables": [
+      "yong",
+      "yuan"
+    ],
+    "tones": [
+      3,
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "变化",
+    "syllables": [
+      "bian",
+      "hua"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "未来",
+    "syllables": [
+      "wei",
+      "lai"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "过去",
+    "syllables": [
+      "guo",
+      "qu"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "理想",
+    "syllables": [
+      "li",
+      "xiang"
+    ],
+    "tones": [
+      3,
+      3
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "希望",
+    "syllables": [
+      "xi",
+      "wang"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "自然",
+    "syllables": [
+      "zi",
+      "ran"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "风景",
+    "syllables": [
+      "feng",
+      "jing"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "基于",
+    "syllables": [
+      "ji",
+      "yu"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "深度",
+    "syllables": [
+      "shen",
+      "du"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "深度学习",
+    "syllables": [
+      "shen",
+      "du",
+      "xue",
+      "xi"
+    ],
+    "tones": [
+      1,
+      4,
+      2,
+      2
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "大规模",
+    "syllables": [
+      "da",
+      "gui",
+      "mo"
+    ],
+    "tones": [
+      4,
+      1,
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "语言",
+    "syllables": [
+      "yu",
+      "yan"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "模型",
+    "syllables": [
+      "mo",
+      "xing"
+    ],
+    "tones": [
+      2,
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "语言模型",
+    "syllables": [
+      "yu",
+      "yan",
+      "mo",
+      "xing"
+    ],
+    "tones": [
+      3,
+      2,
+      2,
+      2
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "跨语言",
+    "syllables": [
+      "kua",
+      "yu",
+      "yan"
+    ],
+    "tones": [
+      4,
+      3,
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "文本",
+    "syllables": [
+      "wen",
+      "ben"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "生成",
+    "syllables": [
+      "sheng",
+      "cheng"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "freq": 905
+  },
+  {
+    "hanzi": "展现",
+    "syllables": [
+      "zhan",
+      "xian"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "强大",
+    "syllables": [
+      "qiang",
+      "da"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "泛化",
+    "syllables": [
+      "fan",
+      "hua"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "能力",
+    "syllables": [
+      "neng",
+      "li"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "人工智能",
+    "syllables": [
+      "ren",
+      "gong",
+      "zhi",
+      "neng"
+    ],
+    "tones": [
+      2,
+      1,
+      4,
+      2
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "移动",
+    "syllables": [
+      "yi",
+      "dong"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "计算",
+    "syllables": [
+      "ji",
+      "suan"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "发展",
+    "syllables": [
+      "fa",
+      "zhan"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "量子",
+    "syllables": [
+      "liang",
+      "zi"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "计算机",
+    "syllables": [
+      "ji",
+      "suan",
+      "ji"
+    ],
+    "tones": [
+      4,
+      4,
+      1
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "运算",
+    "syllables": [
+      "yun",
+      "suan"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "效率",
+    "syllables": [
+      "xiao",
+      "lv"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "研究",
+    "syllables": [
+      "yan",
+      "jiu"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "自然语言",
+    "syllables": [
+      "zi",
+      "ran",
+      "yu",
+      "yan"
+    ],
+    "tones": [
+      4,
+      2,
+      3,
+      2
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "处理",
+    "syllables": [
+      "chu",
+      "li"
+    ],
+    "tones": [
+      3,
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "实验",
+    "syllables": [
+      "shi",
+      "yan"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "分析",
+    "syllables": [
+      "fen",
+      "xi"
+    ],
+    "tones": [
+      1,
+      1
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "数据",
+    "syllables": [
+      "shu",
+      "ju"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "方法",
+    "syllables": [
+      "fang",
+      "fa"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "结果",
+    "syllables": [
+      "jie",
+      "guo"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "系统",
+    "syllables": [
+      "xi",
+      "tong"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "输入",
+    "syllables": [
+      "shu",
+      "ru"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "输出",
+    "syllables": [
+      "shu",
+      "chu"
+    ],
+    "tones": [
+      1,
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "汉字",
+    "syllables": [
+      "han",
+      "zi"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "拼音",
+    "syllables": [
+      "pin",
+      "yin"
+    ],
+    "tones": [
+      1,
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "声调",
+    "syllables": [
+      "sheng",
+      "diao"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "键盘",
+    "syllables": [
+      "jian",
+      "pan"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "算法",
+    "syllables": [
+      "suan",
+      "fa"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "评估",
+    "syllables": [
+      "ping",
+      "gu"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "验证",
+    "syllables": [
+      "yan",
+      "zheng"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "比较",
+    "syllables": [
+      "bi",
+      "jiao"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "显著",
+    "syllables": [
+      "xian",
+      "zhu"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "提升",
+    "syllables": [
+      "ti",
+      "sheng"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "准确率",
+    "syllables": [
+      "zhun",
+      "que",
+      "lv"
+    ],
+    "tones": [
+      3,
+      4,
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "论文",
+    "syllables": [
+      "lun",
+      "wen"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "理论",
+    "syllables": [
+      "li",
+      "lun"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "技术",
+    "syllables": [
+      "ji",
+      "shu"
+    ],
+    "tones": [
+      4,
+      4
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "问题",
+    "syllables": [
+      "wen",
+      "ti"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "忙",
+    "syllables": [
+      "mang"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "树影",
+    "syllables": [
+      "shu",
+      "ying"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "等待",
+    "syllables": [
+      "deng",
+      "dai"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "表明",
+    "syllables": [
+      "biao",
+      "ming"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "有效",
+    "syllables": [
+      "you",
+      "xiao"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "降低",
+    "syllables": [
+      "jiang",
+      "di"
+    ],
+    "tones": [
+      4,
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "选择",
+    "syllables": [
+      "xuan",
+      "ze"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "认知",
+    "syllables": [
+      "ren",
+      "zhi"
+    ],
+    "tones": [
+      4,
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "负担",
+    "syllables": [
+      "fu",
+      "dan"
+    ],
+    "tones": [
+      4,
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "安",
+    "syllables": [
+      "an"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "按",
+    "syllables": [
+      "an"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "案",
+    "syllables": [
+      "an"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "暗",
+    "syllables": [
+      "an"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 760
+  },
+  {
+    "hanzi": "吧",
+    "syllables": [
+      "ba"
+    ],
+    "tones": [
+      5
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "把",
+    "syllables": [
+      "ba"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "八",
+    "syllables": [
+      "ba"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "爸",
+    "syllables": [
+      "ba"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "棒",
+    "syllables": [
+      "bang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "帮",
+    "syllables": [
+      "bang"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "包",
+    "syllables": [
+      "bao"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "报",
+    "syllables": [
+      "bao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "保",
+    "syllables": [
+      "bao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "宝",
+    "syllables": [
+      "bao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "被",
+    "syllables": [
+      "bei"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "北",
+    "syllables": [
+      "bei"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "备",
+    "syllables": [
+      "bei"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "杯",
+    "syllables": [
+      "bei"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "本",
+    "syllables": [
+      "ben"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "奔",
+    "syllables": [
+      "ben"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "笨",
+    "syllables": [
+      "ben"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 740
+  },
+  {
+    "hanzi": "比",
+    "syllables": [
+      "bi"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "笔",
+    "syllables": [
+      "bi"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "必",
+    "syllables": [
+      "bi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "闭",
+    "syllables": [
+      "bi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "变",
+    "syllables": [
+      "bian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "边",
+    "syllables": [
+      "bian"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "便",
+    "syllables": [
+      "bian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "编",
+    "syllables": [
+      "bian"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "不",
+    "syllables": [
+      "bu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 995
+  },
+  {
+    "hanzi": "部",
+    "syllables": [
+      "bu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "步",
+    "syllables": [
+      "bu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "补",
+    "syllables": [
+      "bu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "长",
+    "syllables": [
+      "chang"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "常",
+    "syllables": [
+      "chang"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "场",
+    "syllables": [
+      "chang"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "唱",
+    "syllables": [
+      "chang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "成",
+    "syllables": [
+      "cheng"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "城",
+    "syllables": [
+      "cheng"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "程",
+    "syllables": [
+      "cheng"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "称",
+    "syllables": [
+      "cheng"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "吃",
+    "syllables": [
+      "chi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "持",
+    "syllables": [
+      "chi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "迟",
+    "syllables": [
+      "chi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "池",
+    "syllables": [
+      "chi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 780
+  },
+  {
+    "hanzi": "出",
+    "syllables": [
+      "chu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "处",
+    "syllables": [
+      "chu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "初",
+    "syllables": [
+      "chu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "除",
+    "syllables": [
+      "chu"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "大",
+    "syllables": [
+      "da"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 980
+  },
+  {
+    "hanzi": "打",
+    "syllables": [
+      "da"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "达",
+    "syllables": [
+      "da"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "答",
+    "syllables": [
+      "da"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "到",
+    "syllables": [
+      "dao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 980
+  },
+  {
+    "hanzi": "道",
+    "syllables": [
+      "dao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "导",
+    "syllables": [
+      "dao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "倒",
+    "syllables": [
+      "dao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "的",
+    "syllables": [
+      "de"
+    ],
+    "tones": [
+      5
+    ],
+    "freq": 999
+  },
+  {
+    "hanzi": "得",
+    "syllables": [
+      "de"
+    ],
+    "tones": [
+      5
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "地",
+    "syllables": [
+      "de"
+    ],
+    "tones": [
+      5
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "德",
+    "syllables": [
+      "de"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "等",
+    "syllables": [
+      "deng"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "灯",
+    "syllables": [
+      "deng"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "登",
+    "syllables": [
+      "deng"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "第",
+    "syllables": [
+      "di"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "地",
+    "syllables": [
+      "di"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "低",
+    "syllables": [
+      "di"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "底",
+    "syllables": [
+      "di"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "点",
+    "syllables": [
+      "dian"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "电",
+    "syllables": [
+      "dian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "店",
+    "syllables": [
+      "dian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "典",
+    "syllables": [
+      "dian"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "动",
+    "syllables": [
+      "dong"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "东",
+    "syllables": [
+      "dong"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "冬",
+    "syllables": [
+      "dong"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "懂",
+    "syllables": [
+      "dong"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "度",
+    "syllables": [
+      "du"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "读",
+    "syllables": [
+      "du"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "都",
+    "syllables": [
+      "dou"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "独",
+    "syllables": [
+      "du"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "对",
+    "syllables": [
+      "dui"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 970
+  },
+  {
+    "hanzi": "队",
+    "syllables": [
+      "dui"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "堆",
+    "syllables": [
+      "dui"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 760
+  },
+  {
+    "hanzi": "多",
+    "syllables": [
+      "duo"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "朵",
+    "syllables": [
+      "duo"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 790
+  },
+  {
+    "hanzi": "躲",
+    "syllables": [
+      "duo"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 760
+  },
+  {
+    "hanzi": "而",
+    "syllables": [
+      "er"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "二",
+    "syllables": [
+      "er"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "儿",
+    "syllables": [
+      "er"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "耳",
+    "syllables": [
+      "er"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "发",
+    "syllables": [
+      "fa"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "法",
+    "syllables": [
+      "fa"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "罚",
+    "syllables": [
+      "fa"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 780
+  },
+  {
+    "hanzi": "饭",
+    "syllables": [
+      "fan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "反",
+    "syllables": [
+      "fan"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "泛",
+    "syllables": [
+      "fan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "翻",
+    "syllables": [
+      "fan"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "方",
+    "syllables": [
+      "fang"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "放",
+    "syllables": [
+      "fang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "房",
+    "syllables": [
+      "fang"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "防",
+    "syllables": [
+      "fang"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "非",
+    "syllables": [
+      "fei"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "飞",
+    "syllables": [
+      "fei"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "费",
+    "syllables": [
+      "fei"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "肥",
+    "syllables": [
+      "fei"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 790
+  },
+  {
+    "hanzi": "分",
+    "syllables": [
+      "fen"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "份",
+    "syllables": [
+      "fen"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "粉",
+    "syllables": [
+      "fen"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "风",
+    "syllables": [
+      "feng"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "封",
+    "syllables": [
+      "feng"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "丰",
+    "syllables": [
+      "feng"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "复",
+    "syllables": [
+      "fu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "服",
+    "syllables": [
+      "fu"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "副",
+    "syllables": [
+      "fu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "父",
+    "syllables": [
+      "fu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "高",
+    "syllables": [
+      "gao"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "告",
+    "syllables": [
+      "gao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "稿",
+    "syllables": [
+      "gao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "个",
+    "syllables": [
+      "ge"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 990
+  },
+  {
+    "hanzi": "各",
+    "syllables": [
+      "ge"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "歌",
+    "syllables": [
+      "ge"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "格",
+    "syllables": [
+      "ge"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "工",
+    "syllables": [
+      "gong"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "公",
+    "syllables": [
+      "gong"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "共",
+    "syllables": [
+      "gong"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "功",
+    "syllables": [
+      "gong"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "古",
+    "syllables": [
+      "gu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "故",
+    "syllables": [
+      "gu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "估",
+    "syllables": [
+      "gu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "固",
+    "syllables": [
+      "gu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "关",
+    "syllables": [
+      "guan"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "管",
+    "syllables": [
+      "guan"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "观",
+    "syllables": [
+      "guan"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "馆",
+    "syllables": [
+      "guan"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "光",
+    "syllables": [
+      "guang"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "广",
+    "syllables": [
+      "guang"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "规",
+    "syllables": [
+      "gui"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "贵",
+    "syllables": [
+      "gui"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "归",
+    "syllables": [
+      "gui"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "国",
+    "syllables": [
+      "guo"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "过",
+    "syllables": [
+      "guo"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 970
+  },
+  {
+    "hanzi": "果",
+    "syllables": [
+      "guo"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "还",
+    "syllables": [
+      "hai"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 970
+  },
+  {
+    "hanzi": "海",
+    "syllables": [
+      "hai"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "害",
+    "syllables": [
+      "hai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "汉",
+    "syllables": [
+      "han"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "韩",
+    "syllables": [
+      "han"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "含",
+    "syllables": [
+      "han"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "寒",
+    "syllables": [
+      "han"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "好",
+    "syllables": [
+      "hao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 990
+  },
+  {
+    "hanzi": "号",
+    "syllables": [
+      "hao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "浩",
+    "syllables": [
+      "hao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 780
+  },
+  {
+    "hanzi": "毫",
+    "syllables": [
+      "hao"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 790
+  },
+  {
+    "hanzi": "和",
+    "syllables": [
+      "he"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 985
+  },
+  {
+    "hanzi": "河",
+    "syllables": [
+      "he"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "合",
+    "syllables": [
+      "he"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "喝",
+    "syllables": [
+      "he"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "何",
+    "syllables": [
+      "he"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "很",
+    "syllables": [
+      "hen"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "恨",
+    "syllables": [
+      "hen"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 790
+  },
+  {
+    "hanzi": "后",
+    "syllables": [
+      "hou"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 970
+  },
+  {
+    "hanzi": "候",
+    "syllables": [
+      "hou"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "厚",
+    "syllables": [
+      "hou"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "湖",
+    "syllables": [
+      "hu"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "互",
+    "syllables": [
+      "hu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "护",
+    "syllables": [
+      "hu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "呼",
+    "syllables": [
+      "hu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "化",
+    "syllables": [
+      "hua"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "话",
+    "syllables": [
+      "hua"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "花",
+    "syllables": [
+      "hua"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "画",
+    "syllables": [
+      "hua"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "换",
+    "syllables": [
+      "huan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "欢",
+    "syllables": [
+      "huan"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "还",
+    "syllables": [
+      "huan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "环",
+    "syllables": [
+      "huan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "会",
+    "syllables": [
+      "hui"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 980
+  },
+  {
+    "hanzi": "回",
+    "syllables": [
+      "hui"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "慧",
+    "syllables": [
+      "hui"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "机",
+    "syllables": [
+      "ji"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "基",
+    "syllables": [
+      "ji"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "记",
+    "syllables": [
+      "ji"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "及",
+    "syllables": [
+      "ji"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "集",
+    "syllables": [
+      "ji"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "极",
+    "syllables": [
+      "ji"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "计",
+    "syllables": [
+      "ji"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "级",
+    "syllables": [
+      "ji"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "寂",
+    "syllables": [
+      "ji"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 790
+  },
+  {
+    "hanzi": "家",
+    "syllables": [
+      "jia"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 970
+  },
+  {
+    "hanzi": "加",
+    "syllables": [
+      "jia"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "价",
+    "syllables": [
+      "jia"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "假",
+    "syllables": [
+      "jia"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "间",
+    "syllables": [
+      "jian"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "见",
+    "syllables": [
+      "jian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "件",
+    "syllables": [
+      "jian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "建",
+    "syllables": [
+      "jian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 905
+  },
+  {
+    "hanzi": "简",
+    "syllables": [
+      "jian"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "键",
+    "syllables": [
+      "jian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "教",
+    "syllables": [
+      "jiao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "较",
+    "syllables": [
+      "jiao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "交",
+    "syllables": [
+      "jiao"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "叫",
+    "syllables": [
+      "jiao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "界",
+    "syllables": [
+      "jie"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "解",
+    "syllables": [
+      "jie"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "结",
+    "syllables": [
+      "jie"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "接",
+    "syllables": [
+      "jie"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "节",
+    "syllables": [
+      "jie"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "今",
+    "syllables": [
+      "jin"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "进",
+    "syllables": [
+      "jin"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "近",
+    "syllables": [
+      "jin"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "金",
+    "syllables": [
+      "jin"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "仅",
+    "syllables": [
+      "jin"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "经",
+    "syllables": [
+      "jing"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "静",
+    "syllables": [
+      "jing"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "京",
+    "syllables": [
+      "jing"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "精",
+    "syllables": [
+      "jing"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 885
+  },
+  {
+    "hanzi": "景",
+    "syllables": [
+      "jing"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 875
+  },
+  {
+    "hanzi": "就",
+    "syllables": [
+      "jiu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 985
+  },
+  {
+    "hanzi": "久",
+    "syllables": [
+      "jiu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "九",
+    "syllables": [
+      "jiu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "究",
+    "syllables": [
+      "jiu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "具",
+    "syllables": [
+      "ju"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "据",
+    "syllables": [
+      "ju"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "句",
+    "syllables": [
+      "ju"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "局",
+    "syllables": [
+      "ju"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "举",
+    "syllables": [
+      "ju"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "觉",
+    "syllables": [
+      "jue"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "决",
+    "syllables": [
+      "jue"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "绝",
+    "syllables": [
+      "jue"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "开",
+    "syllables": [
+      "kai"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "凯",
+    "syllables": [
+      "kai"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 790
+  },
+  {
+    "hanzi": "看",
+    "syllables": [
+      "kan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "刊",
+    "syllables": [
+      "kan"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "可",
+    "syllables": [
+      "ke"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "科",
+    "syllables": [
+      "ke"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "课",
+    "syllables": [
+      "ke"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "客",
+    "syllables": [
+      "ke"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "克",
+    "syllables": [
+      "ke"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "空",
+    "syllables": [
+      "kong"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "控",
+    "syllables": [
+      "kong"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "恐",
+    "syllables": [
+      "kong"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "快",
+    "syllables": [
+      "kuai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "块",
+    "syllables": [
+      "kuai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "跨",
+    "syllables": [
+      "kua"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "夸",
+    "syllables": [
+      "kua"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 800
+  },
+  {
+    "hanzi": "来",
+    "syllables": [
+      "lai"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 985
+  },
+  {
+    "hanzi": "赖",
+    "syllables": [
+      "lai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 780
+  },
+  {
+    "hanzi": "老",
+    "syllables": [
+      "lao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "劳",
+    "syllables": [
+      "lao"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "了",
+    "syllables": [
+      "le"
+    ],
+    "tones": [
+      5
+    ],
+    "freq": 995
+  },
+  {
+    "hanzi": "乐",
+    "syllables": [
+      "le"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "里",
+    "syllables": [
+      "li"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "理",
+    "syllables": [
+      "li"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "力",
+    "syllables": [
+      "li"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "立",
+    "syllables": [
+      "li"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "利",
+    "syllables": [
+      "li"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 905
+  },
+  {
+    "hanzi": "历",
+    "syllables": [
+      "li"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "离",
+    "syllables": [
+      "li"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 875
+  },
+  {
+    "hanzi": "连",
+    "syllables": [
+      "lian"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "联",
+    "syllables": [
+      "lian"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "练",
+    "syllables": [
+      "lian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "脸",
+    "syllables": [
+      "lian"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "两",
+    "syllables": [
+      "liang"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "量",
+    "syllables": [
+      "liang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "亮",
+    "syllables": [
+      "liang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "良",
+    "syllables": [
+      "liang"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "聊",
+    "syllables": [
+      "liao"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "料",
+    "syllables": [
+      "liao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "了",
+    "syllables": [
+      "liao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "林",
+    "syllables": [
+      "lin"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "临",
+    "syllables": [
+      "lin"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "灵",
+    "syllables": [
+      "ling"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "领",
+    "syllables": [
+      "ling"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "零",
+    "syllables": [
+      "ling"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "流",
+    "syllables": [
+      "liu"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "六",
+    "syllables": [
+      "liu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "留",
+    "syllables": [
+      "liu"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "路",
+    "syllables": [
+      "lu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "录",
+    "syllables": [
+      "lu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "陆",
+    "syllables": [
+      "lu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "论",
+    "syllables": [
+      "lun"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "轮",
+    "syllables": [
+      "lun"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "率",
+    "syllables": [
+      "lv"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "旅",
+    "syllables": [
+      "lv"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "绿",
+    "syllables": [
+      "lv"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "律",
+    "syllables": [
+      "lv"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "吗",
+    "syllables": [
+      "ma"
+    ],
+    "tones": [
+      5
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "妈",
+    "syllables": [
+      "ma"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "马",
+    "syllables": [
+      "ma"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "麻",
+    "syllables": [
+      "ma"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "骂",
+    "syllables": [
+      "ma"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 780
+  },
+  {
+    "hanzi": "嘛",
+    "syllables": [
+      "ma"
+    ],
+    "tones": [
+      5
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "买",
+    "syllables": [
+      "mai"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "卖",
+    "syllables": [
+      "mai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "迈",
+    "syllables": [
+      "mai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "漫",
+    "syllables": [
+      "man"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "慢",
+    "syllables": [
+      "man"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "满",
+    "syllables": [
+      "man"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "毛",
+    "syllables": [
+      "mao"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "猫",
+    "syllables": [
+      "mao"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "贸",
+    "syllables": [
+      "mao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "没",
+    "syllables": [
+      "mei"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 980
+  },
+  {
+    "hanzi": "美",
+    "syllables": [
+      "mei"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "每",
+    "syllables": [
+      "mei"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "妹",
+    "syllables": [
+      "mei"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "们",
+    "syllables": [
+      "men"
+    ],
+    "tones": [
+      5
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "门",
+    "syllables": [
+      "men"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "面",
+    "syllables": [
+      "mian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "免",
+    "syllables": [
+      "mian"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "棉",
+    "syllables": [
+      "mian"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "名",
+    "syllables": [
+      "ming"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "明",
+    "syllables": [
+      "ming"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "命",
+    "syllables": [
+      "ming"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "模",
+    "syllables": [
+      "mo"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "末",
+    "syllables": [
+      "mo"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "默",
+    "syllables": [
+      "mo"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "那",
+    "syllables": [
+      "na"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 980
+  },
+  {
+    "hanzi": "拿",
+    "syllables": [
+      "na"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "哪",
+    "syllables": [
+      "na"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "难",
+    "syllables": [
+      "nan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "南",
+    "syllables": [
+      "nan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "男",
+    "syllables": [
+      "nan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "呢",
+    "syllables": [
+      "ne"
+    ],
+    "tones": [
+      5
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "能",
+    "syllables": [
+      "neng"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 970
+  },
+  {
+    "hanzi": "你",
+    "syllables": [
+      "ni"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 995
+  },
+  {
+    "hanzi": "拟",
+    "syllables": [
+      "ni"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "泥",
+    "syllables": [
+      "ni"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 790
+  },
+  {
+    "hanzi": "逆",
+    "syllables": [
+      "ni"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 800
+  },
+  {
+    "hanzi": "年",
+    "syllables": [
+      "nian"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "念",
+    "syllables": [
+      "nian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "您",
+    "syllables": [
+      "nin"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "暖",
+    "syllables": [
+      "nuan"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "怕",
+    "syllables": [
+      "pa"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "爬",
+    "syllables": [
+      "pa"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "盘",
+    "syllables": [
+      "pan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "判",
+    "syllables": [
+      "pan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "朋",
+    "syllables": [
+      "peng"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "碰",
+    "syllables": [
+      "peng"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "批",
+    "syllables": [
+      "pi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "皮",
+    "syllables": [
+      "pi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "片",
+    "syllables": [
+      "pian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "篇",
+    "syllables": [
+      "pian"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "便",
+    "syllables": [
+      "pian"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "拼",
+    "syllables": [
+      "pin"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "品",
+    "syllables": [
+      "pin"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "频",
+    "syllables": [
+      "pin"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "平",
+    "syllables": [
+      "ping"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "评",
+    "syllables": [
+      "ping"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "屏",
+    "syllables": [
+      "ping"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "起",
+    "syllables": [
+      "qi"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "气",
+    "syllables": [
+      "qi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "期",
+    "syllables": [
+      "qi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "其",
+    "syllables": [
+      "qi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "七",
+    "syllables": [
+      "qi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "齐",
+    "syllables": [
+      "qi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "前",
+    "syllables": [
+      "qian"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "千",
+    "syllables": [
+      "qian"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "钱",
+    "syllables": [
+      "qian"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "浅",
+    "syllables": [
+      "qian"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "强",
+    "syllables": [
+      "qiang"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "墙",
+    "syllables": [
+      "qiang"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "抢",
+    "syllables": [
+      "qiang"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "桥",
+    "syllables": [
+      "qiao"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "巧",
+    "syllables": [
+      "qiao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "切",
+    "syllables": [
+      "qie"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "且",
+    "syllables": [
+      "qie"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "亲",
+    "syllables": [
+      "qin"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "勤",
+    "syllables": [
+      "qin"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "请",
+    "syllables": [
+      "qing"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "情",
+    "syllables": [
+      "qing"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "清",
+    "syllables": [
+      "qing"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "轻",
+    "syllables": [
+      "qing"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "去",
+    "syllables": [
+      "qu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 980
+  },
+  {
+    "hanzi": "取",
+    "syllables": [
+      "qu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "区",
+    "syllables": [
+      "qu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "趣",
+    "syllables": [
+      "qu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "全",
+    "syllables": [
+      "quan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "权",
+    "syllables": [
+      "quan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "圈",
+    "syllables": [
+      "quan"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "确",
+    "syllables": [
+      "que"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "缺",
+    "syllables": [
+      "que"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "然",
+    "syllables": [
+      "ran"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "燃",
+    "syllables": [
+      "ran"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "让",
+    "syllables": [
+      "rang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "热",
+    "syllables": [
+      "re"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "人",
+    "syllables": [
+      "ren"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 990
+  },
+  {
+    "hanzi": "认",
+    "syllables": [
+      "ren"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "任",
+    "syllables": [
+      "ren"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "忍",
+    "syllables": [
+      "ren"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "日",
+    "syllables": [
+      "ri"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "容",
+    "syllables": [
+      "rong"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "融",
+    "syllables": [
+      "rong"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "如",
+    "syllables": [
+      "ru"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "入",
+    "syllables": [
+      "ru"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "洒",
+    "syllables": [
+      "sa"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "萨",
+    "syllables": [
+      "sa"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 760
+  },
+  {
+    "hanzi": "三",
+    "syllables": [
+      "san"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "散",
+    "syllables": [
+      "san"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "上",
+    "syllables": [
+      "shang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 985
+  },
+  {
+    "hanzi": "商",
+    "syllables": [
+      "shang"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "伤",
+    "syllables": [
+      "shang"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "少",
+    "syllables": [
+      "shao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "烧",
+    "syllables": [
+      "shao"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "绍",
+    "syllables": [
+      "shao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "设",
+    "syllables": [
+      "she"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "社",
+    "syllables": [
+      "she"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "射",
+    "syllables": [
+      "she"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "谁",
+    "syllables": [
+      "shei"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "深",
+    "syllables": [
+      "shen"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "什",
+    "syllables": [
+      "shen"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "身",
+    "syllables": [
+      "shen"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "神",
+    "syllables": [
+      "shen"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "审",
+    "syllables": [
+      "shen"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "生",
+    "syllables": [
+      "sheng"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "声",
+    "syllables": [
+      "sheng"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "省",
+    "syllables": [
+      "sheng"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "胜",
+    "syllables": [
+      "sheng"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "是",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 998
+  },
+  {
+    "hanzi": "时",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "十",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "事",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "实",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "市",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "使",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "师",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "世",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "识",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "示",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 885
+  },
+  {
+    "hanzi": "式",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 895
+  },
+  {
+    "hanzi": "试",
+    "syllables": [
+      "shi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "手",
+    "syllables": [
+      "shou"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "收",
+    "syllables": [
+      "shou"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "首",
+    "syllables": [
+      "shou"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "受",
+    "syllables": [
+      "shou"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 905
+  },
+  {
+    "hanzi": "书",
+    "syllables": [
+      "shu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "数",
+    "syllables": [
+      "shu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "输",
+    "syllables": [
+      "shu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "术",
+    "syllables": [
+      "shu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 895
+  },
+  {
+    "hanzi": "属",
+    "syllables": [
+      "shu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "说",
+    "syllables": [
+      "shuo"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "思",
+    "syllables": [
+      "si"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "四",
+    "syllables": [
+      "si"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "死",
+    "syllables": [
+      "si"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "私",
+    "syllables": [
+      "si"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "算",
+    "syllables": [
+      "suan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "酸",
+    "syllables": [
+      "suan"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "岁",
+    "syllables": [
+      "sui"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "虽",
+    "syllables": [
+      "sui"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "随",
+    "syllables": [
+      "sui"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 885
+  },
+  {
+    "hanzi": "所",
+    "syllables": [
+      "suo"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "缩",
+    "syllables": [
+      "suo"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "他",
+    "syllables": [
+      "ta"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 985
+  },
+  {
+    "hanzi": "她",
+    "syllables": [
+      "ta"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "它",
+    "syllables": [
+      "ta"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "塔",
+    "syllables": [
+      "ta"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 820
+  },
+  {
+    "hanzi": "太",
+    "syllables": [
+      "tai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "台",
+    "syllables": [
+      "tai"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "态",
+    "syllables": [
+      "tai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "谈",
+    "syllables": [
+      "tan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "探",
+    "syllables": [
+      "tan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "特",
+    "syllables": [
+      "te"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "提",
+    "syllables": [
+      "ti"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "体",
+    "syllables": [
+      "ti"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "题",
+    "syllables": [
+      "ti"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "替",
+    "syllables": [
+      "ti"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "天",
+    "syllables": [
+      "tian"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 980
+  },
+  {
+    "hanzi": "田",
+    "syllables": [
+      "tian"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "甜",
+    "syllables": [
+      "tian"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "添",
+    "syllables": [
+      "tian"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "条",
+    "syllables": [
+      "tiao"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "调",
+    "syllables": [
+      "tiao"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "跳",
+    "syllables": [
+      "tiao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "听",
+    "syllables": [
+      "ting"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "停",
+    "syllables": [
+      "ting"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "挺",
+    "syllables": [
+      "ting"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "同",
+    "syllables": [
+      "tong"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "通",
+    "syllables": [
+      "tong"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "统",
+    "syllables": [
+      "tong"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "痛",
+    "syllables": [
+      "tong"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "头",
+    "syllables": [
+      "tou"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "投",
+    "syllables": [
+      "tou"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "透",
+    "syllables": [
+      "tou"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "图",
+    "syllables": [
+      "tu"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "突",
+    "syllables": [
+      "tu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "土",
+    "syllables": [
+      "tu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "外",
+    "syllables": [
+      "wai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "完",
+    "syllables": [
+      "wan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "晚",
+    "syllables": [
+      "wan"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "万",
+    "syllables": [
+      "wan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "玩",
+    "syllables": [
+      "wan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "望",
+    "syllables": [
+      "wang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "忘",
+    "syllables": [
+      "wang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "网",
+    "syllables": [
+      "wang"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "王",
+    "syllables": [
+      "wang"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 905
+  },
+  {
+    "hanzi": "为",
+    "syllables": [
+      "wei"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "位",
+    "syllables": [
+      "wei"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "未",
+    "syllables": [
+      "wei"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "微",
+    "syllables": [
+      "wei"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "围",
+    "syllables": [
+      "wei"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "文",
+    "syllables": [
+      "wen"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "问",
+    "syllables": [
+      "wen"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "闻",
+    "syllables": [
+      "wen"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "温",
+    "syllables": [
+      "wen"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "我",
+    "syllables": [
+      "wo"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 998
+  },
+  {
+    "hanzi": "握",
+    "syllables": [
+      "wo"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "无",
+    "syllables": [
+      "wu"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "五",
+    "syllables": [
+      "wu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "物",
+    "syllables": [
+      "wu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "务",
+    "syllables": [
+      "wu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "息",
+    "syllables": [
+      "xi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "西",
+    "syllables": [
+      "xi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "习",
+    "syllables": [
+      "xi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "喜",
+    "syllables": [
+      "xi"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "系",
+    "syllables": [
+      "xi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "细",
+    "syllables": [
+      "xi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "下",
+    "syllables": [
+      "xia"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 980
+  },
+  {
+    "hanzi": "夏",
+    "syllables": [
+      "xia"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "现",
+    "syllables": [
+      "xian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "先",
+    "syllables": [
+      "xian"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "显",
+    "syllables": [
+      "xian"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "线",
+    "syllables": [
+      "xian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "限",
+    "syllables": [
+      "xian"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "想",
+    "syllables": [
+      "xiang"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "向",
+    "syllables": [
+      "xiang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "相",
+    "syllables": [
+      "xiang"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "像",
+    "syllables": [
+      "xiang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "项",
+    "syllables": [
+      "xiang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "小",
+    "syllables": [
+      "xiao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "效",
+    "syllables": [
+      "xiao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "笑",
+    "syllables": [
+      "xiao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "校",
+    "syllables": [
+      "xiao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 905
+  },
+  {
+    "hanzi": "些",
+    "syllables": [
+      "xie"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "写",
+    "syllables": [
+      "xie"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "谢",
+    "syllables": [
+      "xie"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "新",
+    "syllables": [
+      "xin"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "心",
+    "syllables": [
+      "xin"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "信",
+    "syllables": [
+      "xin"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "辛",
+    "syllables": [
+      "xin"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "行",
+    "syllables": [
+      "xing"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "型",
+    "syllables": [
+      "xing"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "星",
+    "syllables": [
+      "xing"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "兴",
+    "syllables": [
+      "xing"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "性",
+    "syllables": [
+      "xing"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "休",
+    "syllables": [
+      "xiu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "修",
+    "syllables": [
+      "xiu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "需",
+    "syllables": [
+      "xu"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "许",
+    "syllables": [
+      "xu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "续",
+    "syllables": [
+      "xu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "序",
+    "syllables": [
+      "xu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "学",
+    "syllables": [
+      "xue"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "雪",
+    "syllables": [
+      "xue"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "血",
+    "syllables": [
+      "xue"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 840
+  },
+  {
+    "hanzi": "言",
+    "syllables": [
+      "yan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "研",
+    "syllables": [
+      "yan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "验",
+    "syllables": [
+      "yan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "眼",
+    "syllables": [
+      "yan"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "演",
+    "syllables": [
+      "yan"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "样",
+    "syllables": [
+      "yang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "阳",
+    "syllables": [
+      "yang"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "养",
+    "syllables": [
+      "yang"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "要",
+    "syllables": [
+      "yao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 985
+  },
+  {
+    "hanzi": "药",
+    "syllables": [
+      "yao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "遥",
+    "syllables": [
+      "yao"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 810
+  },
+  {
+    "hanzi": "也",
+    "syllables": [
+      "ye"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 980
+  },
+  {
+    "hanzi": "夜",
+    "syllables": [
+      "ye"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "业",
+    "syllables": [
+      "ye"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "页",
+    "syllables": [
+      "ye"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "一",
+    "syllables": [
+      "yi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 998
+  },
+  {
+    "hanzi": "以",
+    "syllables": [
+      "yi"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "已",
+    "syllables": [
+      "yi"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "意",
+    "syllables": [
+      "yi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "义",
+    "syllables": [
+      "yi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "移",
+    "syllables": [
+      "yi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "医",
+    "syllables": [
+      "yi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "易",
+    "syllables": [
+      "yi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 875
+  },
+  {
+    "hanzi": "因",
+    "syllables": [
+      "yin"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "音",
+    "syllables": [
+      "yin"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "引",
+    "syllables": [
+      "yin"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "银",
+    "syllables": [
+      "yin"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "应",
+    "syllables": [
+      "ying"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "用",
+    "syllables": [
+      "yong"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "影",
+    "syllables": [
+      "ying"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "英",
+    "syllables": [
+      "ying"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "永",
+    "syllables": [
+      "yong"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "拥",
+    "syllables": [
+      "yong"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "有",
+    "syllables": [
+      "you"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 995
+  },
+  {
+    "hanzi": "又",
+    "syllables": [
+      "you"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "友",
+    "syllables": [
+      "you"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "由",
+    "syllables": [
+      "you"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "右",
+    "syllables": [
+      "you"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "优",
+    "syllables": [
+      "you"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "于",
+    "syllables": [
+      "yu"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "与",
+    "syllables": [
+      "yu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "语",
+    "syllables": [
+      "yu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "雨",
+    "syllables": [
+      "yu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "育",
+    "syllables": [
+      "yu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "预",
+    "syllables": [
+      "yu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "原",
+    "syllables": [
+      "yuan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "远",
+    "syllables": [
+      "yuan"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "元",
+    "syllables": [
+      "yuan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "员",
+    "syllables": [
+      "yuan"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 915
+  },
+  {
+    "hanzi": "愿",
+    "syllables": [
+      "yuan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "月",
+    "syllables": [
+      "yue"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "越",
+    "syllables": [
+      "yue"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "阅",
+    "syllables": [
+      "yue"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 870
+  },
+  {
+    "hanzi": "运",
+    "syllables": [
+      "yun"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 930
+  },
+  {
+    "hanzi": "云",
+    "syllables": [
+      "yun"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "允",
+    "syllables": [
+      "yun"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "在",
+    "syllables": [
+      "zai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 995
+  },
+  {
+    "hanzi": "再",
+    "syllables": [
+      "zai"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "载",
+    "syllables": [
+      "zai"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "早",
+    "syllables": [
+      "zao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "造",
+    "syllables": [
+      "zao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "则",
+    "syllables": [
+      "ze"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "责",
+    "syllables": [
+      "ze"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "怎",
+    "syllables": [
+      "zen"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "增",
+    "syllables": [
+      "zeng"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "展",
+    "syllables": [
+      "zhan"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "站",
+    "syllables": [
+      "zhan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "战",
+    "syllables": [
+      "zhan"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "张",
+    "syllables": [
+      "zhang"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "长",
+    "syllables": [
+      "zhang"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "章",
+    "syllables": [
+      "zhang"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "找",
+    "syllables": [
+      "zhao"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "照",
+    "syllables": [
+      "zhao"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "着",
+    "syllables": [
+      "zhao"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "这",
+    "syllables": [
+      "zhe"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 990
+  },
+  {
+    "hanzi": "者",
+    "syllables": [
+      "zhe"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "着",
+    "syllables": [
+      "zhe"
+    ],
+    "tones": [
+      5
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "真",
+    "syllables": [
+      "zhen"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "针",
+    "syllables": [
+      "zhen"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 850
+  },
+  {
+    "hanzi": "阵",
+    "syllables": [
+      "zhen"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 830
+  },
+  {
+    "hanzi": "正",
+    "syllables": [
+      "zheng"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "政",
+    "syllables": [
+      "zheng"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "证",
+    "syllables": [
+      "zheng"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "整",
+    "syllables": [
+      "zheng"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "之",
+    "syllables": [
+      "zhi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "知",
+    "syllables": [
+      "zhi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "只",
+    "syllables": [
+      "zhi"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "直",
+    "syllables": [
+      "zhi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 925
+  },
+  {
+    "hanzi": "指",
+    "syllables": [
+      "zhi"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "制",
+    "syllables": [
+      "zhi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "值",
+    "syllables": [
+      "zhi"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "质",
+    "syllables": [
+      "zhi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 905
+  },
+  {
+    "hanzi": "智",
+    "syllables": [
+      "zhi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 895
+  },
+  {
+    "hanzi": "中",
+    "syllables": [
+      "zhong"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 985
+  },
+  {
+    "hanzi": "种",
+    "syllables": [
+      "zhong"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "重",
+    "syllables": [
+      "zhong"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 935
+  },
+  {
+    "hanzi": "终",
+    "syllables": [
+      "zhong"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "周",
+    "syllables": [
+      "zhou"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "州",
+    "syllables": [
+      "zhou"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "主",
+    "syllables": [
+      "zhu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 955
+  },
+  {
+    "hanzi": "注",
+    "syllables": [
+      "zhu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "住",
+    "syllables": [
+      "zhu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "助",
+    "syllables": [
+      "zhu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 895
+  },
+  {
+    "hanzi": "著",
+    "syllables": [
+      "zhu"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 860
+  },
+  {
+    "hanzi": "专",
+    "syllables": [
+      "zhuan"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "转",
+    "syllables": [
+      "zhuan"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "装",
+    "syllables": [
+      "zhuang"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "状",
+    "syllables": [
+      "zhuang"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "准",
+    "syllables": [
+      "zhun"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "自",
+    "syllables": [
+      "zi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 965
+  },
+  {
+    "hanzi": "字",
+    "syllables": [
+      "zi"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "子",
+    "syllables": [
+      "zi"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 945
+  },
+  {
+    "hanzi": "资",
+    "syllables": [
+      "zi"
+    ],
+    "tones": [
+      1
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "总",
+    "syllables": [
+      "zong"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 940
+  },
+  {
+    "hanzi": "从",
+    "syllables": [
+      "cong"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "走",
+    "syllables": [
+      "zou"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 950
+  },
+  {
+    "hanzi": "组",
+    "syllables": [
+      "zu"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 920
+  },
+  {
+    "hanzi": "足",
+    "syllables": [
+      "zu"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 900
+  },
+  {
+    "hanzi": "族",
+    "syllables": [
+      "zu"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  },
+  {
+    "hanzi": "做",
+    "syllables": [
+      "zuo"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 975
+  },
+  {
+    "hanzi": "作",
+    "syllables": [
+      "zuo"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 960
+  },
+  {
+    "hanzi": "坐",
+    "syllables": [
+      "zuo"
+    ],
+    "tones": [
+      4
+    ],
+    "freq": 910
+  },
+  {
+    "hanzi": "左",
+    "syllables": [
+      "zuo"
+    ],
+    "tones": [
+      3
+    ],
+    "freq": 880
+  },
+  {
+    "hanzi": "昨",
+    "syllables": [
+      "zuo"
+    ],
+    "tones": [
+      2
+    ],
+    "freq": 890
+  }
+]

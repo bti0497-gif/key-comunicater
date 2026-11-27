@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_feedback_action">버그 제보·개선 제안</string>
+    <string name="ime_feedback_menu_description">%1$s, 피드백 메뉴</string>
+    <string name="ime_feedback_no_browser">게시판을 열 수 있는 브라우저가 없습니다.</string>
+    <string name="ime_feedback_portal_language">ko</string>
+</resources>

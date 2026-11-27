@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_feedback_action">Алдаа мэдээлэх, сайжруулах санал өгөх</string>
+    <string name="ime_feedback_menu_description">%1$s, санал хүсэлтийн цэс</string>
+    <string name="ime_feedback_no_browser">Санал хүсэлтийн хуудсыг нээх хөтөч олдсонгүй.</string>
+    <string name="ime_feedback_portal_language">mn</string>
+</resources>

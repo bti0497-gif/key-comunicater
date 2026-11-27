@@ -1,0 +1,349 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: feedbackPosts/{postId}
+    // Document ID: auto-generated or client-specified post ID
+    // Fields:
+    //   - authorUid: string (required, immutable, 1..128 chars, must equal request.auth.uid on create)
+    //   - nickname: string (required, immutable, 1..30 chars)
+    //   - category: string (required, immutable, enum: 'usage' | 'bug' | 'feature' | 'research')
+    //   - targetApp: string (required, immutable, enum: 'desktop-v0.2.0' | 'ime-v0.1.0' | 'desktop-v0.2.1' | 'ime-v0.1.1' | 'web-pwa' | 'android-apk' | 'paper' | 'general')
+    //   - title: string (required, immutable, 2..100 chars)
+    //   - content: string (required, immutable, 5..2000 chars)
+    //   - status: string (required, 'received' on create; admin-updatable enum: 'received' | 'reviewing' | 'answered' | 'closed')
+    //   - visibility: string (required, 'public' on create; admin-updatable enum: 'public' | 'hidden')
+    //   - adminReply: string | null (required, null on create; admin-updatable string 1..2000 chars or null)
+    //   - adminRepliedAt: timestamp | null (required, null on create; admin-updatable timestamp or null)
+    //   - createdAt: timestamp (required, immutable, must equal request.time on create)
+    //   - updatedAt: timestamp (required, must equal request.time on create and update)
+    //
+    // Collection: feedbackPrivateContacts/{postId}
+    // Document ID: matches corresponding feedbackPosts/{postId}
+    // Fields (PII isolated from public posts; admin read only; deletion follows parent):
+    //   - authorUid: string (required, immutable, 1..128 chars, must equal request.auth.uid on create)
+    //   - contact: string (required, immutable, 3..120 chars)
+    //   - createdAt: timestamp (required, immutable, must equal request.time on create)
+    //
+    // Collection: telemetryStaging/{docId}
+    // Document ID: auto-generated or client-specified staging doc ID
+    // Fields (zero-text pure-numeric typing telemetry staging queue):
+    //   - authorUid: string (required, immutable, 1..128 chars, must equal request.auth.uid on create)
+    //   - source: string (required, enum: 'android_ime_session' | 'android_practice_lab' | 'web_simulator' | 'desktop_simulator' | 'win_ime_session')
+    //   - language: string (required, enum: 'ja' | 'zh' | 'mn' | 'ko')
+    //   - scriptId: string (required, 1..48 chars, explicit whitelist)
+    //   - inputMethod: string (required, enum: 'cheonjiin' | 'flick_12key' | 't9_pinyin' | 'cyrillic_35key' | 'dubeolsik_2set' | 'qwerty_native')
+    //   - conditionMode: string (required, enum: 'basic' | 'prediction' | 'abbreviation' | 't1_cycle' | 'omit' | 'free')
+    //   - keystrokes: int (required, 1..100000)
+    //   - outputChars: int (required, 1..100000)
+    //   - activeDurationMs: int (required, 1..36000000)
+    //   - backspaceCount: int (required, 0..100000, <= keystrokes)
+    //   - candidateSelectCount: int (required, 0..100000, <= keystrokes)
+    //   - toneCycleCount: int (required, 0..100000, <= keystrokes)
+    //   - distanceMmTenths: int (required, 0..10000000)
+    //   - exactMatch: bool (required)
+    //   - appVersion: string (required, enum: 'android-0.1.3+4' | 'android-0.1.2+3' | '0.1.2+3' | 'web-0.2.1' | 'desktop-0.2.1' | 'win-ime-0.1.1')
+    //   - createdAt: timestamp (required, must equal request.time on create)
+    //
+    // Collection: telemetryAggregates/{groupId}
+    // Document ID: aggregated group identifier
+    // Fields (publicly readable hourly aggregated research metrics):
+    //   - groupKey: string (required, 1..160 chars)
+    //   - source: string (required, enum: 'android_ime_session' | 'android_practice_lab' | 'web_simulator' | 'desktop_simulator' | 'win_ime_session')
+    //   - language: string (required, enum: 'ja' | 'zh' | 'mn' | 'ko')
+    //   - inputMethod: string (required, enum: 'cheonjiin' | 'flick_12key' | 't9_pinyin' | 'cyrillic_35key' | 'dubeolsik_2set' | 'qwerty_native')
+    //   - conditionMode: string (required, enum: 'basic' | 'prediction' | 'abbreviation' | 't1_cycle' | 'omit' | 'free')
+    //   - scriptId: string (required, 1..48 chars, explicit whitelist)
+    //   - sampleSessions: int (required, 3..100000000; minimum k-anonymity sample size >= 3)
+    //   - distinctParticipants: int (required, 3..sampleSessions; minimum distinct anonymous auth tokens >= 3)
+    //   - totalKeystrokes: int (required, 1..1000000000)
+    //   - totalOutputChars: int (required, 1..1000000000)
+    //   - totalDurationMs: int (required, 1..100000000000)
+    //   - meanKspc: number (required, 0..1000)
+    //   - sdKspc: number (required, 0..1000)
+    //   - medianKspc: number (required, 0..1000)
+    //   - meanCpm: number (required, 0..10000)
+    //   - sdCpm: number (required, 0..10000)
+    //   - backspaceRate: number (required, 0..1)
+    //   - candidateSelectRate: number (required, 0..1)
+    //   - toneCycleRate: number (required, 0..1)
+    //   - meanDistanceMm: number (required, 0..1000000)
+    //   - exactMatchRate: number (required, 0..1)
+    //   - updatedAt: timestamp (required, must equal request.time on create and update)
+    //
+    // Collection: telemetryLedger/{docId}
+    // Document ID: staging document ID or server-generated ledger ID
+    // Access: durable server-only / verified admin ledger (no public or client user access)
+    //
+    // Collection: telemetryRejectedLedger/{docId}
+    // Document ID: staging document ID or server-generated rejected ledger ID
+    // Access: durable server-only / verified admin ledger for rejected telemetry (no public or client user access)
+    //
+    // ===============================================================
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Verified admin check using Firebase Auth token claims only (safe for Anonymous Auth)
+    function isAdmin() {
+      return isAuthenticated() &&
+        'email' in request.auth.token &&
+        request.auth.token.email == 'bti0497@gmail.com' &&
+        'email_verified' in request.auth.token &&
+        request.auth.token.email_verified == true;
+    }
+
+    function isPostAuthor(data) {
+      return isAuthenticated() && data.authorUid == request.auth.uid;
+    }
+
+    function hasExactFields(data, fields) {
+      return data.keys().hasOnly(fields) && data.keys().hasAll(fields);
+    }
+
+    function isValidStringLength(value, minLen, maxLen) {
+      return value is string &&
+        value.size() >= minLen &&
+        value.size() <= maxLen;
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+
+    function isValidFeedbackPost(data) {
+      let allowedFields = [
+        'authorUid',
+        'nickname',
+        'category',
+        'targetApp',
+        'title',
+        'content',
+        'status',
+        'visibility',
+        'adminReply',
+        'adminRepliedAt',
+        'createdAt',
+        'updatedAt'
+      ];
+      return hasExactFields(data, allowedFields) &&
+        isValidStringLength(data.authorUid, 1, 128) &&
+        isValidStringLength(data.nickname, 1, 30) &&
+        data.category in ['usage', 'bug', 'feature', 'research'] &&
+        data.targetApp in ['desktop-v0.2.0', 'ime-v0.1.0', 'desktop-v0.2.1', 'ime-v0.1.1', 'web-pwa', 'android-apk', 'paper', 'general'] &&
+        isValidStringLength(data.title, 2, 100) &&
+        isValidStringLength(data.content, 5, 2000) &&
+        data.status in ['received', 'reviewing', 'answered', 'closed'] &&
+        data.visibility in ['public', 'hidden'] &&
+        (data.adminReply == null || isValidStringLength(data.adminReply, 1, 2000)) &&
+        (data.adminRepliedAt == null || data.adminRepliedAt is timestamp) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidFeedbackPrivateContact(data) {
+      let allowedFields = [
+        'authorUid',
+        'contact',
+        'createdAt'
+      ];
+      return hasExactFields(data, allowedFields) &&
+        isValidStringLength(data.authorUid, 1, 128) &&
+        isValidStringLength(data.contact, 3, 120) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidTelemetryDimensions(data) {
+      return data.source in ['android_ime_session', 'android_practice_lab', 'web_simulator', 'desktop_simulator', 'win_ime_session'] &&
+        data.language in ['ja', 'zh', 'mn', 'ko'] &&
+        isValidStringLength(data.scriptId, 1, 48) &&
+        data.scriptId in ['ja-chat-1', 'ja-chat-2', 'ja-chat-3', 'ja-prose-1', 'ja-prose-2', 'ja-prose-3', 'ja-acad-1', 'ja-acad-2', 'ja-acad-3', 'zh-chat-1', 'zh-chat-2', 'zh-chat-3', 'zh-prose-1', 'zh-prose-2', 'zh-prose-3', 'zh-acad-1', 'zh-acad-2', 'zh-acad-3', 'mn-chat-1', 'mn-chat-2', 'mn-chat-3', 'mn-prose-1', 'mn-prose-2', 'mn-prose-3', 'mn-acad-1', 'mn-acad-2', 'mn-acad-3', 'ja_daily_01', 'ja_prose_01', 'ja_academic_01', 'zh_daily_01', 'zh_prose_01', 'zh_academic_01', 'mn_daily_01', 'mn_prose_01', 'mn_academic_01', 'greeting_basic', 'weather_chat', 'thank_you', 'efficiency_test', 'tongue_twister', 'daily', 'challenge', 'tech', 'ja-min-pilot-2', 'ja-min-pilot-4', 'ja-topic-wa-1', 'ja-b0-candidate-1', 'ja-b0-coda-candidate-1', 'ja-phonetic-development-1', 'practice_ja_0', 'practice_ja_1', 'practice_ja_2', 'practice_ja_3', 'practice_ja_4', 'practice_zh_0', 'practice_zh_1', 'practice_zh_2', 'practice_zh_3', 'practice_zh_4', 'practice_mn_0', 'practice_mn_1', 'practice_mn_2', 'practice_mn_3', 'practice_mn_4', 'practice_ko_0', 'practice_ko_1', 'practice_ko_2', 'practice_ko_3', 'practice_ko_4', 'free_typing', 'custom_script'] &&
+        data.inputMethod in ['cheonjiin', 'flick_12key', 't9_pinyin', 'cyrillic_35key', 'dubeolsik_2set', 'qwerty_native'] &&
+        data.conditionMode in ['basic', 'prediction', 'abbreviation', 't1_cycle', 'omit', 'free'];
+    }
+
+    function isValidTelemetryStaging(data) {
+      let allowedFields = [
+        'authorUid',
+        'source',
+        'language',
+        'scriptId',
+        'inputMethod',
+        'conditionMode',
+        'keystrokes',
+        'outputChars',
+        'activeDurationMs',
+        'backspaceCount',
+        'candidateSelectCount',
+        'toneCycleCount',
+        'distanceMmTenths',
+        'exactMatch',
+        'appVersion',
+        'createdAt'
+      ];
+      return hasExactFields(data, allowedFields) &&
+        isValidStringLength(data.authorUid, 1, 128) &&
+        isValidTelemetryDimensions(data) &&
+        data.keystrokes is int && data.keystrokes >= 1 && data.keystrokes <= 100000 &&
+        data.outputChars is int && data.outputChars >= 1 && data.outputChars <= 100000 &&
+        data.activeDurationMs is int && data.activeDurationMs >= 1 && data.activeDurationMs <= 36000000 &&
+        data.backspaceCount is int && data.backspaceCount >= 0 && data.backspaceCount <= 100000 &&
+        data.candidateSelectCount is int && data.candidateSelectCount >= 0 && data.candidateSelectCount <= 100000 &&
+        data.toneCycleCount is int && data.toneCycleCount >= 0 && data.toneCycleCount <= 100000 &&
+        data.backspaceCount <= data.keystrokes &&
+        data.candidateSelectCount <= data.keystrokes &&
+        data.toneCycleCount <= data.keystrokes &&
+        data.distanceMmTenths is int && data.distanceMmTenths >= 0 && data.distanceMmTenths <= 10000000 &&
+        data.exactMatch is bool &&
+        data.appVersion in ['android-0.1.3+4', 'android-0.1.2+3', '0.1.2+3', 'web-0.2.1', 'desktop-0.2.1', 'win-ime-0.1.1'] &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidTelemetryAggregate(data) {
+      let allowedFields = [
+        'groupKey',
+        'source',
+        'language',
+        'inputMethod',
+        'conditionMode',
+        'scriptId',
+        'sampleSessions',
+        'distinctParticipants',
+        'totalKeystrokes',
+        'totalOutputChars',
+        'totalDurationMs',
+        'meanKspc',
+        'sdKspc',
+        'medianKspc',
+        'meanCpm',
+        'sdCpm',
+        'backspaceRate',
+        'candidateSelectRate',
+        'toneCycleRate',
+        'meanDistanceMm',
+        'exactMatchRate',
+        'updatedAt'
+      ];
+      return hasExactFields(data, allowedFields) &&
+        isValidStringLength(data.groupKey, 1, 160) &&
+        isValidTelemetryDimensions(data) &&
+        data.sampleSessions is int && data.sampleSessions >= 3 && data.sampleSessions <= 100000000 &&
+        data.distinctParticipants is int && data.distinctParticipants >= 3 && data.distinctParticipants <= data.sampleSessions &&
+        data.totalKeystrokes is int && data.totalKeystrokes >= 1 && data.totalKeystrokes <= 1000000000 &&
+        data.totalOutputChars is int && data.totalOutputChars >= 1 && data.totalOutputChars <= 1000000000 &&
+        data.totalDurationMs is int && data.totalDurationMs >= 1 && data.totalDurationMs <= 100000000000 &&
+        data.meanKspc is number && data.meanKspc >= 0 && data.meanKspc <= 1000 &&
+        data.sdKspc is number && data.sdKspc >= 0 && data.sdKspc <= 1000 &&
+        data.medianKspc is number && data.medianKspc >= 0 && data.medianKspc <= 1000 &&
+        data.meanCpm is number && data.meanCpm >= 0 && data.meanCpm <= 10000 &&
+        data.sdCpm is number && data.sdCpm >= 0 && data.sdCpm <= 10000 &&
+        data.backspaceRate is number && data.backspaceRate >= 0 && data.backspaceRate <= 1 &&
+        data.candidateSelectRate is number && data.candidateSelectRate >= 0 && data.candidateSelectRate <= 1 &&
+        data.toneCycleRate is number && data.toneCycleRate >= 0 && data.toneCycleRate <= 1 &&
+        data.meanDistanceMm is number && data.meanDistanceMm >= 0 && data.meanDistanceMm <= 1000000 &&
+        data.exactMatchRate is number && data.exactMatchRate >= 0 && data.exactMatchRate <= 1 &&
+        data.updatedAt is timestamp;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /feedbackPosts/{postId} {
+      allow read: if isAdmin() || resource.data.visibility == 'public';
+
+      allow create: if isAuthenticated() &&
+        !exists(/databases/$(database)/documents/feedbackPrivateContacts/$(postId)) &&
+        isValidFeedbackPost(request.resource.data) &&
+        isPostAuthor(request.resource.data) &&
+        request.resource.data.status == 'received' &&
+        request.resource.data.visibility == 'public' &&
+        request.resource.data.adminReply == null &&
+        request.resource.data.adminRepliedAt == null &&
+        request.resource.data.createdAt == request.time &&
+        request.resource.data.updatedAt == request.time;
+
+      allow update: if isAdmin() &&
+        isValidFeedbackPost(request.resource.data) &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'status',
+          'visibility',
+          'adminReply',
+          'adminRepliedAt',
+          'updatedAt'
+        ]) &&
+        request.resource.data.updatedAt == request.time;
+
+      allow delete: if (isAdmin() ||
+        (isPostAuthor(resource.data) && resource.data.status == 'received')) &&
+        !existsAfter(/databases/$(database)/documents/feedbackPrivateContacts/$(postId));
+    }
+
+    match /feedbackPrivateContacts/{postId} {
+      function parentPath() {
+        return /databases/$(database)/documents/feedbackPosts/$(postId);
+      }
+      allow read: if isAdmin();
+
+      allow create: if isAuthenticated() &&
+        !exists(parentPath()) && isPostAuthor(getAfter(parentPath()).data) &&
+        isValidFeedbackPrivateContact(request.resource.data) &&
+        isPostAuthor(request.resource.data) &&
+        request.resource.data.createdAt == request.time;
+
+      allow update: if false;
+
+      allow delete: if !existsAfter(parentPath()) && (isAdmin() ||
+        (isPostAuthor(get(parentPath()).data) && get(parentPath()).data.status == 'received'));
+    }
+
+    match /telemetryStaging/{docId} {
+      allow read: if isAdmin() || isPostAuthor(resource.data);
+
+      allow create: if isAuthenticated() &&
+        isValidTelemetryStaging(request.resource.data) &&
+        isPostAuthor(request.resource.data) &&
+        request.resource.data.createdAt == request.time;
+
+      allow update: if false;
+
+      allow delete: if isAdmin() || isPostAuthor(resource.data);
+    }
+
+    match /telemetryAggregates/{groupId} {
+      allow read: if true;
+
+      allow create, update: if isAdmin() &&
+        isValidTelemetryAggregate(request.resource.data) &&
+        request.resource.data.updatedAt == request.time;
+
+      allow delete: if isAdmin();
+    }
+
+    match /telemetryLedger/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /telemetryRejectedLedger/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    // ===============================================================
+    // Default Deny
+    // ===============================================================
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

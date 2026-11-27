@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[UTF8]{kotex}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{geometry}
+\usepackage{hyperref}
+\geometry{margin=22mm}
+
+\title{\textbf{한글 천지인·두벌식 기반 다국어(일본어·중국어·몽골어) 입력 체계 설계 및\\채팅·문서작성 환경에서의 정량적 효율성 비교 연구}}
+\author{Key Comunicater 연구팀 (AntigravitySoft)}
+\date{2026년 11월 20일 (2026-11-21T00:59:17Z)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+본 연구는 훈민정음의 천(\textperiodcentered)·지(ㅡ)·인(ㅣ) 삼재 원리에 기반한 모바일 천지인(12키) 자판과 데스크톱 한글 2벌식 물리 배열을 단일 음운 조합 인터페이스로 통합하여 일본어(가나·한자), 중국어(병음·성조·한자), 몽골어(현대 할하 키릴 35자)를 입력하는 시스템과 독립 실행형 Windows 2벌식 다국어 IME를 구현하고 그 효율성을 정량 평가한다. 3개 언어 $\times$ 3개 장르(일상 채팅, 문학 산문, 학술 논문) 총 27종 대본에 대한 207회 결정론적 시뮬레이션(207/207 원문 일치) 결과, 일본어 천지인은 실제 초성 색인 경쟁(\texttt{rank <= 4}) 기반 초성 축약(\texttt{B2}) 시 2.82 KSPC(2,158.3\,mm, 22.29초)로 플릭 기본(2,037.3\,mm, 21.92초)과 사실상 동등한 수준(일상 채팅 12.84초 vs 12.72초)에 도달하였으며, 중국어 모바일 T1+\texttt{B1} 예측은 5.30 KSPC(-27.4\%)로 성조 비용을 완화하고, 중국어 PC 2벌식은 성조 생략(3.02 vs 3.31 KSPC)과 \texttt{Shift+1\textasciitilde 5} 성조 지정(3.93 vs 4.22 KSPC, 48.78초 vs 50.31초) 모두에서 현지 QWERTY 병음을 앞섰다. 또한 몽골어 12키 모음조화 매핑은 35키 밀집 키릴 배열(문자 키 폭 5.0\,mm) 대비 3배 넓은 터치 폭(15.0\,mm)을 확보하면서도 \texttt{B1} 예측 조건에서 대등한 완주 시간(14.43초 vs 14.10초)을 달성하였다.
+
+일본어 모바일 45행은 목표 대본으로 물리 입력을 계획한 뒤, 목표를 받지 않는 실행기에서 키·방향·후보 순번을 재생했다. 일치율과 이동거리는 이 개발 사전·대본에서 얻은 모델 결과다. 사람의 입력 정확도나 실측 이동거리는 측정하지 않았다.
+\end{abstract}
+
+\section{서론}
+다국어 사용자는 일본어 12키 플릭, 중국어 9키 T9 병음, 몽골어 35키 키릴 배열처럼 언어별 물리 자판을 개별 습득해야 하는 높은 학습 부하를 겪는다. 특히 몽골어 35자는 폭 64\,mm 스마트폰 화면에서 가로 12열 밀집 배치 시 키 폭이 5.0\,mm로 축소되어 오타 위험이 증가한다. 본 연구는 한글의 자모 조합 원리를 공통 인터페이스로 삼아 (1) 동일 원문 100\% 일치 기준 언어·장르·기능 단계(\texttt{B0}/\texttt{B1}/\texttt{B2})별 효율성, (2) 중국어 T1 성조 순환키와 \texttt{B1} 추천 결합 시 비용-이득, (3) 몽골어 모음조화 12키의 Fitts 타겟 폭 상쇄 효과, (4) PC 2벌식 다국어 IME의 실용성을 정량 검증한다.
+
+\section{언어학적 매핑 및 오토마타 설계}
+\begin{itemize}
+\item \textbf{일본어 (\texttt{pilot-3}·\texttt{pilot-4}·\texttt{B2})}: 청·탁음 분리(\texttt{ㄱ}$\rightarrow$\texttt{が}행, \texttt{ㅋ}$\rightarrow$\texttt{か}행), \texttt{ㅡ}/\texttt{ㅓ} 조기 매핑, 받침 규약(\texttt{ㅇ}$\rightarrow$\texttt{ん}, \texttt{ㅅ}$\rightarrow$\texttt{っ}), 주제 조사 \texttt{/wa/}$\rightarrow$\texttt{は} 분리 및 확장 사전 471항목 기반 모라 초성열 경쟁 색인을 구현하였다.
+\item \textbf{중국어 (\texttt{zh-cheonjiin-t1-v1})}: 377개 한글 병음 음절 매핑과 성조 태그 842개 엔트리를 연결하고, T1 성조 순환키($1 \rightarrow 2 \rightarrow 3 \rightarrow 4 \rightarrow 1$) 및 경성(5)·미지정(0)을 분리하였다. 무성조 자동 확정 음절도 즉시 잠금 청크로 격리하여 후속 성조 소급 오염을 차단하였다.
+\item \textbf{몽골어 (\texttt{mn-cheonjiin-vh-v1})}: 천(\textperiodcentered, 양성), 지(ㅡ, 음성), 인(ㅣ, 중성) 3모음으로 13개 모음을, 7자음군으로 22개 자음·부호를 충돌 없이 35자 전단사 매핑하였으며, PC IME에서는 \texttt{ㅗ/ㅜ} 2모음만 1타 선행 대기하여 무지연 방출을 구현하였다.
+\end{itemize}
+
+\section{시스템 아키텍처 및 배포 구현}
+웹 시뮬레이터(React 19 + TypeScript + PWA), Windows PC 시뮬레이터(\texttt{KeyComunicater-0.2.0-win-x64.msi}, WebView2 + IndexedDB Close Guard), 독립 실행형 Windows 한글 2벌식 다국어 IME(\texttt{Hangeul2SetIME-0.1.0-win-x64.msi}, \texttt{GetAsyncKeyState} 기반 \texttt{WH\_KEYBOARD\_LL} 및 비동기 \texttt{SendInput}·비활성 플로팅 후보창)를 단일 저장소 사전으로 통합 구축하였다.
+
+\section{실험 설계 및 물리 계측 모델}
+일상 채팅(\texttt{daily}), 문학 산문(\texttt{prose}), 학술 논문(\texttt{academic}) 각 9종 총 27개 대본을 6.1인치 스마트폰(64$\times$44\,mm) 및 19.05\,mm 피치 PC 키보드 물리 좌표에 투영하여 유클리드 이동거리 $D_i$와 Fitts 이동시간 $MT_i = 50 + 150 \log_2(D_i/W_i + 1)\,\text{ms}$(동일 키 75\,ms, 후보 $160 + 60\times\text{rank}$\,ms)를 산출하였다.
+일본어 플릭은 키 도달 + 10\,mm 드래그($\approx 160.5\,\text{ms}$)의 보수적 2단계 모형을 적용하며, PC 후보 선택은 1순위 \texttt{Space}(110\,mm)·2\textasciitilde 9순위 숫자키(18\,mm)를, PC 중국어 성조는 양측 대칭 \texttt{Shift+1\textasciitilde 5} 비용을 부과한다.
+
+\section{실험 결과 및 분석}
+\input{data/latex_tables.tex}
+
+\begin{figure}[htbp]
+\centering
+\IfFileExists{charts/kspc_comparison.pdf}{\includegraphics[width=0.92\linewidth]{charts/kspc_comparison.pdf}}{\fbox{\parbox{0.9\linewidth}{\centering 그림 1: \texttt{charts/kspc\_comparison.svg} (자세한 시각화는 \texttt{PAPER\_KR.html} 및 \texttt{PAPER\_KR.pdf} 참조)}}}
+\caption{모바일 언어별 주요 조건(B0·B1·B2) 평균 KSPC 비교}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\IfFileExists{charts/thumb_distance_mm.pdf}{\includegraphics[width=0.92\linewidth]{charts/thumb_distance_mm.pdf}}{\fbox{\parbox{0.9\linewidth}{\centering 그림 2: \texttt{charts/thumb\_distance\_mm.svg}}}}
+\caption{모바일 언어별 대본 완주 평균 엄지 이동거리 (mm)}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\IfFileExists{charts/pc_2set_comparison.pdf}{\includegraphics[width=0.92\linewidth]{charts/pc_2set_comparison.pdf}}{\fbox{\parbox{0.9\linewidth}{\centering 그림 3: \texttt{charts/pc\_2set\_comparison.svg}}}}
+\caption{데스크톱 PC 한글 2벌식 다국어 IME vs 현지 표준 자판 KSPC 비교}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\IfFileExists{charts/genre_chat_vs_doc.pdf}{\includegraphics[width=0.92\linewidth]{charts/genre_chat_vs_doc.pdf}}{\fbox{\parbox{0.9\linewidth}{\centering 그림 4: \texttt{charts/genre\_chat\_vs\_doc.svg}}}}
+\caption{장르별(채팅 vs 산문 vs 학술) 천지인 Fitts 예측 완주 시간}
+\end{figure}
+
+일본어 천지인은 \texttt{B2} 초성 축약 시 2.82 KSPC(22.29초)로 \texttt{B0}(41.77초) 대비 대폭 단축되며 플릭 기본(21.92초)과 0.37초 차이까지 접근하였다. 중국어는 모바일 T1+\texttt{B1}(5.30 KSPC)로 성조 비용을 완화하였고 PC 2벌식이 성조 생략(-8.9\%)·지정(-7.0\%) 모두 QWERTY 병음을 상회하였다. 몽골어는 15.0\,mm 광폭 키 덕분에 \texttt{B1} 시간(14.43초 vs 14.10초)이 35키와 동등하였다.
+
+\section{한계 및 향후 과제}
+본 평가는 결정론적 KLM/Fitts 모델과 내장 사전 기반의 \textbf{사전 내 어휘 상한(In-Vocabulary Ceiling)} 계측이며, 실제 인간 참가자 대조 실험(M7), 대규모 오픈 코퍼스 확장, 정식 Windows TSF 통합은 향후 과제로 수행한다.
+
+\section{결론}
+천지인과 한글 2벌식은 일본어 초성 축약, 중국어 PC 음절 압축 및 T1+\texttt{B1} 상보성, 몽골어 12키 모음조화의 광폭 터치 안정성 측면에서 유의미한 구조적 강점을 입증하였다.
+
+\begin{thebibliography}{9}
+\bibitem{fitts1954} P. M. Fitts, ``The information capacity of the human motor system in controlling the amplitude of movement,'' \textit{Journal of Experimental Psychology}, vol. 47, no. 6, pp. 381--391, 1954.
+\bibitem{card1983} S. K. Card, T. P. Moran, and A. Newell, \textit{The Psychology of Human-Computer Interaction}. Lawrence Erlbaum Associates, 1983.
+\bibitem{soukoreff2003} R. W. Soukoreff and I. S. MacKenzie, ``Metrics for text entry research: An evaluation of MSD and KSPC, and a new unified error metric,'' in \textit{Proc. CHI '03}, pp. 113--120, 2003.
+\bibitem{vance1987} T. J. Vance, \textit{An Introduction to Japanese Phonology}. SUNY Press, 1987.
+\bibitem{svantesson2005} J.-O. Svantesson, A. Tsendina, A. Karlsson, and V. Franz\'en, \textit{The Phonology of Mongolian}. Oxford University Press, 2005.
+\end{thebibliography}
+
+\end{document}

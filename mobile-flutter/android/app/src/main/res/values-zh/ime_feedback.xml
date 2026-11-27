@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_feedback_action">报告问题或提出改进建议</string>
+    <string name="ime_feedback_menu_description">%1$s，反馈菜单</string>
+    <string name="ime_feedback_no_browser">没有可用于打开反馈页面的浏览器。</string>
+    <string name="ime_feedback_portal_language">zh</string>
+</resources>

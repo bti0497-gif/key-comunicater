@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#1E293B" />
+        </shape>
+    </item>
+    <!-- Draw the indicator inside the label's existing end padding. -->
+    <item android:width="6dp" android:height="4dp" android:end="1dp" android:gravity="end|center_vertical">
+        <vector android:width="6dp" android:height="4dp"
+            android:viewportWidth="6" android:viewportHeight="4">
+            <path android:fillColor="#34D399" android:pathData="M0,0 L6,0 L3,4 Z" />
+        </vector>
+    </item>
+</layer-list>

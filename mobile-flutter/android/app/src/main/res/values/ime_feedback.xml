@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_feedback_action">Report a bug or suggest an improvement</string>
+    <string name="ime_feedback_menu_description">%1$s, feedback menu</string>
+    <string name="ime_feedback_no_browser">No browser is available to open the feedback board.</string>
+    <string name="ime_feedback_portal_language">en</string>
+</resources>

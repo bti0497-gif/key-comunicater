@@ -1,0 +1,19 @@
+{
+  "id":"m22-ja-b0-development-1","version":"1","studyPhase":"development","recordPurpose":"validation",
+  "source":"이번 프로젝트에서 직접 작성한 개발용 짧은 회화·철자 대립. 외부 문장 인용 및 원어민 검토 없음.",
+  "usageRights":"project-authored validation strings; permission to use for this project; no participant data; never relabel as independent evaluation",
+  "scripts":[
+    {"id":"m22-greeting","title":"아침 인사·재회","genre":"daily","text":"おはよう。\nまたね。","reading":"おはよう。\nまたね。","features":["conversation","vowels","boundary"],"expected":"complete","layer":"supported-kana"},
+    {"id":"m22-voicing","title":"청음·탁음·반탁음","genre":"daily","text":"かさ、がくせい。\nはな、ばら、ぱん。","reading":"かさ、がくせい。\nはな、ばら、ぱん。","features":["voicing","semi-voicing","modifier"],"expected":"complete","layer":"supported-kana"},
+    {"id":"m22-yoon","title":"요음과 큰 가나 대립","genre":"daily","text":"きゃく、きやく。\nきゅう、きゆう。","reading":"きゃく、きやく。\nきゅう、きゆう。","features":["yoon","large-small-kana","contrast-list-not-natural-dialogue"],"expected":"complete","layer":"supported-kana"},
+    {"id":"m22-sokuon","title":"잠깐·기다려","genre":"daily","text":"ちょっと、まって。\nきて、きって。","reading":"ちょっと、まって。\nきて、きって。","features":["sokuon","modifier","conversation"],"expected":"complete","layer":"supported-kana"},
+    {"id":"m22-length-nasal","title":"응답·장음 철자","genre":"daily","text":"うん、おーい。\nおう、おお。","reading":"うん、おーい。\nおう、おお。","features":["nasal","long-vowel-spelling","contrast-list-not-natural-dialogue"],"expected":"complete","layer":"supported-kana"},
+    {"id":"m22-spelling","title":"철자 받아쓰기 대립","genre":"daily","text":"じ、ぢ、ず、づ。","reading":"じ、ぢ、ず、づ。","features":["orthographic-contrast","modifier","contrast-list-not-natural-dialogue"],"expected":"complete","layer":"supported-kana"},
+    {"id":"m22-homophones","title":"같은 읽기의 후보","genre":"daily","text":"今日、天気。\n転記、今日。","reading":"きょう、てんき。\nてんき、きょう。","features":["homophone-candidates","declared-reading","conversion-boundary"],"expected":"complete","layer":"existing-dictionary"},
+    {"id":"m22-boundaries","title":"변환·공백·빈 줄","genre":"daily","text":"あカナい\n\nコーヒー 12!?","reading":"あかない\n\nこーひー 12!?","features":["conversion-boundary","space","symbols","empty-line","LF"],"expected":"complete","layer":"existing-dictionary-and-symbols"},
+    {"id":"m22-repeat","title":"반복 응답","genre":"daily","text":"うんうん、またね！\nそう、そう。","reading":"うんうん、またね！\nそう、そう。","features":["repeat","conversation"],"expected":"complete","layer":"supported-kana"},
+    {"id":"m22-unsupported-kana","title":"미지원 가나 유지","genre":"daily","text":"ぢゃ、ゔぁ。","reading":"ぢゃ、ゔぁ。","features":["unsupported-kana"],"expected":"failed","layer":"hangul-to-kana-and-planner-scope"},
+    {"id":"m22-unknown-word","title":"사전 밖 표기 유지","genre":"daily","text":"雪だるま🦊","reading":null,"features":["out-of-dictionary","unknown-reading","emoji"],"expected":"failed","layer":"reading-to-text-dictionary-and-symbol-scope"},
+    {"id":"m22-unsupported-symbol","title":"미지원 중점 유지","genre":"daily","text":"おちゃ・ミルク","reading":"おちゃ・みるく","features":["unsupported-symbol"],"expected":"failed","layer":"symbol-palette-scope"}
+  ]
+}

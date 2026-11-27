@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_feedback_action">不具合を報告・改善を提案</string>
+    <string name="ime_feedback_menu_description">%1$s、フィードバックメニュー</string>
+    <string name="ime_feedback_no_browser">フィードバック掲示板を開けるブラウザがありません。</string>
+    <string name="ime_feedback_portal_language">ja</string>
+</resources>

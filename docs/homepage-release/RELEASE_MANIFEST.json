@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-11-27T09:09:37.644Z",
+  "project": "Key Comunicater",
+  "targetSite": "https://sites.google.com/view/antigravity-soft",
+  "status": "research_preview_release_signed_apk_and_unsigned_msi",
+  "honestDisclosure": [
+    "Windows binaries (.msi) are unsigned personal research previews (not EV-signed or Microsoft Store reviewed). Android APK v0.1.3+4 is signed with the dedicated project Release Keystore (CN=Antigravity Soft) and declares INTERNET solely for optional opt-in zero-text research telemetry (pure numeric KSPC/CPM counters, 0% typed text or chat content, skipped in password fields).",
+    "Quantitative metrics derive from deterministic state-transition + KLM/Fitts Law physical geometry models across 27 corpus scripts (207 runs, 100% exact match); human subject trials (M7) remain future work and field opt-in stats are aggregated separately."
+  ],
+  "artifacts": {
+    "androidApk": {
+      "path": "mobile-flutter/release/KeyComunicater-0.1.3-android.apk",
+      "filename": "KeyComunicater-0.1.3-android.apk",
+      "bytes": 47816892,
+      "mb": "45.60",
+      "sha256": "3424a8018720c762d72eab359beb76ecf0d69fe4df964016f5c81671dd086483",
+      "version": "0.1.3+4",
+      "signerSha256": "1f90a055ee95ebfe7000cf35d37339000890a540981e227917d0ecf0bebe4621",
+      "upgradeFrom0_1_0": "Before uninstalling, copy any text you need from the lab into another notes app or a file. Reopen the saved copy and check that the entire text is there. Keep 0.1.0 installed until you have checked it. The two versions have different signing certificates and require a fresh install. Uninstalling 0.1.0 erases the lab text, current exercise and keystroke count. You can read your saved text separately, but lab progress cannot be restored. Once you have checked the backup, uninstall 0.1.0 and install the 0.1.3 APK. In Android keyboard settings, enable Key Comunicater again, select it as the default keyboard and select your input language again.",
+      "signing": "Release Keystore PKCS12 (CN=Antigravity Soft, v2 scheme)",
+      "internetPermissions": 1,
+      "telemetryPolicy": "Opt-in only zero-text numeric session counters (0% typed characters/chat/passwords); local offline conversion by default."
+    },
+    "simulatorMsi": {
+      "path": "desktop/release/KeyComunicater-0.2.1-win-x64.msi",
+      "filename": "KeyComunicater-0.2.1-win-x64.msi",
+      "bytes": 37216256,
+      "mb": "35.49",
+      "sha256": "e7810d8c89b9ed00180fdb5ed700a54ad56dc776860a3d05733f906eed8c2e01"
+    },
+    "imeMsi": {
+      "path": "ime-win/release/Hangeul2SetIME-0.1.1-win-x64.msi",
+      "filename": "Hangeul2SetIME-0.1.1-win-x64.msi",
+      "bytes": 36638720,
+      "mb": "34.94",
+      "sha256": "44ba21ab529d5d1bc84b551bb5bc03c8241873f012257222e36cfcc99a9871c6"
+    },
+    "paperPdf": {
+      "path": "docs/paper/PAPER_KR.pdf",
+      "filename": "PAPER_KR.pdf",
+      "bytes": 446273,
+      "mb": "0.43",
+      "sha256": "e183f8b9e1d5dbcb96d91c32b81f82deb219ecef7886e32367225306d7144a89"
+    },
+    "paperHtml": {
+      "path": "docs/paper/PAPER_KR.html",
+      "filename": "PAPER_KR.html",
+      "bytes": 33293,
+      "mb": "0.03",
+      "sha256": "d4c9c4d305063a2f862638c500323dbd1518f6b593de83442fc7190683e01f88"
+    },
+    "paperMarkdown": {
+      "path": "docs/paper/PAPER_KR.md",
+      "filename": "PAPER_KR.md",
+      "bytes": 25016,
+      "mb": "0.02",
+      "sha256": "fe8870236851bef11c8645b61f1e359f1863b8ad8b05b51bf95d82fb662c8b77"
+    },
+    "paperTex": {
+      "path": "docs/paper/paper.tex",
+      "filename": "paper.tex",
+      "bytes": 9109,
+      "mb": "0.01",
+      "sha256": "d87f051dfb3335f72862b26635eca9e9b12e3777176983a05b957c5f046ae2ed"
+    },
+    "benchmarkCsv": {
+      "path": "docs/paper/data/benchmark_results.csv",
+      "filename": "benchmark_results.csv",
+      "bytes": 23900,
+      "mb": "0.02",
+      "sha256": "db9c1a064444a78277c658812e39d3da4de76c97d9b62f85990f871fb4b7d19c"
+    },
+    "benchmarkSummaryJson": {
+      "path": "docs/paper/data/benchmark_summary.json",
+      "filename": "benchmark_summary.json",
+      "bytes": 34995,
+      "mb": "0.03",
+      "sha256": "c88c5907b6667681f6d07a9de23cefee0dcb027b8ad82ed8b13d8727024f8ff1"
+    }
+  }
+}

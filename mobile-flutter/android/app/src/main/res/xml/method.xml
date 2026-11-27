@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.antigravity.key_comunicater_mobile.MainActivity"
+    android:supportsSwitchingToNextInputMethod="true">
+    <subtype
+        android:label="日本語 (Cheonjiin JA)"
+        android:imeSubtypeLocale="ja_JP"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="中文 (Cheonjiin ZH + T1)"
+        android:imeSubtypeLocale="zh_CN"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="Монгол (Cheonjiin MN 12-Key)"
+        android:imeSubtypeLocale="mn_MN"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="한국어 (천지인 KO)"
+        android:imeSubtypeLocale="ko_KR"
+        android:imeSubtypeMode="keyboard" />
+</input-method>

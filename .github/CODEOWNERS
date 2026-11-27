@@ -1,0 +1,12 @@
+# Repository ownership and mandatory review rules
+* @bti0497-gif
+
+# Research telemetry purity, security rules & dual-license governance
+/src/research/telemetryClient.ts @bti0497-gif
+/mobile-flutter/android/**/TelemetryUploader.kt @bti0497-gif
+/scripts/process-telemetry-spark.py @bti0497-gif
+/scripts/build-identity.mjs @bti0497-gif
+/website/firestore.rules @bti0497-gif
+/LICENSE @bti0497-gif
+/COMMERCIAL_LICENSE.md @bti0497-gif
+/CONTRIBUTING.md @bti0497-gif

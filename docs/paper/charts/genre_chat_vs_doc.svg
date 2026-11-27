@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+  <rect width="760" height="370" fill="#ffffff" rx="8"/>
+  <text x="380" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">채팅(Daily) vs 문서(Prose/Academic) 천지인 Fitts 예측 완주 시간</text>
+  <text x="380" y="47" text-anchor="middle" font-size="11" fill="#64748b">장르별 3종 대본 평균 완주 시간 비교 (단위: 초 (s))</text>
+  <line x1="70" y1="68" x2="70" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="70" y1="290" x2="730" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="70" y1="290.0" x2="730" y2="290.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="294.0" text-anchor="end" font-size="11" fill="#475569">0.0</text>
+  <line x1="70" y1="234.5" x2="730" y2="234.5" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="238.5" text-anchor="end" font-size="11" fill="#475569">15.9</text>
+  <line x1="70" y1="179.0" x2="730" y2="179.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="183.0" text-anchor="end" font-size="11" fill="#475569">31.9</text>
+  <line x1="70" y1="123.5" x2="730" y2="123.5" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="127.5" text-anchor="end" font-size="11" fill="#475569">47.8</text>
+  <line x1="70" y1="68.0" x2="730" y2="68.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="62" y="72.0" text-anchor="end" font-size="11" fill="#475569">63.7</text>
+  <rect x="91.0" y="202.0" width="54.0" height="88.0" rx="4" fill="#10b981"/>
+  <text x="118.0" y="197.0" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">25.26</text>
+  <text x="118.0" y="306" text-anchor="middle" font-size="10" fill="#334155">일본어</text>
+  <rect x="153.0" y="179.4" width="54.0" height="110.6" rx="4" fill="#f59e0b"/>
+  <text x="180.0" y="174.4" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">31.76</text>
+  <text x="180.0" y="306" text-anchor="middle" font-size="10" fill="#334155">중국어(T1)</text>
+  <rect x="215.0" y="224.9" width="54.0" height="65.1" rx="4" fill="#2563eb"/>
+  <text x="242.0" y="219.9" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">18.68</text>
+  <text x="242.0" y="306" text-anchor="middle" font-size="10" fill="#334155">몽골어</text>
+  <text x="180.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">💬 일상 채팅 (Daily)</text>
+  <rect x="311.0" y="134.5" width="54.0" height="155.5" rx="4" fill="#10b981"/>
+  <text x="338.0" y="129.5" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">44.64</text>
+  <text x="338.0" y="306" text-anchor="middle" font-size="10" fill="#334155">일본어</text>
+  <rect x="373.0" y="137.9" width="54.0" height="152.1" rx="4" fill="#f59e0b"/>
+  <text x="400.0" y="132.9" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">43.68</text>
+  <text x="400.0" y="306" text-anchor="middle" font-size="10" fill="#334155">중국어(T1)</text>
+  <rect x="435.0" y="197.1" width="54.0" height="92.9" rx="4" fill="#2563eb"/>
+  <text x="462.0" y="192.1" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">26.66</text>
+  <text x="462.0" y="306" text-anchor="middle" font-size="10" fill="#334155">몽골어</text>
+  <text x="400.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">📝 문학 산문 (Prose)</text>
+  <rect x="531.0" y="97.0" width="54.0" height="193.0" rx="4" fill="#10b981"/>
+  <text x="558.0" y="92.0" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">55.43</text>
+  <text x="558.0" y="306" text-anchor="middle" font-size="10" fill="#334155">일본어</text>
+  <rect x="593.0" y="113.8" width="54.0" height="176.2" rx="4" fill="#f59e0b"/>
+  <text x="620.0" y="108.8" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">50.59</text>
+  <text x="620.0" y="306" text-anchor="middle" font-size="10" fill="#334155">중국어(T1)</text>
+  <rect x="655.0" y="177.5" width="54.0" height="112.5" rx="4" fill="#2563eb"/>
+  <text x="682.0" y="172.5" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">32.30</text>
+  <text x="682.0" y="306" text-anchor="middle" font-size="10" fill="#334155">몽골어</text>
+  <text x="620.0" y="330" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a">🎓 학술 논문 (Academic)</text>
+</svg>
