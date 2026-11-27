@@ -192,6 +192,7 @@ export interface SiteCopy {
     linkPdf: string;
     linkReleases: string;
     linkLegacySites: string;
+    linkPrivacy: string;
   };
 }
 
@@ -451,6 +452,7 @@ export const SITE_COPY: Record<SiteLang, SiteCopy> = {
       linkPdf: '논문 PDF',
       linkReleases: 'GitHub Releases',
       linkLegacySites: 'Google Sites 안내',
+      linkPrivacy: '개인정보처리방침',
     },
   },
 
@@ -709,6 +711,7 @@ export const SITE_COPY: Record<SiteLang, SiteCopy> = {
       linkPdf: 'Paper PDF',
       linkReleases: 'GitHub Releases',
       linkLegacySites: 'Google Sites Notice',
+      linkPrivacy: 'Privacy Policy',
     },
   },
 
@@ -967,6 +970,7 @@ export const SITE_COPY: Record<SiteLang, SiteCopy> = {
       linkPdf: '論文 PDF',
       linkReleases: 'GitHub Releases',
       linkLegacySites: '旧 Google Sites',
+      linkPrivacy: 'プライバシーポリシー',
     },
   },
 
@@ -1225,6 +1229,7 @@ export const SITE_COPY: Record<SiteLang, SiteCopy> = {
       linkPdf: '论文 PDF',
       linkReleases: 'GitHub Releases',
       linkLegacySites: '原 Google Sites 引导',
+      linkPrivacy: '隐私政策',
     },
   },
 
@@ -1483,6 +1488,7 @@ export const SITE_COPY: Record<SiteLang, SiteCopy> = {
       linkPdf: 'Өгүүлэл PDF',
       linkReleases: 'GitHub Releases',
       linkLegacySites: 'Google Sites',
+      linkPrivacy: 'Нууцлалын бодлого',
     },
   },
 };

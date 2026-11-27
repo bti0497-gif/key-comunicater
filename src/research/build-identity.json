@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "head": "0027bf04f6d101fceb80d5383a33e73cf0074522",
+  "head": "7856617fe4d0d8d332e6391e2118cd16dded28e4",
   "sources": {
     "package.json": "a801301cc25269ee7a819152029e594a37472a076dc175addf77acb8643d8e34",
     "package-lock.json": "50c6d55d732e9e877b714439f7e4d44374ec6430dfbae9ef8595d86a6efa6902",
@@ -116,5 +116,5 @@
     "public/manifest.webmanifest": "a5dc9c6851421b79a5352dc65e8b6f5a899dbb14fb5b37f30f5d976af9b631ac",
     "public/sw.js": "3c21d59f3006aaaacb4e28f6f80b523a66fd3009113d29ae1e3504deebe213cc"
   },
-  "id": "m2-1-5c8ae35c3b1f38d5083446f1fbe8be4234f123f53eaf4487f11291f60a70cb68"
+  "id": "m2-1-fc2707287bd923d0f9d7f6ab68fed47eda5abb9cdf4fa094892ee22488d95392"
 }

@@ -129,6 +129,12 @@ export default function App() {
             >
               {copy.footer.linkLegacySites}
             </a>
+            <a
+              href={`/privacy?lang=${lang}`}
+              className="hover:text-white"
+            >
+              {copy.footer.linkPrivacy}
+            </a>
           </div>
         </div>
       </footer>

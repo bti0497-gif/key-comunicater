@@ -29,6 +29,7 @@ firebase-debug.log
 /mobile-flutter/build/
 /mobile-flutter/.dart_tool/
 /mobile-flutter/release/*.apk
+/mobile-flutter/release/*.aab
 /mobile-flutter/android/.gradle/
 /mobile-flutter/android/app/build/
 /mobile-flutter/android/key.properties
