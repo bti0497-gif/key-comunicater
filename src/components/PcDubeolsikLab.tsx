@@ -14,6 +14,11 @@ import {
   hangul2SetToMongolian,
   type Hangul2SetState,
 } from '../multilingual/dubeolsikEngine';
+import { JA_EXTENDED_DICT } from '../multilingual/japaneseExtendedDict';
+import {
+  mergeInteractiveCandidates,
+  recordInteractiveSelection,
+} from '../multilingual/personalIntelligence';
 import { MULTILINGUAL_CORPUS } from '../multilingual/corpus';
 import type { MultilingualLanguage, TonePolicy, ToneValue, ViewMode } from '../multilingual/types';
 import { getTelemetryStatus, sanitizeScriptId, submitTelemetrySession } from '../research/telemetryClient';
@@ -52,6 +57,8 @@ export const PcDubeolsikLab: React.FC = () => {
   const [activeTone, setActiveTone] = useState<ToneValue>(0);
   const [mnUpperNext, setMnUpperNext] = useState(false);
   const [mnPendingVowel, setMnPendingVowel] = useState<'ㅗ' | 'ㅜ' | null>(null);
+  const [mnShadowTwoSet, setMnShadowTwoSet] = useState<Hangul2SetState>(createInitial2SetState());
+  const [mnWordLen, setMnWordLen] = useState(0);
   const [activeKeyVisual, setActiveKeyVisual] = useState<string | null>(null);
   const [manualKeyCount, setManualKeyCount] = useState(0);
   const [pcBackspaceCount, setPcBackspaceCount] = useState(0);
@@ -75,6 +82,8 @@ export const PcDubeolsikLab: React.FC = () => {
     setActiveTone(0);
     setMnUpperNext(false);
     setMnPendingVowel(null);
+    setMnShadowTwoSet(createInitial2SetState());
+    setMnWordLen(0);
     setManualKeyCount(0);
     setPcBackspaceCount(0);
     setPcCandidateCount(0);
@@ -94,6 +103,8 @@ export const PcDubeolsikLab: React.FC = () => {
   };
 
   const hangulBuffer = get2SetFullText(twoSet);
+  const mnShadowHangul = get2SetFullText(mnShadowTwoSet);
+  const pcContextKey = viewMode === 'chat' ? 'pc_chat' : 'pc_document';
 
   const livePreview = useMemo(() => {
     if (language === 'mongolian') {
@@ -107,21 +118,73 @@ export const PcDubeolsikLab: React.FC = () => {
   }, [hangulBuffer, language, activeTone, mnUpperNext, mnPendingVowel]);
 
   const candidates = useMemo(() => {
+    if (language === 'mongolian') {
+      if (!mnShadowHangul) return [];
+      return mergeInteractiveCandidates({
+        lang: 'mn',
+        hangulKey: mnShadowHangul,
+        phoneticCandidates: [],
+        hasExactPhoneticHit: false,
+        contextKey: pcContextKey,
+        maxResults: 9,
+      });
+    }
     if (!hangulBuffer) return [];
-    if (language === 'japanese') return dubeolsikJapaneseCandidates(hangulBuffer).slice(0, 9);
+    if (language === 'japanese') {
+      const reading = dubeolsikJapaneseReading(hangulBuffer);
+      const exactHit = Boolean(reading && JA_EXTENDED_DICT[reading]);
+      return mergeInteractiveCandidates({
+        lang: 'ja',
+        hangulKey: hangulBuffer,
+        phoneticCandidates: dubeolsikJapaneseCandidates(hangulBuffer),
+        hasExactPhoneticHit: exactHit,
+        contextKey: pcContextKey,
+        maxResults: 9,
+      });
+    }
     if (language === 'chinese') {
       const chunks = Array.from(hangulBuffer).map((h, i) => ({
         hangul: h,
         tone: (i === hangulBuffer.length - 1 ? activeTone : zhTones[i] ?? 0) as ToneValue,
       }));
-      return dubeolsikChineseCandidates(chunks, tonePolicy).slice(0, 9);
+      const base = dubeolsikChineseCandidates(chunks, tonePolicy);
+      const hLen = Array.from(hangulBuffer).length;
+      const exactHit = base.some((w) => Array.from(w).length === hLen);
+      return mergeInteractiveCandidates({
+        lang: 'zh',
+        hangulKey: hangulBuffer,
+        phoneticCandidates: base,
+        hasExactPhoneticHit: exactHit,
+        contextKey: pcContextKey,
+        maxResults: 9,
+      });
     }
     return [];
-  }, [hangulBuffer, language, activeTone, zhTones, tonePolicy]);
+  }, [hangulBuffer, mnShadowHangul, language, activeTone, zhTones, tonePolicy, pcContextKey]);
 
   const selectCandidate = (cand: string) => {
     recordPcTiming();
     setPcCandidateCount((c) => c + 1);
+    const activeKey = language === 'mongolian' ? mnShadowHangul : hangulBuffer;
+    const intelLang = language === 'japanese' ? 'ja' : language === 'chinese' ? 'zh' : 'mn';
+    recordInteractiveSelection({
+      lang: intelLang,
+      hangulKey: activeKey,
+      selected: cand,
+      contextKey: pcContextKey,
+    });
+    if (language === 'mongolian') {
+      setCommittedText((prev) => {
+        const arr = Array.from(prev);
+        const keep = Math.max(0, arr.length - mnWordLen);
+        return arr.slice(0, keep).join('') + cand;
+      });
+      setMnPendingVowel(null);
+      setMnUpperNext(false);
+      setMnShadowTwoSet(createInitial2SetState());
+      setMnWordLen(0);
+      return;
+    }
     setCommittedText((prev) => prev + cand);
     setTwoSet(createInitial2SetState());
     setZhTones([]);
@@ -139,7 +202,14 @@ export const PcDubeolsikLab: React.FC = () => {
       if (language === 'mongolian') {
         if (mnPendingVowel) {
           setMnPendingVowel(null);
+          setMnShadowTwoSet((s) => handle2SetBackspace(s));
           return;
+        }
+        if (mnWordLen > 0) {
+          setMnWordLen((n) => Math.max(0, n - 1));
+          setMnShadowTwoSet((s) => handle2SetBackspace(s));
+        } else {
+          setMnShadowTwoSet(createInitial2SetState());
         }
         setCommittedText((prev) => {
           const arr = Array.from(prev);
@@ -174,6 +244,8 @@ export const PcDubeolsikLab: React.FC = () => {
         setCommittedText((prev) => prev + out + '\n');
         setMnPendingVowel(null);
         setMnUpperNext(false);
+        setMnShadowTwoSet(createInitial2SetState());
+        setMnWordLen(0);
         return;
       }
       if (candidates.length > 0) {
@@ -194,6 +266,8 @@ export const PcDubeolsikLab: React.FC = () => {
         setCommittedText((prev) => prev + out + ' ');
         setMnPendingVowel(null);
         setMnUpperNext(false);
+        setMnShadowTwoSet(createInitial2SetState());
+        setMnWordLen(0);
         return;
       }
       if (hangulBuffer.length > 0) {
@@ -267,7 +341,11 @@ export const PcDubeolsikLab: React.FC = () => {
             nextUpper = false;
           }
         }
-        if (emitOut) setCommittedText((prev) => prev + emitOut);
+        if (emitOut) {
+          setCommittedText((prev) => prev + emitOut);
+          setMnWordLen((n) => n + Array.from(emitOut).length);
+        }
+        setMnShadowTwoSet((s) => handle2SetJamo(s, jamo));
         setMnPendingVowel(nextPending);
         setMnUpperNext(nextUpper);
         return;
@@ -292,6 +370,8 @@ export const PcDubeolsikLab: React.FC = () => {
         setCommittedText((prev) => prev + out + rawKey);
         setMnPendingVowel(null);
         setMnUpperNext(false);
+        setMnShadowTwoSet(createInitial2SetState());
+        setMnWordLen(0);
         return;
       }
       if (hangulBuffer) {

@@ -3,15 +3,15 @@
   "version": "0.1.1",
   "architecture": "win-x64",
   "installer": "F:\\Key Comunicater\\ime-win\\release\\Hangeul2SetIME-0.1.1-win-x64.msi",
-  "installerBytes": 36638720,
-  "sha256": "44ba21ab529d5d1bc84b551bb5bc03c8241873f012257222e36cfcc99a9871c6",
-  "createdAt": "2026-11-21T03:13:27.027Z",
+  "installerBytes": 36667392,
+  "sha256": "ef4bf22cdc0ac1d849a390850019a205c85f8ab709cea0ec4cd01a5305829f3d",
+  "createdAt": "2026-11-27T22:12:49.928Z",
   "scope": "per-user unsigned research release; no msiexec invoked by build tool",
   "files": [
     {
       "rel": "Hangeul2SetIME.exe",
-      "size": 113158845,
-      "sha256": "a2b458904c2b6925c24075e2befab39e2beda51c21573dc33f183f1230f8be95"
+      "size": 113285821,
+      "sha256": "2d425bd0b55f4c164e753194e3a7fe5d3699fe4b683448361c91cc9d8ef40cb2"
     }
   ]
 }

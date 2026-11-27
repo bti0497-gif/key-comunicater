@@ -71,6 +71,17 @@ class CheonjiinImeService : InputMethodService() {
     private var mnPendingUpper: Boolean = false
     private var mnCycleUpper: Boolean = false
 
+    // Parallel Hangul shadow buffer for Mongolian seamless Korean shorthand
+    private var mnShadowCho: String = ""
+    private var mnShadowVowel: String = ""
+    private var mnShadowJong: String = ""
+    private var mnShadowCommitted: String = ""
+    private var mnShadowLastGroup: String = ""
+    private var mnShadowLastTapMs: Long = 0L
+    private var mnWordCommittedChars: Int = 0
+
+    private var currentAppContext: String = "default"
+
     // Dictionaries loaded from assets
     private val jaDict = mutableMapOf<String, List<String>>()
     private val zhPinyinMap = mutableMapOf<String, List<String>>()
@@ -294,6 +305,10 @@ class CheonjiinImeService : InputMethodService() {
             }
         }
         privateEditor = protect
+        currentAppContext = attribute?.packageName?.takeIf { it.isNotBlank() } ?: "default"
+        if (protect) {
+            PersonalIntelligenceStore.resetSessionContext(currentAppContext)
+        }
         @Suppress("DEPRECATION")
         val selected = languageOf(inputManager?.currentInputMethodSubtype)
         if (reset) {
@@ -308,6 +323,7 @@ class CheonjiinImeService : InputMethodService() {
     override fun onFinishInput() {
         commitAllPending()
         flushImeTelemetrySession()
+        PersonalIntelligenceStore.resetSessionContext(currentAppContext)
         privateEditor = true
         super.onFinishInput()
         resetComposition()
@@ -328,6 +344,7 @@ class CheonjiinImeService : InputMethodService() {
         mnUpperNext = false
         mnPendingUpper = false
         mnCycleUpper = false
+        resetMnShadow()
         activeTone = 0
         refreshUi()
     }
@@ -379,6 +396,10 @@ class CheonjiinImeService : InputMethodService() {
                         freq = item.optInt("freq", 100)
                     )
                 )
+            }
+            try {
+                PersonalIntelligenceStore.loadDictFromJson(readAssetText("ko-shorthand-dict.json"))
+            } catch (_: Exception) {
             }
             dictsLoaded = true
         } catch (_: Exception) {
@@ -591,6 +612,7 @@ class CheonjiinImeService : InputMethodService() {
         try {
             if (mode == LangMode.MN && lastKeyGroup in mnConsonantGroups && lastKeyGroup != key) {
                 editor.finishComposingText()
+                mnWordCommittedChars += 1
                 lastKeyGroup = ""
             }
             if (mergeablePrevKo != null && key != mergeablePrevKo?.group) settlePreviousKo()
@@ -663,6 +685,7 @@ class CheonjiinImeService : InputMethodService() {
                         recordCommittedCount(" ")
                         currentInputConnection?.commitText(" ", 1)
                     }
+                    resetMnShadow()
                     lastKeyGroup = ""
                     refreshUi()
                 } else if (currentSyllable().isNotEmpty()) {
@@ -682,6 +705,7 @@ class CheonjiinImeService : InputMethodService() {
             }
             ".,?!" -> {
                 commitAllPending()
+                resetMnShadow()
                 val punct = when (mode) {
                     LangMode.JA -> "。"
                     LangMode.ZH -> "。"
@@ -710,6 +734,7 @@ class CheonjiinImeService : InputMethodService() {
 
     private fun handleMongolianVowel(v: String) {
         lastKeyGroup = ""
+        mnShadowHandleVowel(v)
         val comb = mnPendingVowel.lowercase() + v
         val mapped = when (comb) {
             "ㆍ" -> "а"
@@ -737,6 +762,7 @@ class CheonjiinImeService : InputMethodService() {
             if (mnPendingVowel.isNotEmpty()) {
                 recordCommittedCount(mnPendingVowel)
                 currentInputConnection?.commitText(mnPendingVowel, 1)
+                mnWordCommittedChars += mnPendingVowel.length
             }
             mnPendingUpper = mnUpperNext
             mnUpperNext = false
@@ -755,15 +781,20 @@ class CheonjiinImeService : InputMethodService() {
         if (mnPendingVowel.isNotEmpty()) {
             recordCommittedCount(mnPendingVowel)
             currentInputConnection?.commitText(mnPendingVowel, 1)
+            mnWordCommittedChars += mnPendingVowel.length
             mnPendingVowel = ""
             mnPendingUpper = false
         }
         val cycle = mnConsonantGroups[group] ?: return
         val now = System.currentTimeMillis()
+        mnShadowHandleConsonant(group, now)
         if (lastKeyGroup == group && (now - lastTapMs) <= 800L) {
             mnCycleIdx = (mnCycleIdx + 1) % cycle.size
         } else {
-            if (lastKeyGroup == group) currentInputConnection?.finishComposingText()
+            if (lastKeyGroup == group) {
+                currentInputConnection?.finishComposingText()
+                mnWordCommittedChars += 1
+            }
             mnCycleUpper = mnUpperNext
             mnUpperNext = false
             mnCycleIdx = 0
@@ -988,12 +1019,15 @@ class CheonjiinImeService : InputMethodService() {
 
     private fun handleBackspace() {
         lastKeyGroup = ""
-        if (mode == LangMode.MN && mnPendingVowel.isNotEmpty()) {
-            mnPendingVowel = ""
-            mnPendingUpper = false
-            currentInputConnection?.setComposingText("", 1)
-            refreshUi()
-            return
+        if (mode == LangMode.MN) {
+            mnShadowBackspace()
+            if (mnPendingVowel.isNotEmpty()) {
+                mnPendingVowel = ""
+                mnPendingUpper = false
+                currentInputConnection?.setComposingText("", 1)
+                refreshUi()
+                return
+            }
         }
         if (jong.isNotEmpty()) {
             val split = if (mode == LangMode.KO) splitCompoundJong[jong] else null
@@ -1007,6 +1041,9 @@ class CheonjiinImeService : InputMethodService() {
         } else if (committedHangulBuffer.isNotEmpty()) {
             committedHangulBuffer = committedHangulBuffer.dropLast(1)
         } else {
+            if (mode == LangMode.MN && mnWordCommittedChars > 0) {
+                mnWordCommittedChars -= 1
+            }
             currentInputConnection?.deleteSurroundingText(1, 0)
         }
         updateComposingInEditor()
@@ -1097,7 +1134,134 @@ class CheonjiinImeService : InputMethodService() {
         return parts.joinToString("'")
     }
 
+    private fun resetMnShadow() {
+        mnShadowCho = ""
+        mnShadowVowel = ""
+        mnShadowJong = ""
+        mnShadowCommitted = ""
+        mnShadowLastGroup = ""
+        mnShadowLastTapMs = 0L
+        mnWordCommittedChars = 0
+    }
+
+    private fun mnShadowCurrentSyllable(): String {
+        if (mnShadowCho.isEmpty() && mnShadowVowel.isEmpty()) return ""
+        if (mnShadowCho.isNotEmpty() && isRealVowel(mnShadowVowel)) {
+            val cIdx = choList.indexOf(mnShadowCho)
+            val vIdx = jungList.indexOf(mnShadowVowel)
+            val jIdx = jongList.indexOf(mnShadowJong).coerceAtLeast(0)
+            if (cIdx >= 0 && vIdx >= 0) {
+                val code = 0xAC00 + (cIdx * 21 + vIdx) * 28 + jIdx
+                return code.toChar().toString()
+            }
+        }
+        return mnShadowCho + mnShadowVowel + mnShadowJong
+    }
+
+    private fun mnShadowFullText(): String = mnShadowCommitted + mnShadowCurrentSyllable()
+
+    private fun lockMnShadowSyllable() {
+        val syl = mnShadowCurrentSyllable()
+        if (syl.isNotEmpty()) mnShadowCommitted += syl
+        mnShadowCho = ""
+        mnShadowVowel = ""
+        mnShadowJong = ""
+        mnShadowLastGroup = ""
+    }
+
+    private fun mnShadowHandleVowel(v: String) {
+        mnShadowLastGroup = ""
+        if (mnShadowJong.isNotEmpty()) {
+            val spilled = mnShadowJong
+            mnShadowJong = ""
+            lockMnShadowSyllable()
+            mnShadowCho = spilled
+        }
+        val next = combineCheonjiinVowel(mnShadowVowel, v)
+        if (next != null) {
+            mnShadowVowel = next
+        } else {
+            lockMnShadowSyllable()
+            mnShadowVowel = v
+        }
+    }
+
+    private fun mnShadowHandleConsonant(group: String, now: Long) {
+        val cycle = consonantGroups[group] ?: return
+        val isCycle = (mnShadowLastGroup == group && (now - mnShadowLastTapMs) <= 800L)
+        if (mnShadowVowel.isEmpty()) {
+            if (mnShadowCho.isEmpty()) {
+                mnShadowCho = cycle[0]
+            } else if (isCycle) {
+                val idx = cycle.indexOf(mnShadowCho)
+                mnShadowCho = if (idx >= 0) cycle[(idx + 1) % cycle.size] else cycle[0]
+            } else {
+                lockMnShadowSyllable()
+                mnShadowCho = cycle[0]
+            }
+        } else if (!isRealVowel(mnShadowVowel)) {
+            lockMnShadowSyllable()
+            mnShadowCho = cycle[0]
+        } else {
+            if (mnShadowJong.isEmpty()) {
+                val cand = cycle[0]
+                if (cand in jongList) {
+                    mnShadowJong = cand
+                } else {
+                    lockMnShadowSyllable()
+                    mnShadowCho = cand
+                }
+            } else if (isCycle) {
+                val idx = cycle.indexOf(mnShadowJong)
+                val next = if (idx >= 0) cycle[(idx + 1) % cycle.size] else cycle[0]
+                if (next in jongList) {
+                    mnShadowJong = next
+                } else {
+                    val prevJ = mnShadowJong
+                    mnShadowJong = ""
+                    lockMnShadowSyllable()
+                    mnShadowCho = prevJ
+                }
+            } else {
+                lockMnShadowSyllable()
+                mnShadowCho = cycle[0]
+            }
+        }
+        mnShadowLastGroup = group
+        mnShadowLastTapMs = now
+    }
+
+    private fun mnShadowBackspace() {
+        mnShadowLastGroup = ""
+        if (mnShadowJong.isNotEmpty()) mnShadowJong = ""
+        else if (mnShadowVowel.isNotEmpty()) mnShadowVowel = ""
+        else if (mnShadowCho.isNotEmpty()) mnShadowCho = ""
+        else if (mnShadowCommitted.isNotEmpty()) mnShadowCommitted = mnShadowCommitted.dropLast(1)
+    }
+
     private fun selectCandidate(text: String) {
+        val activeKey = when (mode) {
+            LangMode.JA -> committedHangulBuffer + currentSyllable()
+            LangMode.ZH -> zhLockedChunks.joinToString("") { it.first } + currentSyllable()
+            LangMode.MN -> mnShadowFullText()
+            LangMode.KO -> ""
+        }
+        if (activeKey.isNotEmpty() && mode != LangMode.KO) {
+            PersonalIntelligenceStore.recordSelection(
+                context = this,
+                contextKey = currentAppContext,
+                lang = mode.name.lowercase(),
+                hangulKey = activeKey,
+                selected = text,
+                privateEditor = privateEditor
+            )
+        }
+        if (mode == LangMode.MN) {
+            currentInputConnection?.setComposingText("", 1)
+            if (mnWordCommittedChars > 0) {
+                currentInputConnection?.deleteSurroundingText(mnWordCommittedChars, 0)
+            }
+        }
         mergeablePrevKo = null
         cho = ""
         vowelState = ""
@@ -1106,6 +1270,7 @@ class CheonjiinImeService : InputMethodService() {
         zhLockedChunks.clear()
         mnPendingVowel = ""
         mnPendingUpper = false
+        resetMnShadow()
         activeTone = 0
         lastKeyGroup = ""
         recordCommittedCount(text)
@@ -1152,6 +1317,7 @@ class CheonjiinImeService : InputMethodService() {
                 if (allHangul.isEmpty()) return emptyList()
                 val hira = hangulToHiragana(allHangul)
                 val normalized = applyTopicParticleOrthography(hira)
+                val exactHit = jaDict.containsKey(normalized) || jaDict.containsKey(hira)
                 val out = mutableListOf<String>()
                 if (normalized != hira) out.add(normalized)
                 jaDict[normalized]?.forEach { w -> if (!out.contains(w)) out.add(w) }
@@ -1169,11 +1335,22 @@ class CheonjiinImeService : InputMethodService() {
                     }
                     if (out.size >= 8) break
                 }
-                out.take(8)
+                PersonalIntelligenceStore.mergeCandidates(
+                    context = this,
+                    contextKey = currentAppContext,
+                    lang = "ja",
+                    hangulKey = allHangul,
+                    phoneticCandidates = out,
+                    hasExactPhoneticHit = exactHit,
+                    privateEditor = privateEditor,
+                    maxResults = 8
+                )
             }
             LangMode.ZH -> {
-                val interps = parseZhInterpretations(zhQueryChunks())
-                if (interps.isEmpty()) return emptyList()
+                val chunks = zhQueryChunks()
+                val fullZhHangul = chunks.joinToString("") { it.first }
+                if (fullZhHangul.isEmpty()) return emptyList()
+                val interps = parseZhInterpretations(chunks)
                 val exact = mutableListOf<ZhEntry>()
                 val prefix = mutableListOf<ZhEntry>()
                 for ((syls, tones) in interps) {
@@ -1193,7 +1370,31 @@ class CheonjiinImeService : InputMethodService() {
                 }
                 exact.sortByDescending { it.freq }
                 prefix.sortByDescending { it.freq }
-                (exact.map { it.hanzi } + prefix.map { it.hanzi }).distinct().take(8)
+                val baseZh = (exact.map { it.hanzi } + prefix.map { it.hanzi }).distinct().take(8)
+                PersonalIntelligenceStore.mergeCandidates(
+                    context = this,
+                    contextKey = currentAppContext,
+                    lang = "zh",
+                    hangulKey = fullZhHangul,
+                    phoneticCandidates = baseZh,
+                    hasExactPhoneticHit = exact.isNotEmpty(),
+                    privateEditor = privateEditor,
+                    maxResults = 8
+                )
+            }
+            LangMode.MN -> {
+                val shadowKey = mnShadowFullText()
+                if (shadowKey.isEmpty()) return emptyList()
+                PersonalIntelligenceStore.mergeCandidates(
+                    context = this,
+                    contextKey = currentAppContext,
+                    lang = "mn",
+                    hangulKey = shadowKey,
+                    phoneticCandidates = emptyList(),
+                    hasExactPhoneticHit = false,
+                    privateEditor = privateEditor,
+                    maxResults = 8
+                )
             }
             else -> emptyList()
         }

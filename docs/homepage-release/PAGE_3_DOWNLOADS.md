@@ -8,16 +8,16 @@
 
 ### 1. Key Comunicater PC 시뮬레이터 및 연구 실험실 (`v0.2.1`)
 - **파일명**: `KeyComunicater-0.2.1-win-x64.msi`
-- **용량**: 35.49 MB (37,216,256 bytes)
-- **SHA-256**: `e7810d8c89b9ed00180fdb5ed700a54ad56dc776860a3d05733f906eed8c2e01`
+- **용량**: 35.51 MB (37,236,736 bytes)
+- **SHA-256**: `2b1848ea0ff1b0c5303caf3826ccd6dc614fe5ac040dfdd1b2c25f34a0b79c64`
 - **대상 환경**: Windows 10 / 11 (64비트, x64) · Microsoft Edge WebView2 런타임 필요 (.NET 9 자체 포함)
 - **주요 기능**: 일본어·중국어·몽골어 천지인/현지 자판 비교 시뮬레이터, 채팅/문서 뷰 전환, PC 2벌식 비교 실험, 27종 논문 벤치마크 대시보드, IndexedDB 자동 보존 및 JSON/CSV 내보내기
 - **설치 위치**: 사용자 로컬 경로(`%LOCALAPPDATA%\Programs\KeyComunicater`, 관리자 권한 불필요)
 
 ### 2. 한글 2벌식 다국어 Windows IME (`v0.1.1`)
 - **파일명**: `Hangeul2SetIME-0.1.1-win-x64.msi`
-- **용량**: 34.94 MB (36,638,720 bytes)
-- **SHA-256**: `44ba21ab529d5d1bc84b551bb5bc03c8241873f012257222e36cfcc99a9871c6`
+- **용량**: 34.97 MB (36,667,392 bytes)
+- **SHA-256**: `ef4bf22cdc0ac1d849a390850019a205c85f8ab709cea0ec4cd01a5305829f3d`
 - **대상 환경**: Windows 10 / 11 (64비트, x64 · .NET 9 자체 포함)
 - **주요 기능**:
   - 한글 2벌식 키 입력으로 **일본어(가나·한자)**, **중국어(병음·성조·한자)**, **몽골어(키릴 35자)** 실시간 변환
@@ -25,8 +25,8 @@
   - 단축키: `Ctrl+Alt+Space` (IME 켜기/끄기), `Ctrl+Alt+1/2/3` (일·중·몽 전환), `1~9` (후보 선택)
 
 ### Android 시스템 키보드 및 Flutter 앱
-- [Android APK 0.1.3+4](https://github.com/bti0497-gif/key-comunicater-releases/releases/download/v0.2.1/KeyComunicater-0.1.3-android.apk) · 45.60 MiB
-- 파일 SHA-256 · 3424a8018720c762d72eab359beb76ecf0d69fe4df964016f5c81671dd086483
+- [Android APK 0.1.3+4](https://github.com/bti0497-gif/key-comunicater-releases/releases/download/v0.2.1/KeyComunicater-0.1.3-android.apk) · 45.67 MiB
+- 파일 SHA-256 · 2028e2f4b4243b919ab82dd7a78b63ea0cb8b2eaa793f3bbbdd8e4e7b1978735
 - 서명 인증서 SHA-256 · 1f90a055ee95ebfe7000cf35d37339000890a540981e227917d0ecf0bebe4621
 
 Android 자판 왼쪽 위 언어 표시를 누른 뒤 ‘버그 제보·개선 제안’을 선택하면 피드백 게시판이 열립니다. 메뉴는 기기 표시 언어(한국어·영어·일본어·중국어·몽골어)를 따르며, 게시판에는 Android 앱·자판이 미리 선택됩니다. 입력 중인 글은 전달되지 않습니다.

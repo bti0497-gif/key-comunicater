@@ -1,5 +1,7 @@
 import 'japanese_table.dart';
+import 'personal_intelligence.dart';
 import 'dart:convert';
+import 'dart:math' as math;
 import 'package:flutter/services.dart' show rootBundle;
 
 enum InputMode { ja, zh, mn, ko }
@@ -140,6 +142,8 @@ class CheonjiinEngine {
   final Map<String, List<String>> zhPinyinMap = {};
   final List<ZhEntry> zhDict = [];
   final List<String> mnWords = [];
+  final PersonalIntelligenceEngine personalIntel = PersonalIntelligenceEngine();
+  String contextKey = 'default';
   bool dictsLoaded = false;
 
   InputMode mode = InputMode.ja;
@@ -164,6 +168,15 @@ class CheonjiinEngine {
   bool _mnPendingUpper = false;
   bool _mnCycleUpper = false;
 
+  // Parallel Hangul shadow buffer for Mongolian seamless Korean shorthand
+  String _mnShadowCho = '';
+  String _mnShadowVowel = '';
+  String _mnShadowJong = '';
+  String _mnShadowCommitted = '';
+  String _mnShadowLastGroup = '';
+  DateTime? _mnShadowLastTapTime;
+  int _mnWordCommittedChars = 0;
+
   int keystrokes = 0;
   int backspaceCount = 0;
   int candidateSelectCount = 0;
@@ -177,11 +190,16 @@ class CheonjiinEngine {
     final pyRaw = await rootBundle.loadString('assets/data/zh-pinyin.json');
     final zhRaw = await rootBundle.loadString('assets/data/zh-dict.json');
     final mnRaw = await rootBundle.loadString('assets/data/mn-map.json');
+    String? koShorthandRaw;
+    try {
+      koShorthandRaw = await rootBundle.loadString('assets/data/ko-shorthand-dict.json');
+    } catch (_) {}
     loadFromJsonStrings(
       jaJson: jaRaw,
       zhPinyinJson: pyRaw,
       zhDictJson: zhRaw,
       mnMapJson: mnRaw,
+      koShorthandJson: koShorthandRaw,
     );
   }
 
@@ -190,6 +208,7 @@ class CheonjiinEngine {
     required String zhPinyinJson,
     required String zhDictJson,
     required String mnMapJson,
+    String? koShorthandJson,
   }) {
     jaDict.clear();
     final jaDecoded = jsonDecode(jaJson) as Map<String, dynamic>;
@@ -222,6 +241,9 @@ class CheonjiinEngine {
     if (mnDecoded['words'] is List) {
       mnWords.addAll(List<String>.from(mnDecoded['words'] as List));
     }
+    if (koShorthandJson != null && koShorthandJson.isNotEmpty) {
+      personalIntel.loadDictFromJson(koShorthandJson);
+    }
     dictsLoaded = true;
   }
 
@@ -233,6 +255,7 @@ class CheonjiinEngine {
     _mnPendingUpper = false;
     _mnCycleUpper = false;
     _mergeablePrevKo = null;
+    _resetMnShadow();
   }
 
   void reset({bool keepKeystrokes = false}) {
@@ -249,6 +272,7 @@ class CheonjiinEngine {
     mnUpperNext = false;
     _mnPendingUpper = false;
     _mnCycleUpper = false;
+    _resetMnShadow();
     activeTone = 0;
     if (!keepKeystrokes) {
       keystrokes = 0;
@@ -312,12 +336,13 @@ class CheonjiinEngine {
       case '↵':
         _mergeablePrevKo = null;
         final cands = computeCandidates();
-        if (cands.isNotEmpty && hasActiveBuffer) {
+        if (mode != InputMode.mn && cands.isNotEmpty && hasActiveBuffer) {
           _commitCandidate(cands.first);
         } else if (hasActiveBuffer) {
           commitPending();
         } else {
           lastKeyGroup = '';
+          _resetMnShadow();
           committedText += '\n';
         }
         return;
@@ -332,6 +357,7 @@ class CheonjiinEngine {
           } else {
             committedText += ' ';
           }
+          _resetMnShadow();
           lastKeyGroup = '';
           return;
         }
@@ -353,6 +379,7 @@ class CheonjiinEngine {
       case '.,?!':
         _mergeablePrevKo = null;
         commitPending();
+        _resetMnShadow();
         committedText += (mode == InputMode.ja || mode == InputMode.zh) ? '。' : '.';
         return;
 
@@ -521,14 +548,42 @@ class CheonjiinEngine {
 
   void _commitCandidate(String candidate) {
     _mergeablePrevKo = null;
+    final activeKey = switch (mode) {
+      InputMode.ja => readingBuffer + currentSyllable(),
+      InputMode.zh =>
+        zhLockedChunks.map((c) => c.hangul).join() + currentSyllable(),
+      InputMode.mn => _mnShadowFullText(),
+      InputMode.ko => '',
+    };
+    if (activeKey.isNotEmpty && mode != InputMode.ko) {
+      personalIntel.recordSelection(
+        lang: mode.name,
+        hangulKey: activeKey,
+        selected: candidate,
+        contextKey: contextKey,
+      );
+    }
     if (mode == InputMode.mn) {
-      // Replace trailing partial Cyrillic word cleanly if matched
       final buffer = committedText + mnPendingVowel;
       final trail = _trailingMongolianWord();
-      if (trail.isEmpty || !candidate.toLowerCase().startsWith(trail.toLowerCase())) return;
-      committedText = buffer.substring(0, buffer.length - trail.length) + candidate;
+      final isPrefixMatch = trail.isNotEmpty &&
+          candidate.toLowerCase().startsWith(trail.toLowerCase());
+      if (isPrefixMatch) {
+        committedText = buffer.substring(0, buffer.length - trail.length) + candidate;
+      } else {
+        final shorthandSet = personalIntel.shorthandCandidateSet(
+          lang: 'mn',
+          hangulKey: activeKey,
+          contextKey: contextKey,
+        );
+        if (!shorthandSet.contains(candidate)) return;
+        final removeCount = math.min(committedText.length, _mnWordCommittedChars);
+        committedText =
+            committedText.substring(0, committedText.length - removeCount) + candidate;
+      }
       mnPendingVowel = '';
       _mnPendingUpper = false;
+      _resetMnShadow();
     } else {
       if (mode == InputMode.zh && !computeCandidates().contains(candidate)) return;
       committedText += candidate;
@@ -586,6 +641,7 @@ class CheonjiinEngine {
         if (allHangul.isEmpty) return const [];
         final hira = hangulToHiragana(allHangul);
         final normalized = applyTopicParticleOrthography(hira);
+        final exactHit = jaDict.containsKey(normalized) || jaDict.containsKey(hira);
         final out = <String>[];
         if (normalized != hira) out.add(normalized);
         if (jaDict.containsKey(normalized)) {
@@ -610,11 +666,20 @@ class CheonjiinEngine {
           }
           if (out.length >= 8) break;
         }
-        return out.take(8).toList();
+        return personalIntel.mergeCandidates(
+          lang: 'ja',
+          hangulKey: allHangul,
+          phoneticCandidates: out,
+          hasExactPhoneticHit: exactHit,
+          contextKey: contextKey,
+          maxResults: 8,
+        );
 
       case InputMode.zh:
-        final interps = _parseZhInterpretations(_zhQueryChunks());
-        if (interps.isEmpty) return const [];
+        final chunks = _zhQueryChunks();
+        final fullZhHangul = chunks.map((c) => c.hangul).join();
+        if (fullZhHangul.isEmpty) return const [];
+        final interps = _parseZhInterpretations(chunks);
         final exact = <ZhEntry>[];
         final prefix = <ZhEntry>[];
         for (final interp in interps) {
@@ -642,16 +707,34 @@ class CheonjiinEngine {
             if (result.length >= 8) break;
           }
         }
-        return result;
+        return personalIntel.mergeCandidates(
+          lang: 'zh',
+          hangulKey: fullZhHangul,
+          phoneticCandidates: result,
+          hasExactPhoneticHit: exact.isNotEmpty,
+          contextKey: contextKey,
+          maxResults: 8,
+        );
 
       case InputMode.mn:
         final trail = _trailingMongolianWord();
-        if (trail.isEmpty) return const [];
         final lower = trail.toLowerCase();
-        return mnWords
-            .where((w) => w.toLowerCase().startsWith(lower))
-            .take(8)
-            .toList();
+        final phoneticMn = trail.isEmpty
+            ? const <String>[]
+            : mnWords
+                .where((w) => w.toLowerCase().startsWith(lower))
+                .take(8)
+                .toList();
+        final shadowKey = _mnShadowFullText();
+        if (shadowKey.isEmpty) return phoneticMn;
+        return personalIntel.mergeCandidates(
+          lang: 'mn',
+          hangulKey: shadowKey,
+          phoneticCandidates: phoneticMn,
+          hasExactPhoneticHit: phoneticMn.isNotEmpty,
+          contextKey: contextKey,
+          maxResults: 8,
+        );
 
       case InputMode.ko:
         return const [];
@@ -687,8 +770,122 @@ class CheonjiinEngine {
     return true;
   }
 
+  void _resetMnShadow() {
+    _mnShadowCho = '';
+    _mnShadowVowel = '';
+    _mnShadowJong = '';
+    _mnShadowCommitted = '';
+    _mnShadowLastGroup = '';
+    _mnShadowLastTapTime = null;
+    _mnWordCommittedChars = 0;
+  }
+
+  String _mnShadowCurrentSyllable() {
+    if (_mnShadowCho.isEmpty && _mnShadowVowel.isEmpty) return '';
+    if (_mnShadowCho.isNotEmpty && _isRealVowel(_mnShadowVowel)) {
+      final cIdx = _choList.indexOf(_mnShadowCho);
+      final vIdx = _jungList.indexOf(_mnShadowVowel);
+      final jIdx = _jongList.indexOf(_mnShadowJong);
+      if (cIdx >= 0 && vIdx >= 0 && jIdx >= 0) {
+        return String.fromCharCode(0xAC00 + (cIdx * 21 + vIdx) * 28 + jIdx);
+      }
+    }
+    return '$_mnShadowCho$_mnShadowVowel$_mnShadowJong';
+  }
+
+  String _mnShadowFullText() => _mnShadowCommitted + _mnShadowCurrentSyllable();
+
+  void _lockMnShadowSyllable() {
+    final s = _mnShadowCurrentSyllable();
+    if (s.isNotEmpty) _mnShadowCommitted += s;
+    _mnShadowCho = '';
+    _mnShadowVowel = '';
+    _mnShadowJong = '';
+    _mnShadowLastGroup = '';
+  }
+
+  void _mnShadowHandleVowel(String v) {
+    _mnShadowLastGroup = '';
+    if (_mnShadowJong.isNotEmpty) {
+      final spilled = _mnShadowJong;
+      _mnShadowJong = '';
+      _lockMnShadowSyllable();
+      _mnShadowCho = spilled;
+    }
+    final next = _combineCheonjiinVowel(_mnShadowVowel, v);
+    if (next != null) {
+      _mnShadowVowel = next;
+    } else {
+      _lockMnShadowSyllable();
+      _mnShadowVowel = v;
+    }
+  }
+
+  void _mnShadowHandleConsonant(String group, DateTime now) {
+    final cycle = _consonantGroups[group];
+    if (cycle == null) return;
+    final isCycle = _mnShadowLastGroup == group &&
+        _mnShadowLastTapTime != null &&
+        now.difference(_mnShadowLastTapTime!).inMilliseconds <= 800;
+
+    if (_mnShadowVowel.isEmpty) {
+      if (_mnShadowCho.isEmpty) {
+        _mnShadowCho = cycle[0];
+      } else if (isCycle) {
+        final idx = cycle.indexOf(_mnShadowCho);
+        _mnShadowCho = idx >= 0 ? cycle[(idx + 1) % cycle.length] : cycle[0];
+      } else {
+        _lockMnShadowSyllable();
+        _mnShadowCho = cycle[0];
+      }
+    } else if (!_isRealVowel(_mnShadowVowel)) {
+      _lockMnShadowSyllable();
+      _mnShadowCho = cycle[0];
+    } else {
+      if (_mnShadowJong.isEmpty) {
+        final cand = cycle[0];
+        if (_jongList.contains(cand)) {
+          _mnShadowJong = cand;
+        } else {
+          _lockMnShadowSyllable();
+          _mnShadowCho = cand;
+        }
+      } else if (isCycle) {
+        final idx = cycle.indexOf(_mnShadowJong);
+        final next = idx >= 0 ? cycle[(idx + 1) % cycle.length] : cycle[0];
+        if (_jongList.contains(next)) {
+          _mnShadowJong = next;
+        } else {
+          final prevJ = _mnShadowJong;
+          _mnShadowJong = '';
+          _lockMnShadowSyllable();
+          _mnShadowCho = prevJ;
+        }
+      } else {
+        _lockMnShadowSyllable();
+        _mnShadowCho = cycle[0];
+      }
+    }
+    _mnShadowLastGroup = group;
+    _mnShadowLastTapTime = now;
+  }
+
+  void _mnShadowBackspace() {
+    _mnShadowLastGroup = '';
+    if (_mnShadowJong.isNotEmpty) {
+      _mnShadowJong = '';
+    } else if (_mnShadowVowel.isNotEmpty) {
+      _mnShadowVowel = '';
+    } else if (_mnShadowCho.isNotEmpty) {
+      _mnShadowCho = '';
+    } else if (_mnShadowCommitted.isNotEmpty) {
+      _mnShadowCommitted = _mnShadowCommitted.substring(0, _mnShadowCommitted.length - 1);
+    }
+  }
+
   void _handleMongolianVowel(String v) {
     lastKeyGroup = '';
+    _mnShadowHandleVowel(v);
     final comb = mnPendingVowel.toLowerCase() + v;
     const map = {
       'ㆍ': 'а',
@@ -715,6 +912,7 @@ class CheonjiinEngine {
     } else {
       if (mnPendingVowel.isNotEmpty) {
         committedText += mnPendingVowel;
+        _mnWordCommittedChars += mnPendingVowel.length;
       }
       _mnPendingUpper = mnUpperNext;
       mnUpperNext = false;
@@ -726,9 +924,11 @@ class CheonjiinEngine {
   void _handleMongolianConsonant(String group, DateTime now) {
     if (mnPendingVowel.isNotEmpty) {
       committedText += mnPendingVowel;
+      _mnWordCommittedChars += mnPendingVowel.length;
       mnPendingVowel = '';
       _mnPendingUpper = false;
     }
+    _mnShadowHandleConsonant(group, now);
     final cycle = _mnConsonantGroups[group];
     if (cycle == null) return;
     final isCycle = lastKeyGroup == group && _mnCycleRemainingAt(now) > Duration.zero;
@@ -744,6 +944,7 @@ class CheonjiinEngine {
       mnCycleIdx = '0';
       final ch = _mnCycleUpper ? cycle[0].toUpperCase() : cycle[0];
       committedText += ch;
+      _mnWordCommittedChars += 1;
     }
     lastKeyGroup = group;
     lastTapTime = now;
@@ -941,11 +1142,13 @@ class CheonjiinEngine {
   void _handleBackspace() {
     lastKeyGroup = '';
     if (mode == InputMode.mn) {
+      _mnShadowBackspace();
       if (mnPendingVowel.isNotEmpty) {
         mnPendingVowel = '';
         _mnPendingUpper = false;
       } else if (committedText.isNotEmpty) {
         committedText = committedText.substring(0, committedText.length - 1);
+        if (_mnWordCommittedChars > 0) _mnWordCommittedChars -= 1;
       }
       return;
     }

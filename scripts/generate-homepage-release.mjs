@@ -24,7 +24,7 @@ function statHash(relPath) {
 
 // The signer and permission review applies only to these exact released bytes.
 const apk = statHash('mobile-flutter/release/KeyComunicater-0.1.3-android.apk');
-if (apk.sha256 !== '3424a8018720c762d72eab359beb76ecf0d69fe4df964016f5c81671dd086483') {
+if (apk.sha256 !== '2028e2f4b4243b919ab82dd7a78b63ea0cb8b2eaa793f3bbbdd8e4e7b1978735') {
   throw new Error('Android APK differs from the verified release');
 }
 

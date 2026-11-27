@@ -25,6 +25,16 @@ public sealed class ImeController
     public JapaneseConverter Japanese { get; } = new();
     public ChineseConverter Chinese { get; } = new();
     public MongolianConverter Mongolian { get; } = new();
+    public PersonalIntelligenceStore PersonalIntel { get; }
+
+    public ImeController() : this(enableIntelDiskPersistence: true) { }
+
+    public ImeController(bool enableIntelDiskPersistence)
+    {
+        PersonalIntel = new PersonalIntelligenceStore(enableIntelDiskPersistence);
+    }
+
+    public string ContextKey { get; set; } = "default";
 
     public bool Enabled { get; set; } = true;
     public TargetLanguage Language { get; private set; } = TargetLanguage.Japanese;
@@ -96,13 +106,24 @@ public sealed class ImeController
         var raw = rawOverride ?? Automata.GetFullText();
         if (Language == TargetLanguage.Japanese)
         {
-            return string.IsNullOrEmpty(raw) ? [] : Japanese.GetCandidates(raw);
+            if (string.IsNullOrEmpty(raw)) return [];
+            var phonetic = Japanese.GetCandidates(raw);
+            var reading = Japanese.ToHiraganaReading(raw);
+            var normalized = Japanese.ApplyTopicParticleOrthography(reading);
+            var exactHit = phonetic.Count > 2 ||
+                (phonetic.Count == 1 && phonetic[0] != reading) ||
+                (!string.Equals(normalized, reading, StringComparison.Ordinal));
+            return PersonalIntel.MergeCandidates("ja", raw, phonetic, exactHit, ContextKey, 12);
         }
         if (Language == TargetLanguage.Chinese)
         {
             var chunks = new List<(string, int)>(_zhLockedChunks);
             if (!string.IsNullOrEmpty(raw)) chunks.Add((raw, _activeTone));
-            return Chinese.GetCandidates(chunks);
+            var fullZh = string.Concat(chunks.Select(c => c.Item1));
+            if (string.IsNullOrEmpty(fullZh)) return [];
+            var phonetic = Chinese.GetCandidates(chunks);
+            var exactHit = phonetic.Any(h => h.Length == fullZh.Length);
+            return PersonalIntel.MergeCandidates("zh", fullZh, phonetic, exactHit, ContextKey, 12);
         }
         return [];
     }
@@ -202,6 +223,14 @@ public sealed class ImeController
             if (n - 1 < cands.Count)
             {
                 var chosen = cands[n - 1];
+                var activeKey = Language == TargetLanguage.Japanese
+                    ? Automata.GetFullText()
+                    : string.Concat(_zhLockedChunks.Select(c => c.Hangul)) + Automata.GetFullText();
+                if (!string.IsNullOrEmpty(activeKey))
+                {
+                    var langCode = Language == TargetLanguage.Japanese ? "ja" : "zh";
+                    PersonalIntel.RecordSelection(langCode, activeKey, chosen, ContextKey);
+                }
                 Clear();
                 immediateEmit = chosen;
                 OnCommitText?.Invoke(chosen);
@@ -290,6 +319,17 @@ public sealed class ImeController
         var cands = GetCandidates();
         if (zeroBasedIndex < 0 || zeroBasedIndex >= cands.Count) return false;
         committed = cands[zeroBasedIndex];
+        var activeKey = Language switch
+        {
+            TargetLanguage.Japanese => Automata.GetFullText(),
+            TargetLanguage.Chinese => string.Concat(_zhLockedChunks.Select(c => c.Hangul)) + Automata.GetFullText(),
+            _ => "",
+        };
+        if (!string.IsNullOrEmpty(activeKey))
+        {
+            var langCode = Language == TargetLanguage.Japanese ? "ja" : "zh";
+            PersonalIntel.RecordSelection(langCode, activeKey, committed, ContextKey);
+        }
         Clear();
         OnCommitText?.Invoke(committed);
         return true;
@@ -448,12 +488,43 @@ public sealed class ImeController
         }
         if (wordOut != "Сайн") throw new Exception($"Expected immediate 'Сайн' without Space, got '{wordOut}'");
 
+        // 4. Seamless Korean shorthand + on-device personal intelligence (in-memory controller for test hygiene)
+        var intelCtrl = new ImeController(enableIntelDiskPersistence: false);
+        void TypeIntel(string keys)
+        {
+            foreach (var ch in keys)
+                intelCtrl.HandleKey(ch.ToString(), char.IsUpper(ch), out _);
+        }
+        intelCtrl.SetLanguage(TargetLanguage.Japanese);
+        intelCtrl.ContextKey = "jp.naver.line.android";
+        TypeIntel("djs"); // 언
+        TypeIntel("sl");  // 언니
+        var eonniCands = intelCtrl.GetCandidates();
+        if (eonniCands.Count == 0 || !eonniCands.Contains("お姉ちゃん") || eonniCands.Any(c => c.Contains("[한]")))
+            throw new Exception("Japanese shorthand for 언니 missing or tagged: " + string.Join(",", eonniCands));
+        for (var i = 0; i < 3; i++)
+        {
+            intelCtrl.Clear();
+            TypeIntel("djssl");
+            var idx = intelCtrl.GetCandidates().IndexOf("お姉ちゃん");
+            if (idx < 0 || !intelCtrl.SelectCandidate(idx, out _))
+                throw new Exception("Failed to select casual お姉ちゃん");
+        }
+        intelCtrl.Clear();
+        TypeIntel("djssl");
+        if (intelCtrl.GetCandidates()[0] != "お姉ちゃん")
+            throw new Exception("LINE personal learning failed to promote お姉ちゃん");
+        intelCtrl.ContextKey = "com.google.android.gm";
+        if (intelCtrl.GetCandidates()[0] != "お姉さん")
+            throw new Exception("Gmail work context should keep polite お姉さん first");
+
         return new
         {
             passed = true,
             japanese = new { hello = jaHello[0], topicWa = jaWa[0], codaN = kanaTest1, codaQ = kanaTest2 },
             chinese = new { hello = zhHello[0], untonedShiCount = untoned.Count, tone3Top = toned3[0], isolatedTime = shijianCands[0] },
-            mongolian = new { singleKeysChecked = all35.Length + 9, sampleWord = wordOut }
+            mongolian = new { singleKeysChecked = all35.Length + 9, sampleWord = wordOut },
+            shorthandPersonalIntel = new { lineTop = "お姉ちゃん", mailTop = "お姉さん" }
         };
     }
 }

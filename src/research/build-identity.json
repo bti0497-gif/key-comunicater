@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "head": "1eed057c282fc1f66624e8b57235a6081a5f237b",
+  "head": "0027bf04f6d101fceb80d5383a33e73cf0074522",
   "sources": {
     "package.json": "a801301cc25269ee7a819152029e594a37472a076dc175addf77acb8643d8e34",
     "package-lock.json": "50c6d55d732e9e877b714439f7e4d44374ec6430dfbae9ef8595d86a6efa6902",
@@ -17,8 +17,8 @@
     "src/components/JapaneseFlickKeyboard.tsx": "c00f6bd26da43c2c547d35eed22b190963dcbcc4f464769309e4ac84f00789a7",
     "src/components/KeyboardGuideModal.tsx": "9ff0a96c60223978895e7e134202279963630e81f3f849e0c47a777da2ddccc0",
     "src/components/MongolianCyrillicKeyboard.tsx": "e0045d82c88234f8bc7c783bbb81ba5b13b4f924f9175b3ee45a54dd52b9a3e2",
-    "src/components/MultilingualLab.tsx": "c397f970087dacdba0ce49f3c2db9249639b5d8317943b7e1a51db3cc7c7a08d",
-    "src/components/PcDubeolsikLab.tsx": "3c8ed8e51ce87f4ade089d2cdb43d1057a92f334483b911bbad1563c9452a1e5",
+    "src/components/MultilingualLab.tsx": "04907661689b107928574746bd8f2d845980a5c7efaf9f8a13790981c5c05783",
+    "src/components/PcDubeolsikLab.tsx": "14f1736f9d5f4128e106b476a2164b689b40641fa8b93464299f279f71d047d8",
     "src/components/PhoneSimulator.tsx": "8ab4360f84c220c2ab59f1664872ae56cd3c9fd3f55ed69def36cbf58e219653",
     "src/components/ScriptFlowPreview.tsx": "ba5beb53de699974ac041f420526a3a66640a4413cc3b09c6125efd6c649f574",
     "src/components/Sidebar.tsx": "c20795409e3433124369775f0d3163676f2ded156e18e432000ffcdcc192fad8",
@@ -76,7 +76,9 @@
     "src/multilingual/japaneseBenchmarkReplay.ts": "f3c49441949f132cf73ecc03baade3ceeed928b805e6a08ed0b7143aae6755c3",
     "src/multilingual/japaneseExtendedDict.ts": "e25d3836a7ba56921d50c71da935aed57fa93daefe0173211e57997619f7e05c",
     "src/multilingual/japaneseExtendedEngine.ts": "9cff0fbb70ca2730c6b1b22d044d6b1f6b45c287c146a2ddfb283b62799ba829",
+    "src/multilingual/koShorthandDict.ts": "ec28b095d67e7a51aeac3d47ddd9e4979ce48842bcfb381ce06ab507dcca9807",
     "src/multilingual/mongolianEngine.ts": "fff0ce0c3cb2cdf216898ab5c88196973033f2922072b41873ac69f677c23fb0",
+    "src/multilingual/personalIntelligence.ts": "b21972610a3127610d9363e41a5daad16140b20a17f76102983f6ca856cc2b3f",
     "src/multilingual/types.ts": "c68ea20fa20df6c51c33ed6400e768df92dd7dc4325ba120ef4dddc4cb65f489",
     "src/MultilingualApp.tsx": "d59272103e065eb4ba2e79ee410d50cfa9167dd0135c08a291ca7da68732f785",
     "src/research/browser-store.ts": "d314e771e140586d76a766f1b9e7f0966417cb3074f02c8fd254202d853876bf",
@@ -102,7 +104,7 @@
     "server/migrations/001.sql": "ab6a232d5e786764b40e06d176651241fb0d822e3e32160f8d03a8a7c1c0e99f",
     "scripts/build-identity.mjs": "10c1c725c277a0ffa2718270a596bd8515d9d689c750b1cbdd6f1fa9bb3b6fd5",
     "scripts/export-ime-dictionaries.ts": "433d0d0020c45bea4789319a4b68ec14a9e6dc8af23bacb704aa28a5b5d21a73",
-    "scripts/generate-homepage-release.mjs": "7e9083cec51676e43e88fc153c94fb73c7e3ce0fc01800ed888ea33d04d15f82",
+    "scripts/generate-homepage-release.mjs": "5c2a60fe8f3f176eb31d47e618bec9aaecd81fb01b2877a4d57d8486779f59e5",
     "scripts/generate-native-japanese.mjs": "d0b8d5261f5e0e2db4c90f679124ee00b46864a05647b10be9e78b043906b2ef",
     "scripts/generate-paper-docs.mjs": "7a9f6a75bc5e1c34435e0b1e02350725e6e5075db2c8594730a38bc1e8277274",
     "scripts/launch-desktop-webapp.mjs": "90c5e3287da41117425d781cb76f7965bc6ccfafc66494e83af8e5d047d9a10b",
@@ -114,5 +116,5 @@
     "public/manifest.webmanifest": "a5dc9c6851421b79a5352dc65e8b6f5a899dbb14fb5b37f30f5d976af9b631ac",
     "public/sw.js": "3c21d59f3006aaaacb4e28f6f80b523a66fd3009113d29ae1e3504deebe213cc"
   },
-  "id": "m2-1-b58a9c2d3db88386e3608b2a42a8e3ed1b880536bf0e4f043761f236fc71ae5a"
+  "id": "m2-1-5c8ae35c3b1f38d5083446f1fbe8be4234f123f53eaf4487f11291f60a70cb68"
 }

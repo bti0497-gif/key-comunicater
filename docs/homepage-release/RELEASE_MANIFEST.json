@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T09:09:37.644Z",
+  "generatedAt": "2026-11-27T22:22:00.104Z",
   "project": "Key Comunicater",
   "targetSite": "https://sites.google.com/view/antigravity-soft",
   "status": "research_preview_release_signed_apk_and_unsigned_msi",
@@ -11,9 +11,9 @@
     "androidApk": {
       "path": "mobile-flutter/release/KeyComunicater-0.1.3-android.apk",
       "filename": "KeyComunicater-0.1.3-android.apk",
-      "bytes": 47816892,
-      "mb": "45.60",
-      "sha256": "3424a8018720c762d72eab359beb76ecf0d69fe4df964016f5c81671dd086483",
+      "bytes": 47883945,
+      "mb": "45.67",
+      "sha256": "2028e2f4b4243b919ab82dd7a78b63ea0cb8b2eaa793f3bbbdd8e4e7b1978735",
       "version": "0.1.3+4",
       "signerSha256": "1f90a055ee95ebfe7000cf35d37339000890a540981e227917d0ecf0bebe4621",
       "upgradeFrom0_1_0": "Before uninstalling, copy any text you need from the lab into another notes app or a file. Reopen the saved copy and check that the entire text is there. Keep 0.1.0 installed until you have checked it. The two versions have different signing certificates and require a fresh install. Uninstalling 0.1.0 erases the lab text, current exercise and keystroke count. You can read your saved text separately, but lab progress cannot be restored. Once you have checked the backup, uninstall 0.1.0 and install the 0.1.3 APK. In Android keyboard settings, enable Key Comunicater again, select it as the default keyboard and select your input language again.",
@@ -24,16 +24,16 @@
     "simulatorMsi": {
       "path": "desktop/release/KeyComunicater-0.2.1-win-x64.msi",
       "filename": "KeyComunicater-0.2.1-win-x64.msi",
-      "bytes": 37216256,
-      "mb": "35.49",
-      "sha256": "e7810d8c89b9ed00180fdb5ed700a54ad56dc776860a3d05733f906eed8c2e01"
+      "bytes": 37236736,
+      "mb": "35.51",
+      "sha256": "2b1848ea0ff1b0c5303caf3826ccd6dc614fe5ac040dfdd1b2c25f34a0b79c64"
     },
     "imeMsi": {
       "path": "ime-win/release/Hangeul2SetIME-0.1.1-win-x64.msi",
       "filename": "Hangeul2SetIME-0.1.1-win-x64.msi",
-      "bytes": 36638720,
-      "mb": "34.94",
-      "sha256": "44ba21ab529d5d1bc84b551bb5bc03c8241873f012257222e36cfcc99a9871c6"
+      "bytes": 36667392,
+      "mb": "34.97",
+      "sha256": "ef4bf22cdc0ac1d849a390850019a205c85f8ab709cea0ec4cd01a5305829f3d"
     },
     "paperPdf": {
       "path": "docs/paper/PAPER_KR.pdf",

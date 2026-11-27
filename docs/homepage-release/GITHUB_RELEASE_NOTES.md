@@ -2,9 +2,9 @@
 
 | 파일 | 크기 (MiB) | SHA-256 |
 | --- | ---: | --- |
-| KeyComunicater-0.1.3-android.apk | 45.60 | 3424a8018720c762d72eab359beb76ecf0d69fe4df964016f5c81671dd086483 |
-| KeyComunicater-0.2.1-win-x64.msi | 35.49 | e7810d8c89b9ed00180fdb5ed700a54ad56dc776860a3d05733f906eed8c2e01 |
-| Hangeul2SetIME-0.1.1-win-x64.msi | 34.94 | 44ba21ab529d5d1bc84b551bb5bc03c8241873f012257222e36cfcc99a9871c6 |
+| KeyComunicater-0.1.3-android.apk | 45.67 | 2028e2f4b4243b919ab82dd7a78b63ea0cb8b2eaa793f3bbbdd8e4e7b1978735 |
+| KeyComunicater-0.2.1-win-x64.msi | 35.51 | 2b1848ea0ff1b0c5303caf3826ccd6dc614fe5ac040dfdd1b2c25f34a0b79c64 |
+| Hangeul2SetIME-0.1.1-win-x64.msi | 34.97 | ef4bf22cdc0ac1d849a390850019a205c85f8ab709cea0ec4cd01a5305829f3d |
 | PAPER_KR.pdf | 0.43 | e183f8b9e1d5dbcb96d91c32b81f82deb219ecef7886e32367225306d7144a89 |
 
 Android 0.1.3+4 · 서명 인증서 SHA-256 1f90a055ee95ebfe7000cf35d37339000890a540981e227917d0ecf0bebe4621

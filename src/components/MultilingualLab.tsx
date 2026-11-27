@@ -40,6 +40,10 @@ import type {
 } from '../multilingual/types';
 import { createInitialMetrics } from '../utils/metricsEngine';
 import * as C from '../utils/hangulCheonjiin';
+import {
+  mergeInteractiveCandidates,
+  recordInteractiveSelection,
+} from '../multilingual/personalIntelligence';
 import { getTelemetryStatus, submitTelemetrySession } from '../research/telemetryClient';
 
 interface MultilingualLabProps {
@@ -191,6 +195,8 @@ export const MultilingualLab: React.FC<MultilingualLabProps> = ({ language }) =>
     native: { lastAt: 0, activeMs: 0, manualActions: 0 },
   });
   const submittedSigRef = useRef(new Set<string>());
+  const mnShadowHangulRef = useRef<C.CheonjiinState>(C.createInitialCheonjiinState());
+  const [mnShadowKey, setMnShadowKey] = useState('');
   const targetChars = useMemo(() => Array.from(selectedScript.text).length, [selectedScript.text]);
 
   const resetAll = (
@@ -201,6 +207,8 @@ export const MultilingualLab: React.FC<MultilingualLabProps> = ({ language }) =>
     setStatus('idle');
     setNotice('');
     setReplayLast({});
+    mnShadowHangulRef.current = C.createInitialCheonjiinState();
+    setMnShadowKey('');
     clockRef.current = { start: 0, acc: 0 };
     humanTimingRef.current = {
       cheonjiin: { lastAt: 0, activeMs: 0, manualActions: 0 },
@@ -322,6 +330,8 @@ export const MultilingualLab: React.FC<MultilingualLabProps> = ({ language }) =>
     return res;
   };
 
+  const labContextKey = viewMode === 'chat' ? 'mobile_chat' : 'mobile_doc';
+
   const manualAction = (side: 'cheonjiin' | 'native', action: MultilingualAction) => {
     if (status === 'running') return;
     const now = performance.now();
@@ -333,10 +343,86 @@ export const MultilingualLab: React.FC<MultilingualLabProps> = ({ language }) =>
     timing.lastAt = now;
     timing.manualActions += 1;
     try {
+      const targetTrack = tracksRef.current.find((t) => t.side === side);
+      if (language === 'mongolian' && side === 'cheonjiin') {
+        if (action.kind === 'consonant') {
+          mnShadowHangulRef.current = C.handleConsonant(mnShadowHangulRef.current, action.key);
+        } else if (action.kind === 'vowel') {
+          mnShadowHangulRef.current = C.handleVowel(mnShadowHangulRef.current, action.key as 'ㅣ' | 'ㆍ' | 'ㅡ');
+        } else if (action.kind === 'next') {
+          if (mnShadowHangulRef.current.currentCho || mnShadowHangulRef.current.currentJung) {
+            mnShadowHangulRef.current = C.handleSpace(mnShadowHangulRef.current);
+          }
+        } else if (action.kind === 'backspace') {
+          mnShadowHangulRef.current = C.handleBackspace(mnShadowHangulRef.current);
+        } else if (action.kind === 'space' || action.kind === 'lineEnd' || action.kind === 'symbol' || action.kind === 'commit' || action.kind === 'candidate') {
+          if (action.kind !== 'candidate') {
+            mnShadowHangulRef.current = C.createInitialCheonjiinState();
+          }
+        }
+      }
+
+      let recordedKey = '';
+      if (action.kind === 'candidate' && targetTrack) {
+        if (language === 'chinese') {
+          const composing = C.getFullText(targetTrack.zhState.c);
+          recordedKey = targetTrack.zhState.lockedSegments.map((s) => s.hangul).join('') + composing;
+        } else if (language === 'mongolian') {
+          recordedKey = side === 'cheonjiin' ? C.getFullText(mnShadowHangulRef.current) : '';
+        }
+        recordInteractiveSelection({
+          lang: language === 'chinese' ? 'zh' : 'mn',
+          hangulKey: recordedKey,
+          selected: action.key,
+          contextKey: labContextKey,
+        });
+      }
+
       let autoMatchedTrack: LabTrack | null = null;
       const nextTracks = tracksRef.current.map((t) => {
         if (t.side !== side) return t;
-        const updated = executeAction(t, language, action, mode, targetChars);
+        let updated: LabTrack;
+        if (action.kind === 'candidate') {
+          const rawCands =
+            language === 'chinese'
+              ? chineseCandidates(t.zhState, t.side === 'cheonjiin' ? 'cheonjiin' : 'chinese_9key', mode)
+              : mongolianCandidates(t.mnState, mode);
+          if (!rawCands.includes(action.key)) {
+            if (language === 'chinese') {
+              const nextZh: ChineseState = {
+                ...t.zhState,
+                output: t.zhState.output + action.key,
+                c: C.createInitialCheonjiinState(),
+                lockedSegments: [],
+                activeTone: 0,
+                digits: '',
+                locked9KeySyllables: [],
+                active9KeyTone: 0,
+              };
+              const nextEvents = [...t.events, { kind: 'candidate' as const, key: action.key, rank: 0 }];
+              const ergo = computeErgonomicMetrics(nextEvents, t.layoutId, targetChars);
+              updated = { ...t, zhState: nextZh, events: nextEvents, elapsedModelMs: ergo.fittsTimeMs };
+            } else {
+              const baseOut = (t.mnState.output + (t.mnState.composingKind !== 'none' ? '' : '')).replace(/([А-ЯЁӨҮа-яёөү]+)$/, '');
+              const nextMn: MongolianState = {
+                ...t.mnState,
+                output: baseOut + action.key,
+                composingKind: 'none',
+                composingChar: '',
+                composingUpper: false,
+                lastGroup: null,
+                cycleIndex: 0,
+              };
+              const nextEvents = [...t.events, { kind: 'candidate' as const, key: action.key, rank: 0 }];
+              const ergo = computeErgonomicMetrics(nextEvents, t.layoutId, targetChars);
+              updated = { ...t, mnState: nextMn, events: nextEvents, elapsedModelMs: ergo.fittsTimeMs };
+            }
+          } else {
+            updated = executeAction(t, language, action, mode, targetChars);
+          }
+        } else {
+          updated = executeAction(t, language, action, mode, targetChars);
+        }
         const outputNow =
           language === 'chinese' ? updated.zhState.output : updated.mnState.output;
         const done =
@@ -347,6 +433,12 @@ export const MultilingualLab: React.FC<MultilingualLabProps> = ({ language }) =>
         }
         return res;
       }) as [LabTrack, LabTrack];
+      if (action.kind === 'candidate' && language === 'mongolian' && side === 'cheonjiin') {
+        mnShadowHangulRef.current = C.createInitialCheonjiinState();
+      }
+      if (language === 'mongolian' && side === 'cheonjiin') {
+        setMnShadowKey(C.getFullText(mnShadowHangulRef.current));
+      }
       tracksRef.current = nextTracks;
       setTracks(nextTracks);
       setReplayLast((prev) => ({ ...prev, [side]: action }));
@@ -454,10 +546,38 @@ export const MultilingualLab: React.FC<MultilingualLabProps> = ({ language }) =>
                 ? getMongolianDisplayText(track.mnState).composing
                 : '';
 
-            const cands =
+            const rawCands =
               language === 'chinese'
                 ? chineseCandidates(track.zhState, isCheonjiin ? 'cheonjiin' : 'chinese_9key', mode)
                 : mongolianCandidates(track.mnState, mode);
+
+            let cands = rawCands;
+            if (isCheonjiin && status !== 'running') {
+              if (language === 'chinese') {
+                const fullZhHangul =
+                  track.zhState.lockedSegments.map((s) => s.hangul).join('') +
+                  C.getFullText(track.zhState.c);
+                const hLen = Array.from(fullZhHangul).length;
+                const exactHit = rawCands.some((w) => Array.from(w).length === hLen);
+                cands = mergeInteractiveCandidates({
+                  lang: 'zh',
+                  hangulKey: fullZhHangul,
+                  phoneticCandidates: rawCands,
+                  hasExactPhoneticHit: exactHit,
+                  contextKey: labContextKey,
+                  maxResults: 8,
+                });
+              } else if (language === 'mongolian' && mnShadowKey) {
+                cands = mergeInteractiveCandidates({
+                  lang: 'mn',
+                  hangulKey: mnShadowKey,
+                  phoneticCandidates: rawCands,
+                  hasExactPhoneticHit: rawCands.length > 0,
+                  contextKey: labContextKey,
+                  maxResults: 8,
+                });
+              }
+            }
 
             const cpm = summary.fittsTimeMs > 0 ? (summary.outputChars * 60000) / summary.fittsTimeMs : 0;
             const metrics = {
